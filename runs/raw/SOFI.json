@@ -1,153 +1,154 @@
 {
  "ticker": "SOFI",
- "batch": "msgbatch_01N1PVn9MJPTLzV4rhQFn6LY",
+ "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
   "input_tokens": 37080,
-  "output_tokens": 6509,
-  "cache_read_input_tokens": 1529,
+  "output_tokens": 7337,
+  "cache_read_input_tokens": 1621,
   "cache_creation_input_tokens": 0
  },
  "answer": {
-  "business": "SoFi Technologies is a digital bank holding company. It offers personal, student, home and small business loans, plus deposits, credit cards, investing and crypto in one app. It also originates personal and home loans for third-party partners through its Loan Platform Business and sells a technology platform to other institutions.",
+  "business": "SoFi is a digital bank holding company. It offers personal, student, home and small business loans, plus SoFi Money, Credit Card, Invest, Crypto and Relay. It also sells a technology platform to enterprises and originates loans for third-party partners through its Loan Platform Business. Lending origination volume was $16.9 billion for the three months ended September 30, 2026.",
   "priorities": [
    {
-    "priority": "Sell more products to existing members to raise lifetime value and lower acquisition cost.",
-    "quote": "Doing more business with existing members results in increased revenue per member and lower acquisition cost, resulting in higher lifetime value per member.",
-    "para_id": "K-010"
+    "priority": "Grow product adoption by existing members to lower acquisition cost and raise lifetime value (the Financial Services Productivity Loop).",
+    "quote": "Our aim is to create a best-in-class, integrated financial services platform that will generate a virtuous cycle whereby positive member experiences will lead to new product adoption by existing members and enhanced profitability for each additional product by lowering overall member acquisition costs and increasing the lifetime value of our members.",
+    "para_id": "Q-006"
    },
    {
-    "priority": "Move members' outside credit card balances to SoFi through a new consolidation product.",
+    "priority": "Consolidate members' outside credit card balances into SoFi through the new Credit Card with Personal Loan Rollover product.",
     "quote": "We also offer a Credit Card with Personal Loan Rollover product that allows eligible members to consolidate their credit card balances to SoFi at a promotional rate for an initial introductory period typically lasting 15 months, after which any remaining balance automatically converts to a personal loan.",
     "para_id": "Q-030"
    },
    {
-    "priority": "Use data to make loan applications faster through automation.",
-    "quote": "We also leverage our data to provide existing members a streamlined application process through automation.",
-    "para_id": "Q-021"
+    "priority": "Originate personal loans, with debt consolidation as a named use.",
+    "quote": "We originate personal loans to help our members with a variety of financial needs, such as debt consolidation, home improvement projects, family planning, travel and weddings, to name a few.",
+    "para_id": "Q-013"
    },
    {
-    "priority": "Grow and diversify fee-based revenue.",
-    "quote": "These results reflect our successful and ongoing efforts to diversify our revenue mix and generate increased fee-based revenue.",
-    "para_id": "Q-041"
+    "priority": "Use data and monitoring to adjust risk quickly.",
+    "quote": "Further, our data and monitoring tools enable us to implement risk mitigation strategies quickly and efficiently, including underwriting standard adjustments to adapt our operations to changing environments and expectations.",
+    "para_id": "Q-019"
    }
   ],
   "figures": [
    {
     "label": "Lending origination volume",
     "value": "$16.9 billion",
-    "period": "Three months ended 2026-09-30",
+    "period": "Three months ended September 30, 2026",
     "quote": "Origination volume for our Lending products was $16.9 billion and $43.9 billion for the three and nine months ended September 30, 2026, respectively, increasing 71% and 69% over the respective 2025 periods.",
     "para_id": "Q-040"
    },
    {
     "label": "Personal loans originated on behalf of third parties",
     "value": "$3.6 billion",
-    "period": "Three months ended 2026-09-30",
+    "period": "Three months ended September 30, 2026",
     "quote": "For the three months ended September 30, 2026 and 2025, we originated $3.6 billion and $3.4 billion, respectively, of personal loans on behalf of third parties.",
     "para_id": "Q-066"
    },
    {
     "label": "Total net charge-off ratio",
     "value": "1.62%",
-    "period": "Three months ended 2026-09-30",
+    "period": "Three months ended September 30, 2026",
     "quote": "For the three months ended September 30, 2026, the total net charge-off ratio was 1.62%, a decrease of 28 bps compared with the three months ended September 30, 2025, and total net charge-offs were $212.5 million, an increase of $49.2 million over the comparable period.",
     "para_id": "Q-061"
    },
    {
-    "label": "Sales and marketing expense increase",
-    "value": "55%",
-    "period": "Three months ended 2026-09-30 vs 2025",
-    "quote": "Sales and marketing expenses increased by $157.1 million, or 55%, for the three months ended September 30, 2026 compared to the three months ended September 30, 2025.",
-    "para_id": "Q-063"
-   },
-   {
-    "label": "Lending weighted average origination FICO",
+    "label": "Lending segment weighted average origination FICO score",
     "value": "749",
-    "period": "Year ended 2025-12-31",
+    "period": "Year ended December 31, 2025",
     "quote": "We believe we have a high-quality loan portfolio, as indicated by our Lending segment weighted average origination FICO score of 749 during the year ended December 31, 2025.",
     "para_id": "K-048"
    },
    {
-    "label": "Interchange fee revenue growth",
+    "label": "Interchange fee revenue growth year-over-year",
     "value": "77%",
-    "period": "Third quarter 2026 vs 2025",
+    "period": "Third quarter of 2026",
     "quote": "We also continued to see healthy growth in interchange fee revenue in the third quarter of 2026, up 77% year-over-year, driven by increased spend across Money and Credit Card.",
     "para_id": "Q-041"
+   },
+   {
+    "label": "Sales and marketing expense increase",
+    "value": "55%",
+    "period": "Three months ended September 30, 2026 vs. same period 2025",
+    "quote": "Sales and marketing expenses increased by $157.1 million, or 55%, for the three months ended September 30, 2026 compared to the three months ended September 30, 2025.",
+    "para_id": "Q-063"
    }
   ],
   "fits": [
    {
     "capability_id": "connect",
-    "fit": "strong",
-    "why": "SoFi names debt consolidation as a personal loan use and launched a product to move outside card balances to SoFi. Both need an accurate list of the applicant's other cards and balances. SoFi already streamlines applications for existing members with its own data, so the clearest gap is new applicants and outside debts SoFi cannot see.",
+    "fit": "some",
+    "why": "SoFi runs an in-app digital borrowing flow and sells personal loans for debt consolidation. Sales and marketing expenses rose 55% in the three months ended September 30, 2026, so a faster application for new applicants could matter. But SoFi already uses its own data to streamline applications for existing members, so the gap is mainly new applicants.",
     "evidence": [
+     "Q-011",
      "Q-013",
-     "Q-030",
-     "Q-047",
      "Q-021",
-     "Q-020",
      "Q-063"
     ],
-    "first_question": "For a Credit Card with Personal Loan Rollover applicant, how do you capture which outside cards and balances to consolidate today, and where do applicants drop off?"
+    "first_question": "For new applicants to a consolidation loan or the card rollover product, how do you capture the list and balances of the debts they want to consolidate today?"
    },
    {
     "capability_id": "signals",
     "fit": "some",
-    "why": "Cross-selling existing members is the core strategy, and the member home experience suggests what members should consider doing. But SoFi already runs credit score monitoring and external account linking through SoFi Relay, plus its own monitoring tools. Outside-debt alerts would add to that, not replace it.",
+    "why": "The filing names new product adoption by existing members as the core goal, and existing members drive volume when they refinance or take a concurrent loan. But SoFi already has its own data and monitoring tools, member data from deposits, and SoFi Relay credit score monitoring and linked accounts. Outside-debt alerts would add to that, not replace it.",
     "evidence": [
-     "K-010",
+     "Q-006",
+     "Q-067",
      "Q-003",
-     "Q-018",
-     "Q-046",
-     "Q-019"
+     "Q-019",
+     "Q-009",
+     "Q-046"
     ],
-    "first_question": "What signals from SoFi Relay and credit score monitoring trigger a loan or Rollover offer in member home today, and what do they miss?"
+    "first_question": "What outside-debt changes do you already see through SoFi Relay and credit monitoring, and which ones do you miss for members who have not enrolled?"
    },
    {
     "capability_id": "payoff",
-    "fit": "some",
-    "why": "Debt consolidation loans and the Rollover product both involve paying off other lenders' balances. The filing does not say how SoFi moves those funds today. The Rollover product may already handle this in-house, so this needs confirming before any pitch.",
+    "fit": "strong",
+    "why": "The 10-Q adds Credit Card with Personal Loan Rollover, which moves members' outside card balances to SoFi. Personal loans are offered for debt consolidation. The filing does not say how proceeds or balances reach other creditors today.",
     "evidence": [
-     "Q-013",
      "Q-030",
-     "K-035"
+     "Q-047",
+     "Q-013",
+     "Q-066"
     ],
-    "first_question": "When a member consolidates cards through Rollover or a personal loan, do you pay the other issuers directly, and how do you confirm each payoff posted?"
+    "first_question": "For the card rollover product and consolidation personal loans, how do funds reach the member's other creditors today, and how do you confirm the payoff posted?"
    },
    {
     "capability_id": "line",
     "fit": "some",
-    "why": "Credit card balances are growing and SoFi uses risk-based pricing from proprietary models. The filing does not mention line increase or repricing programs. The link is indirect.",
+    "why": "Credit card is a growing product, and SoFi prices with proprietary risk models and adjusts underwriting through its own monitoring. The filing does not name credit line increases or repricing of existing borrowers as a goal. SoFi's own models already cover much of this.",
     "evidence": [
-     "Q-056",
      "Q-019",
-     "K-055"
+     "Q-030",
+     "Q-076"
     ],
-    "first_question": "How do you decide card line increases today, and do you use any view of members' outside debt in that decision?"
+    "first_question": "Do your credit line increase and card pricing decisions use any view of a member's outside debt after account opening?"
    },
    {
     "capability_id": "wallet",
     "fit": "some",
-    "why": "SoFi is growing card spend and offers cash back rewards on its Credit Card, Smart Card and Travel. The filing does not name a need for data on members' other cards' rewards programs. The link is indirect.",
+    "why": "SoFi grows card products and rewards, and interchange fee revenue was up 77% year-over-year in the third quarter of 2026. The filing does not mention needing rewards data on members' outside cards. SoFi Relay already supports external linked accounts.",
     "evidence": [
-     "K-025",
-     "Q-032",
+     "Q-041",
+     "Q-030",
      "Q-031",
-     "Q-041"
+     "Q-032",
+     "Q-046"
     ],
-    "first_question": "Would knowing which competing rewards cards a member holds change how you position SoFi Credit Card or Smart Card offers?"
+    "first_question": "Would knowing the rewards programs on a member's outside cards change how you target SoFi Credit Card or Smart Card offers?"
    }
   ],
-  "already_in_place": "SoFi already uses its own data to streamline applications for existing members (Q-021). It underwrites with credit reports, custom models and debt capacity analysis (Q-020), and has data and monitoring tools for risk (Q-019). SoFi Relay already offers credit score monitoring and external account linking (Q-046). It runs its own end-to-end origination and servicing platform (Q-028) and bought Peach, a loan management and servicing platform (Q-022). The Rollover product already consolidates card balances to SoFi (Q-030), but the filing does not say how creditors are paid. Do not pitch against Relay, the servicing stack or existing-member automation. Position our data as an added input.",
+  "already_in_place": "SoFi already uses its own data to give existing members a streamlined, automated application. It runs proprietary risk models and its own data and monitoring tools. It gets member data through deposits at SoFi Bank. SoFi Relay offers credit score monitoring and external linked accounts. It services personal loans directly and owns technology platforms, including Peach for loan management. The filing does not say whether SoFi pays other creditors directly at funding. Signals, line and wallet are rated lower because of this in-house data.",
   "top_initiative": {
-   "capability_id": "connect",
-   "initiative": "Prefill outside card and loan balances in the Credit Card with Personal Loan Rollover and debt consolidation personal loan applications, starting with new applicants.",
-   "why_now": "SoFi added the Rollover product to its product count in Q3 2026. Personal loan originations grew 69% in the quarter. Sales and marketing costs rose 55%, driven by lead generation. Better conversion on each paid lead matters now.",
-   "what_to_test_first": "Run a read-only shadow pull on a sample of consenting Rollover and consolidation applicants, with no change to the live flow. Compare the cards and balances we find against what applicants entered and against the credit report. Measure match rate, missing debts and estimated fields saved. Only then run a small holdout comparing completion rates with and without prefill."
+   "capability_id": "payoff",
+   "initiative": "Offer verified creditor payoff data, and optional direct payment, for the Credit Card with Personal Loan Rollover product and debt consolidation personal loans.",
+   "why_now": "SoFi added the card rollover product to its reported products in the third quarter of 2026. It moves members' card balances to SoFi for an intro period typically lasting 15 months. Personal loans are offered for debt consolidation. With origination volume at $16.9 billion for the three months ended September 30, 2026, payoff accuracy and speed affect many loans.",
+   "what_to_test_first": "Run a read-only check on a sample of recent rollover and consolidation applications. Return verified creditor account and routing data for each debt, and compare it with what SoFi used. Move no money. If match rates look useful, run a small holdout on new applications."
   },
-  "brief": "SoFi wants existing members to adopt more products and wants to grow fee revenue. It just added a Credit Card with Personal Loan Rollover product that moves outside card balances to SoFi. Personal loan volume is growing fast, and lead generation costs rose 55% last quarter. Our strongest fit is liability connect: prefilling outside card balances in Rollover and consolidation applications, mainly for new applicants. Signals, payoff, line and wallet are partial fits. SoFi already runs Relay account linking, credit monitoring and its own servicing stack. First test: a read-only shadow pull on consenting applicants, comparing our balances to what they typed and to the credit report. Risk: SoFi's own data may already cover existing members, so the gain may only show up for new applicants."
+  "brief": "SoFi wants existing members to adopt more products, and it offers personal loans for debt consolidation. In the third quarter of 2026 it added Credit Card with Personal Loan Rollover, which moves members' outside card balances to SoFi for an intro period typically lasting 15 months. Origination volume was $16.9 billion for the three months ended September 30, 2026. The clearest fit is direct-to-creditor payoff for rollover and consolidation loans. Signals, prefill and line fit less, because SoFi already uses its own data, monitoring tools and SoFi Relay. First test: a read-only check of creditor payoff data on a sample of recent rollover and consolidation applications, with no funds moved. Risk: the filing does not say how SoFi pays other creditors today, and it may already do this in-house."
  },
- "cost_usd": 0.1394
+ "cost_usd": 0.1477
 }
