@@ -1,0 +1,11 @@
+# Public US consumer lenders that file 10-Ks and 10-Qs with the SEC.
+# Ticker -> name. CIKs are looked up from SEC's company_tickers.json at fetch time.
+lenders:
+  - {ticker: SOFI, name: SoFi Technologies}
+  - {ticker: LC, name: LendingClub}
+  - {ticker: UPST, name: Upstart}
+  - {ticker: FIGR, name: Figure Technology Solutions}
+  - {ticker: OPRT, name: Oportun}
+  - {ticker: ENVA, name: Enova}
+  - {ticker: PGY, name: Pagaya}
+  - {ticker: OMF, name: OneMain}

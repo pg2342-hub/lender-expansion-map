@@ -1,0 +1,52 @@
+from mapper.check import check, number_in, quote_ok
+from mapper.excerpt import html_to_paragraphs, select, tag_sections
+
+FILLER = "We provide personal loans to members and refinance credit card debt for borrowers who apply online. " * 4
+
+HTML = f"""<html><body>
+<p>Item 1. Business</p><p>{FILLER}</p>
+<p>Item 1A. Risk Factors</p><p>Borrowers may default on personal loans and credit card debt could rise sharply. {FILLER}</p>
+<p>Item 7. Management's Discussion and Analysis</p>
+<p>Personal loan originations were $4.9 billion in the quarter, and members grew to 11.7 million as debt consolidation demand rose. {FILLER}</p>
+<p>The weather was nice and nothing about lending appears in this sentence at all, which is long enough to count as prose for sure yes.</p>
+</body></html>"""
+
+
+def test_paragraphs_and_sections():
+    paras = html_to_paragraphs(HTML)
+    secs = dict((s, sec) for sec, s in tag_sections(paras))
+    assert any(sec == "7" for sec in secs.values())
+    assert any(sec == "1A" for sec in secs.values())
+
+
+def test_select_skips_risk_factors_and_off_topic():
+    kept = select(html_to_paragraphs(HTML), "10-K", budget_chars=100000)
+    assert any("originations were $4.9 billion" in s for s in kept)
+    assert not any("may default" in s for s in kept)
+    assert not any("weather" in s for s in kept)
+
+
+def test_quote_and_number_checks():
+    para = "Personal loan originations were $4.9 billion in the quarter, and members grew to 11.7 million."
+    assert quote_ok("originations were $4.9 billion in the quarter", para)
+    assert not quote_ok("originations were $5.9 billion in the quarter", para)
+    assert number_in("$4.9 billion", "originations were $4.9 billion")
+    assert not number_in("$4.8 billion", "originations were $4.9 billion")
+
+
+def test_check_drops_bad_items_and_fills_missing_fits():
+    paras = {"K-001": "Personal loan originations were $4.9 billion in the quarter."}
+    ans = {
+        "priorities": [{"priority": "grow loans", "quote": "Personal loan originations were $4.9 billion", "para_id": "K-001"},
+                       {"priority": "made up", "quote": "We will double members next year", "para_id": "K-001"}],
+        "figures": [{"label": "originations", "value": "$4.9 billion", "period": "Q3", "quote": "originations were $4.9 billion", "para_id": "K-001"},
+                    {"label": "wrong", "value": "$7 billion", "period": "Q3", "quote": "originations were $4.9 billion", "para_id": "K-001"}],
+        "fits": [{"capability_id": "payoff", "fit": "strong", "why": "x", "evidence": ["K-001"], "first_question": "q"},
+                 {"capability_id": "signals", "fit": "some", "why": "x", "evidence": ["K-999"], "first_question": "q"}],
+        "top_initiative": {"capability_id": "payoff", "initiative": "i", "why_now": "w", "what_to_test_first": "t"},
+    }
+    clean, dropped = check(ans, paras)
+    assert len(clean["priorities"]) == 1 and len(clean["figures"]) == 1
+    fits = {f["capability_id"]: f for f in clean["fits"]}
+    assert fits["signals"]["fit"] == "none" and set(fits) == {"connect", "signals", "payoff", "line", "wallet"}
+    assert len(dropped) == 4

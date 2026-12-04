@@ -1,0 +1,43 @@
+name: map
+on:
+  workflow_dispatch:
+    inputs:
+      fetch:
+        description: "Fetch filings from SEC EDGAR first (yes/no)"
+        default: "yes"
+      only:
+        description: "Comma-separated tickers to map (blank = all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  map:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Latest 10-K and 10-Q per lender from SEC EDGAR
+        if: inputs.fetch == 'yes'
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          test -n "$SEC_USER_AGENT" || { echo "Add the SEC_USER_AGENT repository secret (a name and contact email, as SEC asks) first"; exit 1; }
+          python scripts/fetch_filings.py
+      - name: Map every lender in one Message Batch
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/run_map.py --only "${{ inputs.only }}"
+      - run: python scripts/build_demo.py
+      - name: Commit
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data runs docs
+          git commit -m "Map lenders from their latest filings" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push

@@ -1,0 +1,19 @@
+# What a liability-data and payoff API can do for a lender, as one vendor (Method) described it in its public
+# Fall 2026 release notes (methodfi.com/resources/fall-release/lending and /commerce, read 2026-12-04).
+# The map scores each lender's own filing against these five, nothing else.
+capabilities:
+  - id: connect
+    name: Liability connect and application prefill
+    does: Pulls every open loan and card a borrower has from a name, phone number and consent, with no passwords, and fills the loan application with live balances.
+  - id: signals
+    name: Portfolio signals on existing borrowers
+    does: Watches existing borrowers' outside debts (utilization shifts, new accounts, repayment changes, inquiries) and alerts the lender when rules it sets are met, so it can make an offer at the right time.
+  - id: payoff
+    name: Direct-to-creditor payoff
+    does: Sends loan proceeds straight to the borrower's card and loan creditors at funding, with an account and routing number for each verified debt and status tracked until the payoff posts.
+  - id: line
+    name: Credit line increase and repricing
+    does: Uses live outside-debt data to decide who should get a higher limit or a better rate, and when.
+  - id: wallet
+    name: Card wallet linking and rewards data
+    does: Links all of a customer's cards in seconds and returns each card's rewards program, earn rates and status, for card products, rewards and payments.
