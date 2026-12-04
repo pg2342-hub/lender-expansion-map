@@ -1,34 +1,35 @@
 {
  "ticker": "FIGR",
- "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
+ "batch": "msgbatch_01TUFP9qxpkeTaDPcdTYqoY1",
+ "run_date": "2026-12-04",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
   "input_tokens": 33608,
-  "output_tokens": 6565,
-  "cache_read_input_tokens": 1621,
+  "output_tokens": 7163,
+  "cache_read_input_tokens": 1800,
   "cache_creation_input_tokens": 0
  },
  "answer": {
-  "business": "Figure Technology Solutions runs a blockchain-based lending platform. HELOCs comprised over 98% of its total loan originations in 2025. It lends under its own brand, licenses its loan origination system (LOS) to partner lenders (307 active partners as of December 31, 2025), and sells loans through its Figure Connect marketplace. It also services the loans it sells.",
+  "business": "Figure Technology Solutions runs a loan origination system (LOS) and the Figure Connect marketplace. Figure lends under its own brand, and partners use the same technology under their brands. HELOCs comprised over 98% of total loan originations in 2025. Figure sells most loans and keeps servicing. In September 2026 it acquired Kiavi, which adds business purpose lending to real estate investors.",
   "priorities": [
    {
-    "priority": "Drive more automation in the application and origination flow",
+    "priority": "Keep the application fast and fully automated",
+    "quote": "This is a result of our entirely automated application process that takes as little as five minutes to complete and as few as five days to fund.",
+    "para_id": "K-003"
+   },
+   {
+    "priority": "Use application data to find more steps to automate",
     "quote": "We analyze the data from tens of thousands of applications flowing through our system to understand opportunities for driving further automation and improvements.",
     "para_id": "K-019"
    },
    {
-    "priority": "Grow the network of partners originating on Figure's technology",
+    "priority": "Grow the network of partners originating on the LOS",
     "quote": "We intend to continue broadening our network of partners that originate with Figure\u2019s technology.",
     "para_id": "K-064"
    },
    {
-    "priority": "Launch new consumer lending products built on the HELOC origination technology",
-    "quote": "We continue to expand our product offerings through the release of new consumer lending products centered around the proven technology utilized in HELOC origination and entrance into the broader capital markets, including a marketplace that allows partners to trade and invest in products across multiple asset classes.",
-    "para_id": "K-064"
-   },
-   {
-    "priority": "Add liquidity for loans originated on its LOS through Figure Connect",
+    "priority": "Add liquidity for LOS loans through Figure Connect",
     "quote": "Our aim with Figure Connect is to enhance liquidity for loans originated on our LOS, and we believe the Guarantor Vehicle will significantly advance this goal.",
     "para_id": "K-008"
    }
@@ -56,82 +57,88 @@
     "para_id": "K-013"
    },
    {
-    "label": "Average production cost per loan",
-    "value": "$717",
-    "period": "Year ended December 31, 2025",
-    "quote": "Additionally, the average production cost per loan was reduced to approximately $717 for the year ended December 31, 2025 from a mortgage industry average of $11,109 as of September 30, 2025, the most recent period available, according to the Mortgage Bankers Association (\u201cMBA\u201d).",
+    "label": "Median time to fund a home equity loan from application",
+    "value": "a median of 10 days",
+    "period": "As of December 31, 2025",
+    "quote": "the time it takes to fund a home equity loan from application has been reduced to a median of 10 days from an industry median of approximately 43 days",
     "para_id": "K-003"
+   },
+   {
+    "label": "Weighted average unpaid principal balance of HELOC loans serviced",
+    "value": "$21.6 billion",
+    "period": "At September 30, 2026",
+    "quote": "increase in the weighted average unpaid principal balance of HELOC loans serviced, rising to $21.6 billion at September 30, 2026",
+    "para_id": "Q-031"
    },
    {
     "label": "Growth in Figure Connect Volume",
     "value": "276.5%",
-    "period": "Three months ended September 30, 2026 vs. same period 2025",
-    "quote": "Ecosystem and technology fees increased $74.1 million, or 207.6%, primarily due to growth of 276.5% in Figure Connect Volume, as well as a $7.3 million increase in program fees due to a $1.7 billion increase in the volume of securitizations for which we earn program fees.",
+    "period": "Three months ended September 30, 2026 vs. same period in 2025",
+    "quote": "primarily due to growth of 276.5% in Figure Connect Volume",
     "para_id": "Q-029"
-   },
-   {
-    "label": "Increase in Partner-branded volume",
-    "value": "149.7%",
-    "period": "Nine months ended September 30, 2026 vs. same period 2025",
-    "quote": "Additionally, Partner-branded gain on sale of loans, net increased by $9.0 million, or 10.7%, during the nine months ended September 30, 2026, compared to the nine months ended September 30, 2025, as a result of a 149.7% increase in Partner-branded volume, offset by a transition towards ecosystem and technology fee revenue as Partners transition to Connect and origination fees increased $2.0 million as compared to the nine months ended September 30, 2025.",
-    "para_id": "Q-039"
    }
   ],
   "fits": [
    {
     "capability_id": "connect",
     "fit": "some",
-    "why": "Figure wants more automation in its application flow, and its LOS gives partners application submission and verification. Live outside-debt balances could prefill HELOC applications for Figure and its partners. But Figure already automates much of this, and the filing never names debt capture as a problem. So the link is real but indirect.",
+    "why": "The filing stresses an automated application that takes as little as five minutes. It also says Figure studies application data to find more automation. Liability prefill would add outside debt balances at that step. The link is indirect. The filing names no problem with debt data, and the LOS already automates income verification and offers partners verification of application information.",
     "evidence": [
-     "K-019",
      "K-003",
+     "K-019",
      "K-067",
      "K-072"
     ],
-    "first_question": "How do you capture and check an applicant's existing debts today, and does that step slow down HELOC applications for you or your partners?"
+    "first_question": "Which outside debt data does the LOS collect at application today, and which third party verification tools supply it?"
    },
    {
     "capability_id": "signals",
     "fit": "some",
-    "why": "Figure services the HELOCs it sells and lets customers redraw without closing costs. Outside-debt alerts could help time redraw outreach to existing borrowers. The filing does not name a retention or cross-sell goal, so this is indirect.",
+    "why": "Figure services a large HELOC book, with a weighted average unpaid principal balance of HELOC loans serviced of $21.6 billion at September 30, 2026. The filing says the platform lets customers redraw without closing or out of pocket costs. The filing names no goal for offers to existing borrowers, and many serviced loans are owned by third parties.",
     "evidence": [
      "K-003",
-     "K-071"
+     "K-071",
+     "Q-014",
+     "Q-031"
     ],
-    "first_question": "Do you market redraws to existing HELOC borrowers, and what triggers that outreach today?"
+    "first_question": "Does Figure or its partners make redraw or new loan offers to existing HELOC borrowers today, and what triggers them?"
    },
    {
     "capability_id": "payoff",
     "fit": "none",
-    "why": "The filing does not say HELOC proceeds are used to pay off other debts. It does not describe paying creditors at funding. No evidence for this capability.",
-    "evidence": [],
-    "first_question": "How are HELOC draws disbursed today, and do any go straight to a borrower's other creditors?"
+    "why": "The filings do not describe debt consolidation or sending loan proceeds to other creditors. They do not say who disburses funds beyond noting third party payment processing tools.",
+    "evidence": [
+     "K-072"
+    ],
+    "first_question": "How often are HELOC draws used to pay off other debts, and how are those funds disbursed today?"
    },
    {
     "capability_id": "line",
     "fit": "none",
-    "why": "The filing names no plan to raise limits or reprice existing lines. It notes that Regulation Z limits changing HELOC terms after origination, which works against this use.",
+    "why": "The filings name no goal for line increases or repricing. They note that Truth in Lending rules limit a creditor's ability to change the terms of a HELOC after origination.",
     "evidence": [
      "K-026"
     ],
-    "first_question": "Do you ever raise limits or reprice HELOCs after origination, given the Regulation Z limits you describe?"
+    "first_question": "Does Figure ever adjust HELOC limits or rates after origination, and under what rules?"
    },
    {
     "capability_id": "wallet",
     "fit": "none",
-    "why": "The filing describes no card or rewards products. No evidence for this capability.",
-    "evidence": [],
-    "first_question": "Are card or rewards products anywhere on your roadmap?"
+    "why": "The filings describe no credit card or rewards product. Figure Pay credit loans are mentioned only as loans sold in the past.",
+    "evidence": [
+     "K-071"
+    ],
+    "first_question": "Are any card or payment products planned for Figure's consumer customers?"
    }
   ],
-  "already_in_place": "Figure runs its own LOS with an automated application process. It automates income verification, uses an automatic valuation model instead of appraisals, and uses digital lien matching instead of title search. It runs its own underwriting and pays for third-party information verification and fraud tools. It also services the loans it sells. Any pitch should be a data feed into this LOS, not a replacement for its verification flow.",
+  "already_in_place": "The LOS automates income verification, uses an automatic valuation model, and uses digital lien matching instead of a title search. The partner platform includes verifying information in submitted applications and risk underwriting. Figure uses third party systems for information verification, fraud detection and payment processing. Figure sells HELOCs with servicing rights retained and services them. The filings do not say who pays borrowers' other creditors at funding, or whether that happens at all.",
   "top_initiative": {
    "capability_id": "connect",
-   "initiative": "Liability prefill inside Figure's LOS for HELOC applications, available to both Figure-branded and partner-branded flows.",
-   "why_now": "Figure says it studies data from tens of thousands of applications to find further automation. Partner-branded volume rose 149.7% in the nine months ended September 30, 2026. Figure also wants to keep broadening its partner network, so any step removed from the application would apply across partners.",
-   "what_to_test_first": "Run a read-only, consented pull on a sample of recent Figure-branded HELOC applications. Compare the returned balances to the debts Figure captured. Measure match rate and which fields could be prefilled. Make no change to underwriting decisions."
+   "initiative": "Add consented liability prefill to the HELOC application on the LOS, starting with Figure's own branded channel.",
+   "why_now": "The filing says the automated application takes as little as five minutes and that Figure studies data from tens of thousands of applications to find more automation. The LOS also serves 307 active partners, so a proven step could later reach them.",
+   "what_to_test_first": "Run a read only shadow pull on a sample of consented applications, with a holdout group. Compare returned debt balances with what current verification finds. Do not change decisions or the applicant flow. Measure match rate and manual steps avoided."
   },
-  "brief": "Figure is growing its HELOC platform through its own brand, partner lenders on its LOS, and the Figure Connect marketplace. Partner-branded volume rose 149.7% in the nine months ended September 30, 2026. Figure says it studies application data to find more automation. That is where liability connect fits: live outside-debt balances could prefill HELOC applications for Figure and its partners. Figure already automates income verification, valuation and lien checks, so pitch this as a data feed into its LOS, not a replacement. First test: a read-only, consented pull on a sample of recent applications, compared with the debts Figure captures today. Risk: the filing never names debt capture as a pain point, so the gain on a secured, already automated product may be small."
+  "brief": "Figure runs an automated HELOC origination system used by itself and 307 active partners. HELOCs comprised over 98% of total loan originations in 2025. The filing says the application takes as little as five minutes and that Figure looks for more steps to automate. Liability connect fits there, but indirectly. The LOS already automates income verification and offers partners verification of application data. Portfolio signals has a weaker link through the serviced HELOC book and the redraw feature. Payoff, line and wallet have no support in the filings. A first test would be a read only shadow pull on consented applications, compared with current verification, with no change to decisions. One risk: existing verification tools may already cover most of this, so the added value may be small."
  },
- "cost_usd": 0.133
+ "cost_usd": 0.139
 }

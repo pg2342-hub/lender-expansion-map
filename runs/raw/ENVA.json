@@ -1,147 +1,143 @@
 {
  "ticker": "ENVA",
- "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
+ "batch": "msgbatch_01TUFP9qxpkeTaDPcdTYqoY1",
+ "run_date": "2026-12-04",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
   "input_tokens": 32533,
-  "output_tokens": 7980,
+  "output_tokens": 10744,
   "cache_read_input_tokens": 0,
-  "cache_creation_input_tokens": 1621
+  "cache_creation_input_tokens": 1800
  },
  "answer": {
-  "business": "Online lender to consumers and small businesses that have limited access to bank credit. Brands include CashNetUSA, NetCredit, OnDeck and Headway Capital. Products are installment loans and lines of credit in the U.S. and Brazil. It extended approximately $7.8 billion in credit or financing to borrowers in 2025.",
+  "business": "Enova is an online lender to consumers and small businesses that have bank accounts but limited access to traditional credit. It operates in the United States and Brazil under brands including CashNetUSA, NetCredit, OnDeck and Headway Capital. Its products are installment loans and line of credit accounts. It extended approximately $7.8 billion in credit or financing to borrowers in 2025 and approximately $7.2 billion in the nine months ended September 30, 2026.",
   "priorities": [
    {
-    "priority": "Win more new customers in markets it already serves",
-    "quote": "Increase penetration in existing markets through strong brands and direct marketing.",
-    "para_id": "K-025"
+    "priority": "Spend on marketing to capture demand and grow originations",
+    "quote": "Marketing expense increased $97.5 million, or 18.6%, to $621.1 million in 2025 compared to $523.6 million in 2024, due primarily to a strategic effort to capture demand.",
+    "para_id": "K-057"
    },
    {
-    "priority": "Keep generating repeat business from returning customers",
+    "priority": "Win repeat business from returning customers",
     "quote": "We have been able to consistently acquire new customers and successfully generate repeat business from returning customers when they need financing.",
-    "para_id": "Q-006"
+    "para_id": "K-005"
    },
    {
-    "priority": "Fast decisions and fast funding",
-    "quote": "If a loan or financing is approved, we or our lending partner typically fund the loan or financing the next business day or, in some cases, the same day.",
-    "para_id": "Q-007"
-   },
-   {
-    "priority": "Launch new products for underserved borrowers",
+    "priority": "Reach new customer groups through new products and services",
     "quote": "We plan to attract new categories of consumers and small businesses not well served by traditional lenders through the introduction of new products and services.",
     "para_id": "K-026"
+   },
+   {
+    "priority": "Keep applications convenient with quick approval decisions",
+    "quote": "We believe that the online convenience of our products and our 24/7 availability to accept applications with quick approval decisions are important to our customers.",
+    "para_id": "K-005"
    }
   ],
   "figures": [
    {
-    "label": "Credit or financing extended",
+    "label": "Credit or financing extended to borrowers",
     "value": "$7.8 billion",
-    "period": "2025",
+    "period": "Year 2025",
     "quote": "In 2025, we extended approximately $7.8 billion in credit or financing to borrowers.",
     "para_id": "K-001"
    },
    {
-    "label": "Combined consumer loans and finance receivables ending balance",
+    "label": "Credit or financing extended to borrowers",
+    "value": "$7.2 billion",
+    "period": "Nine months ended September 30, 2026",
+    "quote": "In 2025, we extended approximately $7.8 billion in credit or financing to borrowers and for the nine months ended September 30, 2026, we extended approximately $7.2 billion in credit or financing to borrowers.",
+    "para_id": "Q-002"
+   },
+   {
+    "label": "Ending balance of combined consumer loans and finance receivables",
     "value": "$1,913.3 million",
     "period": "As of September 30, 2026",
     "quote": "The ending balance, including principal and accrued fees/interest outstanding, of combined consumer loans and finance receivables at September 30, 2026 increased 23.7% to $1,913.3 million compared to $1,546.7 million at September 30, 2025, due primarily to originations outpacing repayments.",
     "para_id": "Q-042"
    },
    {
-    "label": "Consumer charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance",
+    "label": "Consumer portfolio charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance",
     "value": "15.1%",
     "period": "Quarter ended September 30, 2026",
-    "quote": "charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter",
+    "quote": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025, and charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter.",
     "para_id": "Q-043"
    },
    {
-    "label": "Consumer loans greater than 30 days delinquent",
+    "label": "Consumer portfolio loans greater than 30 days delinquent",
     "value": "8.6%",
     "period": "As of September 30, 2026",
-    "quote": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025",
+    "quote": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025, and charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter.",
     "para_id": "Q-043"
    },
    {
     "label": "Marketing expense",
-    "value": "$229.7 million",
-    "period": "Quarter ended September 30, 2026",
-    "quote": "Marketing expense increased to $229.7 million in the current quarter compared to $147.4 million in the prior year quarter due primarily to growth in the overall business with higher online advertising costs intended to capture increasing market demand for both our consumer and small business loan products and higher commissionable originations in our small business portfolio.",
-    "para_id": "Q-049"
-   },
-   {
-    "label": "Consumer line of credit limit range",
-    "value": "$100 and $7,000",
-    "period": "As of the 10-Q for September 30, 2026",
-    "quote": "Line of credit accounts allow customers to draw on their unsecured line of credit in increments of their choosing up to their credit limit, which ranges between $100 and $7,000.",
-    "para_id": "Q-012"
+    "value": "$621.1 million",
+    "period": "Year 2025",
+    "quote": "Marketing expense increased $97.5 million, or 18.6%, to $621.1 million in 2025 compared to $523.6 million in 2024, due primarily to a strategic effort to capture demand.",
+    "para_id": "K-057"
    }
   ],
   "fits": [
    {
     "capability_id": "connect",
     "fit": "some",
-    "why": "Underwriting already weighs the amount and status of an applicant's outstanding debt. Applications come in online and through lead providers. Prefill with live balances could feed that factor and support quick decisions. But the lender already uses third-party data and its own engine. The filing names no application friction problem.",
+    "why": "Consumer underwriting may consider the amount and status of an applicant's outstanding debt. The lender also says quick approval decisions matter to its customers. Live liability data could feed that factor at application. The link is indirect. The filing names no prefill or debt verification problem, and the lender runs its own decision engine and already works with multiple vendors on application checks.",
     "evidence": [
-     "K-031",
-     "Q-006",
-     "K-036",
-     "K-022"
+     "K-031: We use a combination of numerous factors when evaluating a potential consumer loan applicant, which may include a consumer\u2019s income, rent or mortgage payment amount, employment history, external credit reporting agency scores, amount and status of outstanding debt and other recurring expenditures",
+     "K-033: Working together with multiple vendors, our systems first determine whether customer information submitted matches other indicators regarding the application and that the applicant can authorize transactions for the submitted bank account.",
+     "K-005: We believe that the online convenience of our products and our 24/7 availability to accept applications with quick approval decisions are important to our customers."
     ],
-    "first_question": "How do you get the amount and status of an applicant's outstanding debt today, and where do online applicants drop off?"
+    "first_question": "What source does the decision engine use today for an applicant's outstanding debt, and where does that data fall short?"
    },
    {
     "capability_id": "signals",
     "fit": "some",
-    "why": "The filing names repeat business as a goal. It also says new customers default at a higher rate than returning customers. Outside-debt signals could help time offers to past borrowers. But its own decision engine already makes marketing decisions across the customer relationship and markets to its own customer base. Our data would be an added feed, not a new system.",
+    "why": "The lender names repeat business from returning customers as a strength. It says new customers typically default at a higher rate than returning customers. Its decision engine makes automated marketing decisions throughout the customer relationship. Changes in outside debts could be one more input to those decisions. The lender already runs this engine itself, so the fit is as a data input, not a replacement.",
     "evidence": [
-     "Q-006",
-     "K-055",
-     "K-030",
-     "K-021"
+     "K-005: We have been able to consistently acquire new customers and successfully generate repeat business from returning customers when they need financing.",
+     "K-055: Lower originations, particularly to new customers, which typically default at a higher percentage than returning customers, generally result in lower delinquencies and charge-offs as the book is more seasoned.",
+     "K-022: We have developed a fully integrated decision engine that evaluates and rapidly makes credit and other determinations throughout the customer relationship, including automated decisions regarding marketing, underwriting, customer contact and collections.",
+     "K-021: This database allows us to market to a customer base with an established borrowing history as well as to better evaluate and underwrite new customers, leading to better loan performance."
     ],
-    "first_question": "What does your engine see about a past customer's outside debts between loans, and how do you pick who gets a repeat offer?"
+    "first_question": "What triggers a new offer to a past or current customer today, and does any outside debt data feed that decision?"
    },
    {
     "capability_id": "payoff",
     "fit": "none",
-    "why": "Loan proceeds go to the customer's bank account. The filing names no debt consolidation product and no plan to pay creditors directly.",
+    "why": "The filing says nearly all approved customers choose to have funds deposited in their bank account. It does not describe debt consolidation loans or paying other creditors at funding. There is no evidence for this capability in the excerpts.",
     "evidence": [
-     "K-027",
-     "Q-009"
+     "K-027: When a customer is approved for a new loan, nearly all customers choose to have funds promptly deposited in their bank account",
+     "Q-009: Our online financing products and services provide customers with a deposit of funds to their bank account in exchange for a commitment to repay the amount deposited plus fees and/or interest."
     ],
-    "first_question": "Do you know how many consumer installment borrowers use proceeds to pay off cards or other loans?"
+    "first_question": "Do any consumer installment borrowers use proceeds to pay off other debts, and does the lender track this?"
    },
    {
     "capability_id": "line",
     "fit": "some",
-    "why": "The lender offers consumer lines of credit with limits that range between $100 and $7,000. Some products have risk-tiered rates and performance-based rate reduction features. These decisions already run through its in-house engine using its own performance data. Outside-debt data could add to them. The filing does not call limit or rate decisions a problem.",
+    "why": "The lender offers consumer and small business line of credit accounts. It says some products offer performance-based rate reduction features. The filing does not describe how or when credit limits are raised. Outside debt data could inform limit and rate decisions, but the link is indirect, and the existing rate features appear tied to performance on the lender's own products.",
     "evidence": [
-     "Q-012",
-     "K-026",
-     "K-030"
+     "K-010: Line of credit accounts allow customers to draw on their unsecured line of credit in increments of their choosing up to their credit limit, which ranges between $100 and $7,000.",
+     "K-053: We also weigh the impact of relevant, internal business decisions on the portfolio."
     ],
-    "first_question": "What data drives limit increases and performance-based rate reductions on your consumer lines today?"
+    "first_question": "How are line limits and rate reductions decided today, and does any data beyond the customer's payment history with the lender go into them?"
    },
    {
     "capability_id": "wallet",
     "fit": "none",
-    "why": "The lender offers no card or rewards products. Debit cards appear only as a repayment method.",
-    "evidence": [
-     "K-027",
-     "K-037"
-    ],
-    "first_question": "Is any card or rewards product on the roadmap?"
+    "why": "The filing describes no credit card, rewards or card payments product. The products are installment loans, line of credit accounts and money transfer. There is no evidence for this capability in the excerpts.",
+    "evidence": [],
+    "first_question": "Is there any plan for a card or rewards product among the new products and services the lender intends to evaluate?"
    }
   ],
-  "already_in_place": "Enova runs its own decision engine with machine learning models. The engine makes automated marketing, underwriting, fraud, customer contact and collection decisions across the customer relationship, using its own data and third-party sources. Underwriting already considers the amount and status of outstanding debt. It markets to its own base of past borrowers. Loan funds go to the customer's bank account. So every fit is a data feed into its existing systems, not a replacement.",
+  "already_in_place": "The lender runs its own decision engine for marketing, underwriting, customer contact and collections, built on its own customer data and data from outside sources. It works with multiple vendors to check that application details match other indicators and that the applicant can authorize transactions on the submitted bank account. It monitors portfolio performance itself. The filing says nearly all approved customers choose to have funds deposited in their own bank account; it does not say the lender pays other creditors. Some products already offer performance-based rate reduction features. Any capability here would act as a data input to these in-house systems, not a replacement for them.",
   "top_initiative": {
    "capability_id": "signals",
-   "initiative": "Outside-debt signals on past and current consumer borrowers, fed into Enova's existing decision engine to time repeat-loan offers.",
-   "why_now": "The filing names repeat business from returning customers as a goal. It also says returning customers default at a lower rate than new ones. Marketing expense rose to $229.7 million in the quarter ended September 30, 2026, from $147.4 million in the prior year quarter. Better timing on its own base could lower reliance on paid acquisition.",
-   "what_to_test_first": "A read-only backtest. Enova sends a consented, permissible-purpose file of past consumer borrowers. We return historical outside-debt signals. Its analytics team checks whether the signals add lift to its current repeat-borrower models for reborrowing and default. If lift shows, run a small holdout on live offers. No changes to underwriting or funding."
+   "initiative": "Test outside debt signals as an added input to the lender's marketing decisions for returning consumer customers.",
+   "why_now": "Marketing expense was $621.1 million in 2025, driven by a strategic effort to capture demand. The lender names repeat business from returning customers as a strength and says returning customers typically default less than new ones. In the consumer portfolio, charge-offs (net of recoveries) were 15.1% of average combined loan and finance receivable balance in the quarter ended September 30, 2026. Better timing of offers to returning customers relates to both marketing cost and credit.",
+   "what_to_test_first": "A read-only retro study. Pull outside debt attributes for a sample of past consumer customers, with proper consent, and compare signal timing with when those customers actually returned and how their loans performed. Keep a holdout scored only by the existing engine. Make no change to live offers."
   },
-  "brief": "Enova is an online lender growing fast. It extended approximately $7.8 billion in credit or financing in 2025. Marketing expense rose to $229.7 million in the quarter ended September 30, 2026. The filings name three goals: more new customers, repeat business from returning customers, and fast decisions. Enova runs its own decision engine, and its underwriting already weighs outstanding debt. So any fit is an added data feed, not a new system. The best fit is signals on past borrowers, because the filing says returning customers default less than new ones. Line repricing and application prefill are secondary. Payoff and wallet have no support in the filing. First test: a read-only backtest of outside-debt signals against Enova's repeat-borrower models. Risk: its engine may already capture most of this lift."
+  "brief": "Enova is growing originations in consumer and small business lending. It extended approximately $7.8 billion in credit or financing in 2025 and approximately $7.2 billion in the nine months ended September 30, 2026. Marketing expense was $621.1 million in 2025, driven by a strategic effort to capture demand. The lender values repeat business and says returning customers typically default less than new ones. The clearest fit is portfolio signals as an extra input to its marketing decisions for returning customers. Liability connect and line management fit only indirectly. Payoff and wallet show no evidence in the filing. A first test is a read-only retro study on past consumer customers with a holdout. Risk: the lender already runs its own decision engine with outside data, so added lift may be small."
  },
- "cost_usd": 0.1489
+ "cost_usd": 0.177
 }

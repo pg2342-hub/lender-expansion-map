@@ -1,34 +1,35 @@
 {
  "ticker": "PGY",
- "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
+ "batch": "msgbatch_01TUFP9qxpkeTaDPcdTYqoY1",
+ "run_date": "2026-12-04",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
   "input_tokens": 34321,
-  "output_tokens": 5303,
-  "cache_read_input_tokens": 1621,
+  "output_tokens": 4993,
+  "cache_read_input_tokens": 1800,
   "cache_creation_input_tokens": 0
  },
  "answer": {
-  "business": "Pagaya is an AI lending technology network, not a direct lender. Partner banks and fintechs send loan applications through Pagaya's APIs. Pagaya's models help them approve more applicants in personal loans, auto and point-of-sale. The resulting loans are sold into funds, ABS and forward flow vehicles. Pagaya earns fees mainly on Network Volume, which was $3.6 billion for the three months ended September 30, 2026. Partners own marketing and the customer relationship.",
+  "business": "Pagaya runs an AI and data network that helps bank and fintech Partners decide on personal loan, auto loan and point of sale applications. The loans are then sold to investors through Financing Vehicles. Pagaya earns fees on Network Volume, which increased by 29% to $3.6 billion for the three months ended September 30, 2026. Partners, not Pagaya, handle marketing and customer interaction.",
   "priorities": [
    {
-    "priority": "Product-led growth through plug-and-play products for lenders, including FastPass",
-    "quote": "We are focused on perfecting and expanding our suite of solutions\u2014such as Direct Marketing Engine, Affiliate Optimizer, and FastPass\u2014to solve fundamental challenges for lenders.",
+    "priority": "Product-led growth through plug-and-play products such as FastPass, Affiliate Optimizer and Direct Marketing Engine",
+    "quote": "Our strategy for the next phase of our development is centered on product-led growth.",
     "para_id": "K-018"
    },
    {
-    "priority": "Remove verification friction for qualified borrowers without loosening credit",
+    "priority": "Move existing Partners from one product to several",
+    "quote": "We are focused on expanding our relationships with existing Partners by transitioning them from single-product users to multi-product Partners.",
+    "para_id": "K-019"
+   },
+   {
+    "priority": "Remove verification friction for qualified borrowers through FastPass",
     "quote": "By removing friction from the verification steps for qualified borrowers, this product improves the customer experience while maintaining credit discipline.",
     "para_id": "K-013"
    },
    {
-    "priority": "Keep access to complete, accurate borrower and third-party data for its AI models",
-    "quote": "Our proprietary AI technology relies in part on the use of our Partners\u2019 borrower data and third-party data, and if we lose the ability to use such data, or if such data contains gaps or inaccuracies, our business could be adversely affected.",
-    "para_id": "K-049"
-   },
-   {
-    "priority": "Build a through-the-cycle business with disciplined underwriting",
+    "priority": "Build a business that holds up through the credit cycle with disciplined underwriting",
     "quote": "We remain committed to building a through-the-cycle business capable of withstanding fluctuations in the macroeconomic environment.",
     "para_id": "K-021"
    }
@@ -38,108 +39,106 @@
     "label": "Network Volume",
     "value": "$3.6 billion",
     "period": "Three months ended September 30, 2026",
-    "quote": "increased by 29% to $3.6 billion for the three months ended September 30, 2026 from $2.8 billion for the three months ended September 30, 2025",
-    "para_id": "Q-032"
+    "quote": "growth in Network Volume, which increased by 29% to $3.6 billion for the three months ended September 30, 2026 from $2.8 billion for the three months ended September 30, 2025.",
+    "para_id": "Q-029"
    },
    {
     "label": "Network Volume",
     "value": "$9.8 billion",
     "period": "Nine months ended September 30, 2026",
-    "quote": "Network Volume, which increased by 24% to $9.8 billion for the nine months ended September 30, 2026 from $7.9 billion for the nine months ended September 30, 2025",
+    "quote": "the growth in Network Volume, which increased by 24% to $9.8 billion for the nine months ended September 30, 2026 from $7.9 billion for the nine months ended September 30, 2025.",
     "para_id": "Q-036"
    },
    {
     "label": "Network Volume",
     "value": "$10.5 billion",
     "period": "Year ended December 31, 2025",
-    "quote": "Network Volume, which increased by 9% from $9.7 billion for the year ended December 31, 2024 to $10.5 billion for the year ended December 31, 2025",
+    "quote": "the growth in Network Volume, which increased by 9% from $9.7 billion for the year ended December 31, 2024 to $10.5 billion for the year ended December 31, 2025.",
     "para_id": "K-081"
    },
    {
     "label": "Application volume evaluated since inception",
     "value": "$4.6 trillion",
-    "period": "Since inception, as of the 10-Q for the period ended September 30, 2026",
+    "period": "Since inception, as of the 10-Q for September 30, 2026",
     "quote": "Since inception, we have evaluated more than $4.6 trillion in application volume.",
     "para_id": "Q-015"
    },
    {
     "label": "Revenue from fees",
-    "value": "$1,026.8 million",
-    "period": "Nine months ended September 30, 2026",
-    "quote": "Revenue from fees for the nine months ended September 30, 2026 increased by $86.5 million, or 9%, to $1,026.8 million, compared to $940.3 million for the nine months ended September 30, 2025.",
-    "para_id": "Q-036"
+    "value": "$362.2 million",
+    "period": "Three months ended September 30, 2026",
+    "quote": "Revenue from fees for the three months ended September 30, 2026 increased by $22.3 million, or 7%, to $362.2 million, compared to $339.9 million for the three months ended September 30, 2025.",
+    "para_id": "Q-029"
    },
    {
-    "label": "Credit-related impairment losses on risk retention holdings (consolidated VIEs, noncontrolling interests)",
-    "value": "$15.2 million",
-    "period": "Nine months ended September 30, 2026",
-    "quote": "This amount was primarily driven by $15.2 million of credit-related impairment losses on the risk retention holdings during the current period.",
-    "para_id": "Q-041"
+    "label": "Revenue from fees",
+    "value": "$1,261.3 million",
+    "period": "Year ended December 31, 2025",
+    "quote": "Revenue from fees increased by $256.8 million, or 26%, to $1,261.3 million for the year ended December 31, 2025 from $1,004.6 million for the year ended December 31, 2024.",
+    "para_id": "K-081"
    }
   ],
   "fits": [
    {
     "capability_id": "connect",
-    "fit": "strong",
-    "why": "The filing names FastPass, a product built to remove friction from borrower verification. It also says lenders want to use data to improve verification of credit history and to automate workflows. Live, consented liability balances serve that directly. Pagaya also flags data gaps and inaccuracies as a risk. Caveat: Partners own the application and the customer, so prefill would run through Partner integrations.",
+    "fit": "some",
+    "why": "FastPass is a named product meant to remove friction from verification steps for qualified borrowers, and the filing says providers want better verification of credit history. Live liability data could feed those steps. The link is indirect because Partners own the application and customer interaction, and Pagaya already runs its own data network.",
     "evidence": [
      "K-013",
      "K-017",
-     "K-018",
      "K-049",
      "Q-024"
     ],
-    "first_question": "Which FastPass verification steps for debts and obligations take the most time or cause the most drop-off today, and what data do you use to clear them?"
+    "first_question": "Which verification steps in FastPass still slow down qualified borrowers, and does debt or balance verification sit among them?"
    },
    {
     "capability_id": "signals",
     "fit": "some",
-    "why": "The filing shows concern about borrower stress, delinquencies and charge-offs, and it reports credit-related impairment losses on risk retention holdings. Outside-debt signals on funded borrowers could inform that. But Pagaya does not describe servicing or making offers to existing borrowers. Its Direct Marketing Engine targets new customers using its own data network. The link is indirect.",
+    "why": "The filing warns that higher rates could strain borrowers' ability to service debt and lead to more delinquencies. Pagaya holds risk retention in its securitizations. Direct Marketing Engine targets new customers, not existing borrowers, so the link to alerts on existing borrowers is indirect.",
     "evidence": [
      "Q-018",
-     "Q-041",
      "K-012",
-     "K-021"
+     "Q-052",
+     "K-019"
     ],
-    "first_question": "After a loan is sold into a Financing Vehicle, does Pagaya or the Partner monitor borrowers' outside debts, and who would act on an alert?"
+    "first_question": "Does Pagaya or its Partners watch outside debt changes on borrowers already in the Financing Vehicles, and who would act on such a signal?"
    },
    {
     "capability_id": "payoff",
     "fit": "none",
-    "why": "The excerpts mention personal loans but say nothing about debt consolidation or paying creditors at funding. Partners originate and fund the loans. There is no evidence to support this fit.",
+    "why": "The filing names personal loans but says nothing about debt consolidation or sending proceeds to creditors. It does not say who disburses loan proceeds.",
     "evidence": [
-     "K-002",
-     "Q-024"
+     "Q-019"
     ],
-    "first_question": "Do any Partners on your personal loan network fund debt consolidation loans, and who handles the disbursement?"
+    "first_question": "What share of Partner personal loans are used to consolidate card or loan debt, and who handles disbursement today?"
    },
    {
     "capability_id": "line",
     "fit": "none",
-    "why": "The filing lists personal loans, auto loans and point-of-sale receivables. It names no revolving credit lines or repricing of existing borrowers.",
+    "why": "The asset classes named are personal loans, auto loans and point of sale receivables. The filing names no credit line or repricing product.",
     "evidence": [
      "Q-019"
     ],
-    "first_question": "Are any Partners asking you to support line or rate decisions on existing borrowers?"
+    "first_question": "Do any Partners use the network for revolving products where limit or rate changes would apply?"
    },
    {
     "capability_id": "wallet",
     "fit": "none",
-    "why": "The filing names no card products, rewards or payments business.",
+    "why": "The filing names no card, rewards or payments product.",
     "evidence": [
      "Q-019"
     ],
-    "first_question": "Is a card product part of your plans for new asset classes?"
+    "first_question": "Is a card product among the new asset classes Partners want to launch?"
    }
   ],
-  "already_in_place": "Pagaya runs its own AI and data network. Its models learn from Partner application data and third-party data. It integrates with Partners through APIs. It already has FastPass for verification and a Direct Marketing Engine that uses its own data network to target new customers. Partners, not Pagaya, handle marketing and customer interaction. Our data should feed FastPass and its models as an extra input. It should not be pitched as a replacement for its decisioning or marketing tools.",
+  "already_in_place": "Pagaya runs its own AI and data network and integrates with Partners via APIs. Its models rely in part on Partners' borrower data and third party data. It offers FastPass to reduce verification friction. Partners are responsible for marketing and customer interaction. The filing does not say who disburses loan proceeds or whether anyone pays creditors directly.",
   "top_initiative": {
    "capability_id": "connect",
-   "initiative": "Offer consented, live liability balances as a data input to FastPass. The goal is to clear debt-related verification steps for qualified borrowers faster and fill gaps in third-party data.",
-   "why_now": "Pagaya says its strategy is product-led growth, and it names FastPass as a focus product. It says FastPass exists to remove verification friction while keeping credit discipline. It also lists gaps or inaccuracies in borrower and third-party data as a business risk. Network Volume was $3.6 billion for the three months ended September 30, 2026, so small gains in verification speed apply to a large flow.",
-   "what_to_test_first": "Run a read-only shadow test with a single willing Partner. On a slice of consenting FastPass applicants, pull liabilities in parallel without changing any decision. Compare our balances with what the Partner and bureau data show. Measure match rates, missing debts found, and which verification steps could have been skipped. Keep a holdout slice with no pull as the baseline."
+   "initiative": "Test whether consented live liability data can shorten FastPass verification steps for qualified personal loan borrowers on one Partner flow.",
+   "why_now": "The filing puts product-led growth and FastPass at the center of strategy, and it names verification friction as the problem FastPass solves. Network Volume increased by 29% to $3.6 billion for the three months ended September 30, 2026, so verification speed touches a growing flow.",
+   "what_to_test_first": "A read only backtest on a sample of past applications from one Partner. Pull liabilities with consent, compare them to the data already used, and measure match rate and how many verification steps could have been skipped. Keep a holdout with no change to decisions."
   },
-  "brief": "Pagaya is an AI lending network, not a direct lender. Partners send applications through its APIs. It reported Network Volume of $3.6 billion for the three months ended September 30, 2026. Its stated strategy is product-led growth, with FastPass named as a focus product. FastPass is meant to remove verification friction for qualified borrowers while keeping credit discipline. Connect fits here: consented, live liability balances can clear debt checks and fill data gaps the filing calls a risk. Signals is a weaker, indirect fit tied to credit performance. Payoff, line and wallet have no support in the filing. First test: a read-only shadow pull on consenting FastPass applicants at a single Partner, with a holdout. Risk: Partners own the customer and the application, so adoption depends on Partner buy-in and consent flows."
+  "brief": "Pagaya helps bank and fintech Partners approve more personal loan, auto and point of sale applications, then sells the loans to investors. Network Volume increased by 29% to $3.6 billion for the three months ended September 30, 2026. The stated strategy is product-led growth and moving Partners to several products. The clearest fit is liability connect behind FastPass, which the filing says removes friction from verification steps for qualified borrowers. Portfolio signals fit indirectly, given the filing's warning about strained borrowers. Payoff, line and wallet have no support in the filing. First test: a read only backtest on one Partner's past applications with a holdout. Risk: Partners own the customer and consent, and the models are static, so any new input needs testing, validation and governance approval."
  },
- "cost_usd": 0.1218
+ "cost_usd": 0.1188
 }

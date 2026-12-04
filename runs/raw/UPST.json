@@ -1,79 +1,80 @@
 {
  "ticker": "UPST",
- "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
+ "batch": "msgbatch_01TUFP9qxpkeTaDPcdTYqoY1",
+ "run_date": "2026-12-04",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
   "input_tokens": 32349,
-  "output_tokens": 10153,
-  "cache_read_input_tokens": 1621,
+  "output_tokens": 7971,
+  "cache_read_input_tokens": 1800,
   "cache_creation_input_tokens": 0
  },
  "answer": {
-  "business": "Upstart runs an AI lending marketplace. Banks, credit unions and institutional investors fund the loans. Products include personal loans, small dollar loans, auto loans, HELOCs and a new revolving product called Cash Line. Upstart builds its own underwriting models and services substantially all loans on its marketplace.",
+  "business": "Upstart runs an AI lending marketplace. Its models underwrite loans that banks, credit unions and institutional investors fund, and in some cases Upstart holds loans on its own balance sheet. Products include personal loans, small dollar loans, Cash Line (which the 10-Q calls a new unsecured revolving credit product), auto loans and HELOCs. Consumers reach it mainly through Upstart.com and through auto dealerships that use Upstart Auto Finance software.",
   "priorities": [
    {
-    "priority": "Become an always-on store for credit that approves borrowers instantly at the right price",
-    "quote": "Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
-    "para_id": "K-001"
-   },
-   {
-    "priority": "Keep automating the application and origination process",
-    "quote": "We believe this growth has been driven in part by our ability to streamline and automate the loan application and origination process on our platform.",
-    "para_id": "Q-025"
-   },
-   {
-    "priority": "Expand products, including the new revolving Cash Line",
+    "priority": "Grow the product set, including the new revolving credit product Cash Line",
     "quote": "Unsecured loans include personal loans, small dollar loans, and our new unsecured revolving credit product, Cash Line.",
     "para_id": "Q-002"
    },
    {
-    "priority": "Manage rising macroeconomic credit risk",
-    "quote": "Subsequent to September 30, 2026, UMI increased to approximately 1.53, indicating an incremental increase in macroeconomic risk.",
-    "para_id": "Q-012"
+    "priority": "Keep raising automation by removing manual steps",
+    "quote": "Automation improvements were due in large part to product, engineering and machine learning enhancements to eliminate previously manual processes.",
+    "para_id": "K-015"
+   },
+   {
+    "priority": "Expand into broader borrower segments while keeping underwriting disciplined",
+    "quote": "primarily driven by our continued expansion into broader borrower segments, which increased application volumes at a faster rate than originations as we maintained disciplined underwriting",
+    "para_id": "Q-020"
+   },
+   {
+    "priority": "Use AI for verification, fraud detection and loan stacking detection",
+    "quote": "Beyond core underwriting, we apply our proprietary AI models to other areas of our business, such as income and identity verification, fraud detection, and identifying loan stacking behavior, among others.",
+    "para_id": "Q-004"
    }
   ],
   "figures": [
    {
-    "label": "Loans fully automated",
+    "label": "Originations, Dollars",
+    "value": "$11,790.1 million",
+    "period": "Nine months ended September 30, 2026",
+    "quote": "a 51% increase in the Originations, Dollars from $7,808.3 million in the nine months ended September 30, 2025 to $11,790.1 million in the same period in 2026",
+    "para_id": "Q-041"
+   },
+   {
+    "label": "Share of loans fully automated",
     "value": "91%",
     "period": "Nine months ended September 30, 2026",
     "quote": "For example, during the nine months ended September 30, 2026, 91% of loans on our platform were fully automated, with no human intervention by Upstart.",
     "para_id": "Q-004"
    },
    {
-    "label": "Originations, Dollars",
-    "value": "$11,790.1 million",
-    "period": "Nine months ended September 30, 2026",
-    "quote": "The increase in platform and referral fees, net was primarily driven by a 51% increase in the Originations, Dollars from $7,808.3 million in the nine months ended September 30, 2025 to $11,790.1 million in the same period in 2026, partially offset by higher loan premium fees and loan trailing fees.",
-    "para_id": "Q-041"
-   },
-   {
     "label": "Conversion Rate",
     "value": "18.9%",
     "period": "Nine months ended September 30, 2026",
-    "quote": "Our Conversion Rate decreased to 18.6% and 18.9% in the three and nine months ended September 30, 2026, respectively, from 19.4% in both the three and nine months ended September 30, 2025, primarily driven by our continued expansion into broader borrower segments, which increased application volumes at a faster rate than originations as we maintained disciplined underwriting.",
+    "quote": "Our Conversion Rate decreased to 18.6% and 18.9% in the three and nine months ended September 30, 2026, respectively, from 19.4% in both the three and nine months ended September 30, 2025",
     "para_id": "Q-020"
+   },
+   {
+    "label": "Upstart Macro Index (UMI)",
+    "value": "approximately 1.50",
+    "period": "As of September 30, 2026",
+    "quote": "As of September 30, 2026, UMI remained elevated, measured at approximately 1.50",
+    "para_id": "Q-012"
    },
    {
     "label": "Increase in information verification and systems expenses",
     "value": "$25.2 million",
-    "period": "Nine months ended September 30, 2026 vs. same period of 2025",
-    "quote": "The increase was primarily due to a $25.2 million increase in information verification expenses and systems expenses, a $9.7 million increase in servicing expenses, and a $7.9 million increase in payroll and other personnel-related expenses.",
+    "period": "Nine months ended September 30, 2026 versus the same period of 2025",
+    "quote": "a $25.2 million increase in information verification expenses and systems expenses",
     "para_id": "Q-047"
-   },
-   {
-    "label": "Borrower verification and servicing costs",
-    "value": "$155.0 million",
-    "period": "Nine months ended September 30, 2026",
-    "quote": "Borrower verification and servicing costs were $43.9 million, and $54.9 million for the three months ended September 30, 2025 and 2026, respectively, and were $117.7 million and $155.0 million for the nine months ended September 30, 2025 and 2026, respectively.",
-    "para_id": "Q-055"
    },
    {
     "label": "Borrower acquisition costs",
     "value": "$285.7 million",
     "period": "Nine months ended September 30, 2026",
-    "quote": "Borrower acquisition costs were $67.3 million, and $91.2 million for the three months ended September 30, 2025 and 2026, respectively, and were $176.8 million and $285.7 million for the nine months ended September 30, 2025 and 2026, respectively.",
+    "quote": "were $176.8 million and $285.7 million for the nine months ended September 30, 2025 and 2026, respectively",
     "para_id": "Q-054"
    }
   ],
@@ -81,61 +82,65 @@
    {
     "capability_id": "connect",
     "fit": "some",
-    "why": "Lending partners set a maximum debt to income ratio, and Upstart models loan stacking. Live balances serve both. Information verification and systems expenses rose $25.2 million in the nine months ended September 30, 2026 versus the same period of 2025. But Upstart already pre-fills applicant data by API and verifies with its own models, so this is a data input, not a new flow.",
+    "why": "Upstart names income verification and identifying loan stacking behavior as AI use cases. Information verification and systems expenses rose $25.2 million in the nine months ended September 30, 2026 versus the same period of 2025. Live outside debt balances could feed stacking checks and lending partners' debt to income criteria. Upstart already runs its own verification and stacking models and offers API pre-fill of applicant information, so the fit is as a supplement to those tools.",
     "evidence": [
-     "K-017: Each lending partner sets and approves its own underwriting policy that establishes certain \u201chard\u201d requirements or criteria, which may include minimum credit scores, minimum and maximum loan amounts, and maximum debt to income ratio.",
-     "Q-004: Beyond core underwriting, we apply our proprietary AI models to other areas of our business, such as income and identity verification, fraud detection, and identifying loan stacking behavior, among others.",
-     "K-030: Our integration capabilities with lending partners include an ability to pre-fill applicant information via API and provide loan details in real-time to facilitate a seamless process from application to origination."
+     "Q-004",
+     "Q-047",
+     "K-030",
+     "K-017"
     ],
-    "first_question": "When an applicant's stated debts differ from the bureau file, how is that resolved today, and how often does it pull a loan out of full automation?"
+    "first_question": "Where do the in-house loan stacking models still miss outside debts, and which manual verification cases come from unconfirmed liabilities?"
    },
    {
     "capability_id": "signals",
     "fit": "some",
-    "why": "Upstart services its loans and wants an always-on credit store. Macro risk is rising. Outside-debt alerts could time offers or flag stress early. The filings do not name re-marketing to existing borrowers, and Upstart already runs early outreach on missed payments in-house.",
+    "why": "The filing does not describe watching existing borrowers' outside debts or timing offers to them. Related points: Upstart services loans on its own platform with early intervention for missed payments, UMI remained elevated at approximately 1.50 as of September 30, 2026, and Cash Line borrowers may make multiple draws after approval, which creates an ongoing relationship.",
     "evidence": [
-     "K-001: Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
-     "K-039: For borrowers who miss payments, we focus on early intervention and attempt to reach them via emails, calls, texts, and mail to help bring their account current or offer hardship options in accordance with the creditor\u2019s servicing policies.",
-     "Q-012: Subsequent to September 30, 2026, UMI increased to approximately 1.53, indicating an incremental increase in macroeconomic risk."
+     "K-039",
+     "Q-012",
+     "Q-018"
     ],
-    "first_question": "Do you make new offers to existing or past borrowers, and what triggers that outreach today?"
+    "first_question": "Does Upstart or its lending partners use any outside debt data on existing borrowers today, for servicing or for repeat offers?"
    },
    {
     "capability_id": "payoff",
     "fit": "some",
-    "why": "Upstart says personal loans often replace credit cards, so card payoff at funding is a real use. But the filings say nothing about how proceeds are disbursed, and personal loan automation runs through final funding, so any added step must not break that.",
+    "why": "The filing says personal loans often serve as a replacement for credit cards, which suggests some proceeds go to card balances. It does not say how loan proceeds are disbursed or whether anyone pays creditors directly.",
     "evidence": [
-     "K-041: Because personal loans often serve as a replacement for credit cards, we also compete with the convenience and ubiquity that credit cards represent.",
-     "Q-024: Under this definition, \u201coriginated end-to-end\u201d means (i) from initial rate request to final funding for personal loans, including small dollar loans, and (ii) from initial rate request to loan approval for auto loans and HELOCs, due to certain jurisdictions\u2019 local requirements and external dependencies that require human action prior to funding."
+     "K-041",
+     "K-053"
     ],
-    "first_question": "For personal loans used to pay off cards, how are proceeds disbursed today, and have lending partners asked for direct payment to creditors?"
+    "first_question": "How are personal loan proceeds disbursed today, and is direct payment to card creditors offered for any lending partner?"
    },
    {
     "capability_id": "line",
-    "fit": "strong",
-    "why": "Cash Line is a new revolving credit product, and Upstart earns fees on each draw. Deciding who gets a higher limit, and when, is a direct use of live outside-debt data. Upstart builds its own pricing models, so position this as an input to them.",
+    "fit": "some",
+    "why": "Cash Line is a new unsecured revolving credit product, and Originations count each draw. The filing does not describe how Cash Line limits or rates are set or changed after approval. Lending partners set pricing requirements such as target returns and maximum APR limits.",
     "evidence": [
-     "Q-002: Unsecured loans include personal loans, small dollar loans, and our new unsecured revolving credit product, Cash Line.",
-     "Q-015: For Cash Line, we count each draw, rather than the establishment of the credit line, because draws represent the customer\u2019s use of the product and more closely reflect the marketplace activity from which we generate ongoing fees."
+     "Q-002",
+     "Q-015",
+     "K-017"
     ],
-    "first_question": "Who sets Cash Line limits, Upstart or the lending partner, and how are limits reviewed after the line opens?"
+    "first_question": "How are Cash Line limits reviewed after the line is opened, and who decides on increases or repricing?"
    },
    {
     "capability_id": "wallet",
     "fit": "none",
-    "why": "The filings describe no card product, rewards program or card payments. Upstart competes with credit cards but does not issue them.",
-    "evidence": [],
-    "first_question": "Is a card or rewards product on the roadmap at all?"
+    "why": "The filing describes no card product, rewards program or card payments feature. Credit cards appear only as competition for personal loans.",
+    "evidence": [
+     "K-041"
+    ],
+    "first_question": "Are there any plans for card products where rewards or linked card data would matter?"
    }
   ],
-  "already_in_place": "Upstart builds its own underwriting, verification, fraud and loan stacking models. It already offers lending partners an API to pre-fill applicant information. It services substantially all marketplace loans itself, including early outreach to borrowers who miss payments. Lending partners set their own hard criteria, such as maximum debt to income ratio. The filings do not say whether Upstart pays creditors directly at funding. Pitch outside-debt data as an input to its own models, not a replacement.",
+  "already_in_place": "The filing says Upstart applies its own AI models to income and identity verification, fraud detection and identifying loan stacking behavior, and that its integration with lending partners includes pre-filling applicant information via API. Upstart acts as servicer for substantially all loans on its marketplace and focuses on early intervention for missed payments. The filing does not say how loan proceeds are disbursed or whether creditors are paid directly.",
   "top_initiative": {
-   "capability_id": "line",
-   "initiative": "Use live outside-debt data to inform Cash Line limit increases and reductions, as an input to Upstart's own models.",
-   "why_now": "Cash Line is new, so limit rules are likely still being set. Upstart says UMI rose to approximately 1.53 after September 30, 2026, an incremental increase in macroeconomic risk. Shifts in a line holder's outside debt matter more when risk is rising.",
-   "what_to_test_first": "Take a sample of existing Cash Line accounts. Pull outside-debt data read-only and change no limits. Flag who simple rules would raise or cut, then compare later draws and repayment against a holdout. Check whether the data adds signal beyond Upstart's own models."
+   "capability_id": "connect",
+   "initiative": "Compare live outside liability data against Upstart's in-house loan stacking and verification checks on personal loan applications.",
+   "why_now": "Information verification and systems expenses rose $25.2 million in the nine months ended September 30, 2026 versus the same period of 2025. Upstart is also expanding into broader borrower segments while keeping disciplined underwriting, which raises the value of accurate debt data.",
+   "what_to_test_first": "A read-only parallel pull on a sample of applications that does not affect decisions. Measure how often outside debts match in-house stacking flags, how many manual verification cases the data could have resolved, and how often it finds debts the models missed."
   },
-  "brief": "Upstart wants to be an always-on store for credit that approves borrowers instantly. It keeps adding products, most recently Cash Line, a revolving credit product. It also relies on automation: 91% of loans were fully automated in the nine months ended September 30, 2026. The clearest fit is Cash Line. Live outside-debt data could inform who gets a higher limit and when, as UMI rose to approximately 1.53 after quarter end. Connect and signals are secondary, since Upstart already pre-fills data and builds its own verification and stacking models. First test: a read-only backtest on a sample of Cash Line accounts, with no limit changes and a holdout. Risk: Cash Line is new and the filings give no detail on limits, so the sample may be small and lending partners may own limit policy."
+  "brief": "Upstart runs an AI lending marketplace and is widening its products, including Cash Line, a new unsecured revolving credit product. Originations, Dollars reached $11,790.1 million in the nine months ended September 30, 2026, and 91% of loans were fully automated in that period. It is expanding into broader borrower segments. Information verification and systems expenses rose $25.2 million over the same nine months versus 2025. Liability connect fits verification and loan stacking checks, which Upstart already handles with its own models. The first test is a read-only parallel pull on a sample of applications, compared with in-house stacking flags and manual verification cases. Risk: Upstart's own models and data may already capture most of this value, leaving little lift."
  },
- "cost_usd": 0.1664
+ "cost_usd": 0.1446
 }

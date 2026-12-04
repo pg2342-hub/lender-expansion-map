@@ -1,48 +1,56 @@
 {
  "ticker": "LC",
- "batch": "msgbatch_01TUZ3n6VKGrRJzogYD4LGiQ",
+ "batch": "msgbatch_01TUFP9qxpkeTaDPcdTYqoY1",
+ "run_date": "2026-12-04",
  "model": "claude-opus-5-5",
  "stop_reason": "end_turn",
  "usage": {
-  "input_tokens": 27227,
-  "output_tokens": 6354,
-  "cache_read_input_tokens": 1621,
+  "input_tokens": 27235,
+  "output_tokens": 6322,
+  "cache_read_input_tokens": 1800,
   "cache_creation_input_tokens": 0
  },
  "answer": {
-  "business": "LendingClub, renamed Happen, Inc. in the 10-Q, is a nationally chartered digital marketplace bank. It makes personal loans, auto refinance loans and point-of-sale loans for major purchases. It keeps some loans, sells others to marketplace investors, and funds itself mainly with deposits.",
+  "business": "Happen, formerly LendingClub, runs a nationally chartered, branchless digital bank. It serves creditworthy U.S. consumers with unsecured personal loans, auto refinance and point of sale financing, plus checking, savings and CDs. It also makes small business loans. It keeps some consumer loans on its balance sheet and sells others to marketplace investors.",
   "priorities": [
    {
-    "priority": "Grow repeat borrowing from existing members at low acquisition cost",
-    "quote": "When our members need another loan or deposit product, many return to LendingClub \u2013 at a very low acquisition cost to us and experience a simple, streamlined application process for them \u2013 which increases the lifetime value of these repeat members while providing them additional opportunities to improve their financial position.",
-    "para_id": "K-004"
+    "priority": "Help members pay off existing debt with a personal loan",
+    "quote": "Members who use a LendingClub unsecured personal loan to pay off their existing debt not only reduce their cost of debt but also may increase their credit score over time.",
+    "para_id": "K-020"
    },
    {
-    "priority": "Refinance members' higher-cost debt into lower-cost fixed-rate loans",
-    "quote": "We are able to help members refinance their higher-cost debt into a lower-cost, fixed-rate product, thereby providing both interest expense savings and a pathway toward an improved financial position.",
+    "priority": "Grow repeat borrowing from existing members",
+    "quote": "These repeat members have very low acquisition costs, demonstrate better loan performance, and are avid proponents of LendingClub, creating a powerful foundation for future products.",
     "para_id": "K-016"
    },
    {
-    "priority": "Launch home improvement financing with direct payment to merchants and contractors",
-    "quote": "By leveraging our existing purchase finance capabilities, we intend to expand our loan offerings in 2026 to include home improvement financing, enabling payments directly to partner retail merchants and contractors and streamlining the customer financing experience.",
-    "para_id": "K-008"
-   },
-   {
-    "priority": "Cut friction in verification and fund loans fast",
+    "priority": "Cut friction and fund loans fast",
     "quote": "Once an offer is selected, we run credit and identity verifications, relying on automation, when possible, to reduce friction, and, for 80% of approved applicants, deposit net loan proceeds within 24 hours.",
     "para_id": "K-019"
+   },
+   {
+    "priority": "Use data to anticipate member needs and tailor offers",
+    "quote": "We also believe these advantages result in lower customer acquisition costs and give us a deep understanding of our members, which helps us anticipate their needs, informs future product offerings, and enables us to effectively customize offers.",
+    "para_id": "K-015"
    }
   ],
   "figures": [
    {
     "label": "Members since founding",
     "value": "more than five million",
-    "period": "Since founding in 2006",
+    "period": "Since 2006 founding, as of the annual report",
     "quote": "Since our founding in 2006, more than five million individuals have become members and more than $100 billion of loans have been originated through our platform.",
     "para_id": "K-003"
    },
    {
-    "label": "Loan originations growth",
+    "label": "Loans originated since founding",
+    "value": "more than $100 billion",
+    "period": "Since 2006 founding, as of the annual report",
+    "quote": "Since our founding in 2006, more than five million individuals have become members and more than $100 billion of loans have been originated through our platform.",
+    "para_id": "K-003"
+   },
+   {
+    "label": "Growth in loan originations",
     "value": "$2.4 billion, or 33%",
     "period": "Year ended December 31, 2025 vs 2024",
     "quote": "Loan originations increased $2.4 billion, or 33%, for the year ended December 31, 2025 compared to the same period in 2024.",
@@ -56,88 +64,84 @@
     "para_id": "K-064"
    },
    {
-    "label": "Marketing expense increase",
-    "value": "$48.8 million, or 49%",
-    "period": "Year ended December 31, 2025 vs 2024",
-    "quote": "Marketing expense increased $48.8 million, or 49%, for the year ended December 31, 2025 compared to the same period in 2024.",
-    "para_id": "K-079"
+    "label": "Proprietary performance and behavioral data",
+    "value": "more than 150 billion cells",
+    "period": "Cumulative, as of the annual report",
+    "quote": "Through our interactions with applicants and members, we have collected more than 150 billion cells of performance and behavioral data across thousands of attributes and various economic cycles.",
+    "para_id": "K-015"
    },
    {
     "label": "Net income",
     "value": "$59.3 million",
-    "period": "Third quarter of 2026",
+    "period": "Third quarter of 2026, compared with $44.3 million in the prior year",
     "quote": "Net income grew to $59.3 million, with diluted EPS of $0.50, compared to $44.3 million, with diluted EPS of $0.37, in the prior year.",
     "para_id": "Q-004"
-   },
-   {
-    "label": "Provision benefit",
-    "value": "$15.9 million",
-    "period": "Third quarter of 2026",
-    "quote": "The provision benefit was $15.9 million for the third quarter of 2026 compared to a provision benefit of $10.9 million for the second quarter of 2026.",
-    "para_id": "Q-025"
    }
   ],
   "fits": [
    {
     "capability_id": "connect",
-    "fit": "some",
-    "why": "The filing says it relies on automation to reduce friction in verifications. It also offers balance transfers that pay down existing card debts, which needs an accurate list of those debts. Underwriting and data are in-house, so the link is real but indirect.",
+    "fit": "strong",
+    "why": "The filing says members use personal loans to pay off existing debt, and it offers balance transfers that consolidate card debt. It also says the lender relies on automation, when possible, to reduce friction. Pulling a borrower's open debts and live balances into the application serves this flow directly. The lender already has a large internal data set, but the filing does not say how outside debt balances enter the application.",
     "evidence": [
-     "K-019",
+     "K-020",
      "K-007",
-     "K-005"
+     "K-019",
+     "K-016"
     ],
-    "first_question": "How do applicants list the card debts they want paid off in a balance transfer today, and how often do those balances need correcting?"
+    "first_question": "For balance transfer and debt payoff applicants, how are the debts to be paid and their balances captured and verified today?"
    },
    {
     "capability_id": "signals",
-    "fit": "strong",
-    "why": "The filing names repeat borrowing as a low-cost growth path and says its data helps it anticipate member needs and customize offers. Watching existing borrowers' outside debts could flag new card debt that a TopUp, balance transfer or auto refinance could replace. Its own data stack is deep, so signals must add outside-debt changes it does not already see.",
+    "fit": "some",
+    "why": "The filing stresses repeat members, TopUp loans and anticipating member needs to customize offers. Alerts on outside debt changes could time those offers. The lender already runs its own data and models and offers digital tools with insights into members' debt. The filing does not say whether it tracks members' outside debts after funding, so the gap is unclear.",
     "evidence": [
-     "K-004",
-     "K-015",
      "K-016",
+     "K-015",
+     "K-003",
      "K-007"
     ],
-    "first_question": "What triggers a repeat-loan or TopUp offer today, and do you see members' outside debt between applications?"
+    "first_question": "What triggers a repeat loan or TopUp offer today, and does any trigger use changes in a member's debts held elsewhere?"
    },
    {
     "capability_id": "payoff",
     "fit": "some",
-    "why": "Balance transfers already pay card debt directly, and planned home improvement loans will pay merchants and contractors directly. LendingClub runs this itself, so the question is coverage gaps, not replacement.",
+    "why": "The filing describes balance transfers where a borrower's existing credit card debts are directly paid down. Direct creditor payoff serves that product. But the feature already exists, and the filing does not say who sends the payments or how they are tracked. Fit is lowered for that reason.",
     "evidence": [
      "K-007",
-     "K-008"
+     "K-020"
     ],
-    "first_question": "Which creditors or debt types can your balance transfer flow not pay directly today?"
+    "first_question": "Who sends balance transfer payments to card issuers today, which debt types are covered, and how is payment posting confirmed?"
    },
    {
     "capability_id": "line",
-    "fit": "some",
-    "why": "The filing shows no card or revolving lines to raise or reprice. TopUp lets borrowers add proceeds to an existing loan, which is a related decision about who gets more credit and when.",
+    "fit": "none",
+    "why": "The products named are unsecured fixed-rate, fixed-term loans, auto refinance and major purchase finance. The filing names no credit line or card, and no repricing of existing loans.",
     "evidence": [
-     "K-007"
+     "K-006",
+     "K-008",
+     "K-009"
     ],
-    "first_question": "How do you decide which existing borrowers are offered TopUp, and when?"
+    "first_question": "Is any revolving or line product being considered?"
    },
    {
     "capability_id": "wallet",
     "fit": "none",
-    "why": "The filing shows no credit card product. Rewards are tied to LevelUp Checking and its debit card, not to linking outside cards.",
+    "why": "The filing names no credit card product. The only rewards described are cash back on the LevelUp Checking debit card and for on-time loan payments, which do not depend on outside card rewards data.",
     "evidence": [
      "K-011"
     ],
-    "first_question": "Are card products or card-linked rewards on your roadmap?"
+    "first_question": "Does the product team see any role for data on members' outside credit cards beyond paying them off?"
    }
   ],
-  "already_in_place": "Balance transfers already pay a borrower's existing card debts directly (K-007). Home improvement financing is planned with payments directly to merchants and contractors (K-008). Underwriting, pricing and offer targeting run on its own proprietary data and machine-learning models (K-002, K-015). Treat payoff and data work as gaps to fill, not replacements.",
+  "already_in_place": "The filing says the lender offers balance transfers in which a borrower's existing credit card debts are directly paid down and consolidated into a term loan. It does not say who makes those payments or how. The lender runs its own underwriting platform with machine learning models and more than 150 billion cells of performance and behavioral data. It also offers digital tools that give members insights into their debt. Payoff and signals fits are lowered to reflect this.",
   "top_initiative": {
-   "capability_id": "signals",
-   "initiative": "Outside-debt alerts on existing personal loan borrowers to time TopUp, balance transfer and auto refinance offers.",
-   "why_now": "The 10-K says repeat members have very low acquisition costs and better loan performance. Marketing expense increased $48.8 million, or 49%, for the year ended December 31, 2025 compared to the same period in 2024. Better-timed offers to existing borrowers go straight at that cost.",
-   "what_to_test_first": "A read-only lookback on a sample of existing borrowers. Check whether outside-debt changes came before real repeat loans or TopUps, compared with the lender's own targeting. If the signal adds lift, run a small holdout on new offers."
+   "capability_id": "connect",
+   "initiative": "Liability prefill for personal loan debt payoff and balance transfer applications, so applicants see their open card and loan balances filled in with consent.",
+   "why_now": "Loan originations increased $2.4 billion, or 33%, for the year ended December 31, 2025, driven by unsecured personal loans. The filing says the lender relies on automation, when possible, to reduce friction, and deposits net loan proceeds within 24 hours for 80% of approved applicants. Better debt capture at application supports both goals.",
+   "what_to_test_first": "Run a read-only shadow pull on a sample of consenting balance transfer applicants. Do not change offers or decisions. Compare returned debts and balances with what applicants entered and what verification found. Measure match rate, missing debts and manual review time against a holdout group."
   },
-  "brief": "LendingClub, now Happen, Inc., is a digital bank that helps members refinance higher-cost debt into fixed-rate loans. It wants more members to return for another loan at low acquisition cost. The best fit is portfolio signals: alerts on outside-debt changes in existing borrowers, so the team can time TopUp, balance transfer or auto refinance offers. Connect could cut friction in applications. Payoff is partly in place: balance transfers already pay card debts directly, and home improvement loans will pay merchants and contractors. First test: a read-only lookback on a sample of existing borrowers, checking whether outside-debt signals came before real repeat borrowing, then a small holdout. Risk: its own data and models may already find these members, leaving little lift."
+  "brief": "Happen, formerly LendingClub, wants members to use personal loans to pay off existing debt. It wants more repeat borrowing and less application friction. It says it deposits net loan proceeds within 24 hours for 80% of approved applicants. Loan originations increased $2.4 billion, or 33%, for the year ended December 31, 2025. Liability connect fits best: it could prefill the debts a balance transfer applicant wants paid. Portfolio signals and payoff fit in part. Balance transfers that directly pay down card debt already exist, but the filing does not say who pays. The first test is a read-only shadow pull against a holdout. One risk: the lender already has more than 150 billion cells of its own data and debt insight tools, so the added value may be small."
  },
- "cost_usd": 0.1182
+ "cost_usd": 0.1179
 }
