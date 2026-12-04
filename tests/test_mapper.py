@@ -50,3 +50,18 @@ def test_check_drops_bad_items_and_fills_missing_fits():
     fits = {f["capability_id"]: f for f in clean["fits"]}
     assert fits["signals"]["fit"] == "none" and set(fits) == {"connect", "signals", "payoff", "line", "wallet"}
     assert len(dropped) == 4
+
+
+def test_evidence_ids_with_quotes_are_trimmed():
+    paras = {"K-001": "Personal loan originations were $4.9 billion in the quarter."}
+    ans = {"priorities": [], "figures": [], "top_initiative": {"capability_id": "payoff"},
+           "fits": [{"capability_id": "payoff", "fit": "some", "why": "x", "evidence": ["K-001: Personal loan originations"], "first_question": "q"}]}
+    clean, dropped = check(ans, paras)
+    assert next(f for f in clean["fits"] if f["capability_id"] == "payoff")["evidence"] == ["K-001"] and not dropped
+
+
+def test_free_text_numbers_must_come_from_quotes():
+    from mapper.check import unsupported_numbers
+    src = "originations were $4.9 billion and grew 69% in 2026"
+    assert unsupported_numbers("Originations of $4.9 billion grew 69% in 2026.", src) == []
+    assert unsupported_numbers("Average loan is $3,400 and 12 steps.", src) == ["$3,400", "12"]

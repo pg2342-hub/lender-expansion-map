@@ -11,6 +11,7 @@ Rules:
 - A figure is a number the lender reported (originations, members, loans, charge-off rate, and similar). Its value must appear inside its quote.
 - Fit is "strong" when the filing names a goal, product or problem the capability serves directly; "some" when the link is real but indirect; "none" when the filing gives no evidence. Do not guess from general knowledge of the company.
 - If the filing shows the lender already does something itself (for example pays creditors directly, or runs its own data platform), say so in already_in_place and lower the fit. Do not pitch against it.
+- In every free-text field (business, why, already_in_place, initiative, why_now, what_to_test_first, brief), use only numbers that appear in your figures or priority quotes, and describe each exactly as its quote does (same metric, same period). If a number is not in your figures, leave it out.
 - Write plainly, in short sentences, for a busy reader. No hype words.
 - top_initiative is the one thing worth bringing to the lender's product team first, tied to what the filing says. what_to_test_first is a small read-only or holdout test, not a full rollout.
 - brief is about 120 words: what the lender is trying to do, where the capability fits, the first test, and one honest risk."""

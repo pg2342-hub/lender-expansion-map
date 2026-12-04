@@ -29,6 +29,26 @@ def number_in(value: str, quote: str) -> bool:
     return bool(nums) and all(n.rstrip(".") in quote for n in nums)
 
 
+NUM = re.compile(r"\$?\d[\d,]*\.?\d*")
+
+
+def unsupported_numbers(text: str, src: str) -> list[str]:
+    out = []
+    text = re.sub(r"\b[KQ]-\d{3}\b", " ", text)  # paragraph ids are not numbers
+    for n in NUM.findall(text):
+        core = n.lstrip("$").rstrip(".,")
+        if len(re.sub(r"\D", "", core)) < 2 or re.fullmatch(r"(19|20)\d\d", core):
+            continue  # single digits and years are fine
+        if core not in src:
+            out.append(n.rstrip(".,"))
+    return out
+
+
+def _pid(x: str) -> str:
+    m = re.match(r"\s*([KQ]-\d{3})\b", x)
+    return m.group(1) if m else x
+
+
 def check(result: dict, paras: dict[str, str]) -> tuple[dict, list[dict]]:
     """Return the cleaned result and a list of what was dropped and why."""
     dropped: list[dict] = []
@@ -60,6 +80,8 @@ def check(result: dict, paras: dict[str, str]) -> tuple[dict, list[dict]]:
             dropped.append({"kind": "fit", "item": str(cid), "why": "unknown or repeated capability"})
             continue
         seen.add(cid)
+        # The model sometimes writes "K-014: <quote>" instead of "K-014"; keep the id it named.
+        f = {**f, "evidence": [_pid(x) for x in f.get("evidence", [])]}
         bad = [e for e in f.get("evidence", []) if e not in paras]
         if bad:
             dropped.append({"kind": "fit", "item": cid, "why": f"cites paragraphs that do not exist: {', '.join(bad)}"})
@@ -71,6 +93,17 @@ def check(result: dict, paras: dict[str, str]) -> tuple[dict, list[dict]]:
     for cid in sorted(CAPS - seen):
         fits.append({"capability_id": cid, "fit": "none", "why": "Not scored.", "evidence": [], "first_question": ""})
     clean["fits"] = fits
+
+    # Numbers in free text must come from this lender's checked quotes or the paragraphs its fits cite.
+    cited = {i for f in fits for i in f.get("evidence", [])}
+    src = " ".join([f["quote"] for f in figs] + [p["quote"] for p in pr] + [paras[i] for i in cited if i in paras])
+    texts = [("business", result.get("business", "")), ("already_in_place", result.get("already_in_place", "")),
+             ("brief", result.get("brief", ""))]
+    texts += [(f"top_initiative.{k}", (result.get("top_initiative") or {}).get(k, "")) for k in ("initiative", "why_now", "what_to_test_first")]
+    texts += [(f"fit.{f['capability_id']}", f.get("why", "")) for f in fits]
+    for field, txt in texts:
+        for n in unsupported_numbers(txt, src):
+            dropped.append({"kind": "number", "item": f"{field}: {n}", "why": "number in free text not found in this lender's checked quotes"})
 
     top = result.get("top_initiative") or {}
     if top.get("capability_id") not in CAPS:
