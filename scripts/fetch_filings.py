@@ -60,7 +60,7 @@ def main() -> int:
     missing = []
     for l in lenders:
         t = l["ticker"]
-        cik = cik_of.get(t)
+        cik = l.get("cik") or cik_of.get(t)
         if not cik:
             missing.append(t)
             print(t, "not in SEC ticker list; skipped")

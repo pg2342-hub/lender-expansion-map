@@ -2,7 +2,7 @@
 # Ticker -> name. CIKs are looked up from SEC's company_tickers.json at fetch time.
 lenders:
   - {ticker: SOFI, name: SoFi Technologies}
-  - {ticker: LC, name: LendingClub}
+  - {ticker: LC, name: LendingClub, cik: 1409970}  # LC is not in SEC's ticker file as of 2026-12-04
   - {ticker: UPST, name: Upstart}
   - {ticker: FIGR, name: Figure Technology Solutions}
   - {ticker: OPRT, name: Oportun}
