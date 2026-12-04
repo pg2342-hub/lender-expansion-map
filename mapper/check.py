@@ -17,31 +17,60 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+DASH = re.compile("[\u2013\u2014]")
+
+
 def quote_ok(quote: str, para: str | None) -> bool:
-    if not para or len(quote.strip()) < 12:
+    """Word for word in the paragraph, at least 20 characters, and no dash (the page shows quotes exactly as filed)."""
+    if not para or len(quote.strip()) < 20 or DASH.search(quote):
         return False
     q = norm(quote).strip(" .\"'")
     return q in norm(para)
 
 
+UNIT = r"(%|percent|bps|basis points|thousand|million|billion|trillion)"
+VAL = re.compile(r"\$?(\d[\d,]*(?:\.\d+)?)\s*" + UNIT + "?", re.I)
+
+
+def _found(num: str, unit: str | None, src: str) -> bool:
+    """The number appears as a whole token in src, followed by the same unit when one is given."""
+    pat = r"(?<![\d.,])" + re.escape(num) + r"(?!\d|[.,]\d)"
+    if unit:
+        u = unit.lower()
+        u = r"(%|percent)" if u in ("%", "percent") else re.escape(u)
+        pat += r"\s*" + u
+    return re.search(pat, src, re.I) is not None
+
+
 def number_in(value: str, quote: str) -> bool:
-    nums = re.findall(r"\d[\d,]*\.?\d*", value)
-    return bool(nums) and all(n.rstrip(".") in quote for n in nums)
+    toks = VAL.findall(value)
+    return bool(toks) and all(_found(n.rstrip("."), u or None, quote) for n, u in toks)
 
 
-NUM = re.compile(r"\$?\d[\d,]*\.?\d*")
+NUM = re.compile(r"\$?\d[\d,]*(?:\.\d+)?(?:\s*" + UNIT + ")?", re.I)
 
 
 def unsupported_numbers(text: str, src: str) -> list[str]:
     out = []
-    text = re.sub(r"\b[KQ]-\d{3}\b", " ", text)  # paragraph ids are not numbers
-    for n in NUM.findall(text):
-        core = n.lstrip("$").rstrip(".,")
-        if len(re.sub(r"\D", "", core)) < 2 or re.fullmatch(r"(19|20)\d\d", core):
-            continue  # single digits and years are fine
-        if core not in src:
-            out.append(n.rstrip(".,"))
+    text = re.sub(r"\b[KQ]-\d{3}\b|\b10-[KQ]\b", " ", text)  # paragraph ids and form names are not numbers
+    for m in NUM.finditer(text):
+        tok = m.group(0)
+        num = re.match(r"\$?(\d[\d,]*(?:\.\d+)?)", tok).group(1).rstrip(".,")
+        unit = m.group(1)
+        if re.fullmatch(r"(19|20)\d\d", num) and not unit:
+            continue  # years are fine
+        if len(re.sub(r"\D", "", num)) < 2 and not unit:
+            continue  # bare single digits (counts like "five" written as 5) are fine
+        if not _found(num, unit, src):
+            out.append(tok.strip().rstrip(".,"))
     return out
+
+
+VOICE = re.compile(r"\b([Ww]e|[Oo]urs?|us|[Pp]itch\w*)\b")
+
+
+def _sentences(t: str) -> list[str]:
+    return [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z\"(])", t.strip()) if x]
 
 
 def _pid(x: str) -> str:
@@ -94,16 +123,29 @@ def check(result: dict, paras: dict[str, str]) -> tuple[dict, list[dict]]:
         fits.append({"capability_id": cid, "fit": "none", "why": "Not scored.", "evidence": [], "first_question": ""})
     clean["fits"] = fits
 
-    # Numbers in free text must come from this lender's checked quotes or the paragraphs its fits cite.
+    # Free text: a sentence with a number that is not in this lender's checked quotes or the paragraphs its fits cite,
+    # or written in a seller's voice (we, our, pitch), is removed from the page and counted.
     cited = {i for f in fits for i in f.get("evidence", [])}
     src = " ".join([f["quote"] for f in figs] + [p["quote"] for p in pr] + [paras[i] for i in cited if i in paras])
-    texts = [("business", result.get("business", "")), ("already_in_place", result.get("already_in_place", "")),
-             ("brief", result.get("brief", ""))]
-    texts += [(f"top_initiative.{k}", (result.get("top_initiative") or {}).get(k, "")) for k in ("initiative", "why_now", "what_to_test_first")]
-    texts += [(f"fit.{f['capability_id']}", f.get("why", "")) for f in fits]
-    for field, txt in texts:
-        for n in unsupported_numbers(txt, src):
-            dropped.append({"kind": "number", "item": f"{field}: {n}", "why": "number in free text not found in this lender's checked quotes"})
+
+    def scrub(field: str, txt: str) -> str:
+        keep = []
+        for sent in _sentences(txt or ""):
+            bad = unsupported_numbers(sent, src)
+            if bad:
+                dropped.append({"kind": "number", "item": f"{field}: {', '.join(bad)}", "why": "sentence removed: number not in this lender's checked quotes"})
+            elif VOICE.search(sent):
+                dropped.append({"kind": "voice", "item": f"{field}: {VOICE.search(sent).group(0)}", "why": "sentence removed: written as a seller, not about the lender"})
+            else:
+                keep.append(sent)
+        return " ".join(keep)
+
+    for k in ("business", "already_in_place", "brief"):
+        clean[k] = scrub(k, result.get(k, ""))
+    top0 = result.get("top_initiative") or {}
+    clean["top_initiative"] = {**top0, **{k: scrub(f"top_initiative.{k}", top0.get(k, "")) for k in ("initiative", "why_now", "what_to_test_first")}}
+    clean["fits"] = fits = [{**f, "why": scrub(f"fit.{f['capability_id']}", f.get("why", "")),
+                             "first_question": scrub(f"question.{f['capability_id']}", f.get("first_question", ""))} for f in fits]
 
     top = result.get("top_initiative") or {}
     if top.get("capability_id") not in CAPS:

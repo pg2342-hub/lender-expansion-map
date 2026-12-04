@@ -48,7 +48,7 @@ def tile(l) -> str:
     return (f'<button class="tile" data-t="{t}" data-fits="{fits}" type="button" aria-label="{e(l["name"])}: open detail">'
             f'<span class="thead"><b>{e(l["name"])}</b><span class="n">{t}</span></span>'
             f'<span class="tfit" aria-hidden="true"></span>'
-            f'<span class="ttop"><span class="n">First idea</span> {e(SHORT[top["capability_id"]])}</span>'
+            f'<span class="ttop"><span class="n">Fits first</span> {e(SHORT[top["capability_id"]])}</span>'
             f'<span class="tnote">{e(top["initiative"])}</span>'
             f'<span class="tcount"><b>{strong}</b> strong fit{"s" if strong != 1 else ""} of 5</span></button>')
 
@@ -89,22 +89,22 @@ def detail(l) -> str:
         return f'<section class="lender" id="d-{t}" hidden><h3>{e(l["name"])}</h3><p>No answer for this lender: {e(l.get("error", ""))}.</p></section>'
     m = l["map"]
     top = m["top_initiative"]
-    filings = ", ".join(f'<a href="{e(f["url"])}">{f["form"]} for {f["period"]}</a> ({f["paragraphs_kept"]} of {f["paragraphs_in_filing"]} paragraphs read)' for f in l["filings"])
+    filings = ", ".join(f'<a href="{e(f["url"])}">{f["form"]} for {f["period"]}</a> ({f["chars_kept"]:,} characters read)' for f in l["filings"])
     pr = "".join(f'<li><b>{e(p["priority"])}</b>{quote(p["quote"], p["para_id"], l)}</li>' for p in m["priorities"]) or "<li>None passed the quote check.</li>"
     figs = "".join(f'<tr><td>{e(f["label"])}</td><td class="v">{e(f["value"])}</td><td class="n">{e(f["period"])}</td><td>{quote(f["quote"], f["para_id"], l)}</td></tr>' for f in m["figures"])
     fits = "".join(
         f'<tr data-c="{f["capability_id"]}"><td>{e(SHORT[f["capability_id"]])}</td><td><span class="fit f-{f["fit"]}">{f["fit"]}</span></td>'
-        f'<td>{e(f["why"])}<div class="ch">Ask first: {e(f["first_question"]) or "n/a"}</div></td>'
+        f'<td>{e(f["why"])}<div class="ch">Open question: {e(f["first_question"]) or "n/a"}</div></td>'
         f'<td class="n">{" ".join(e(x) for x in f["evidence"]) or "none"}</td></tr>' for f in sorted(m["fits"], key=lambda f: -FITW[f["fit"]]))
     drop = "".join(f'<li>{e(d["kind"])}: {e(d["item"])} ({e(d["why"])})</li>' for d in l.get("dropped", []))
-    drop_html = (f'<details><summary>{len(l["dropped"])} item{"s" if len(l["dropped"]) != 1 else ""} removed by the quote check</summary><ul>{drop}</ul></details>'
+    drop_html = (f'<details><summary>{len(l["dropped"])} item{"s" if len(l["dropped"]) != 1 else ""} removed by the code checks</summary><ul>{drop}</ul></details>'
                  if l.get("dropped") else '<p class="ch">Quote check: every quote and figure matched its filing paragraph.</p>')
     return f'''<section class="lender" id="d-{t}" hidden>
 <div class="dhead"><h3>{e(l["name"])} <span class="n">{t}</span></h3><p class="ch">{filings}. Cost {l["cost_usd"]:.2f} USD.</p></div>
 <p class="point">{e(m["business"])}</p>
-<div class="first"><h4>First idea to bring: {e(SHORT[top["capability_id"]])}</h4><p><b>{e(top["initiative"])}</b></p>
+<div class="first"><h4>Where it fits first: {e(SHORT[top["capability_id"]])}</h4><p><b>{e(top["initiative"])}</b></p>
 <p>{e(top["why_now"])}</p><p><span class="n">Test first</span> {e(top["what_to_test_first"])}</p></div>
-<h4>Account brief</h4><p class="brief">{e(m["brief"])}</p>
+<h4>Summary</h4><p class="brief">{e(m["brief"])}</p>
 <h4>What the lender told investors</h4><ul class="pri">{pr}</ul>
 <h4>Figures it reported</h4><div class="scroll"><table class="t"><thead><tr><th>Figure</th><th>Value</th><th>Period</th><th>Source</th></tr></thead><tbody>{figs}</tbody></table></div>
 <h4>Fit, capability by capability</h4><div class="scroll"><table class="t fits"><thead><tr><th>Capability</th><th>Fit</th><th>Why</th><th>Paragraphs</th></tr></thead><tbody>{fits}</tbody></table></div>
@@ -118,8 +118,6 @@ def page(data) -> str:
     ok = [l for l in L if l.get("map")]
     strong = {c["id"]: sum(fit_of(l, c["id"]) == "strong" for l in ok) for c in CAPS}
     some = {c["id"]: sum(fit_of(l, c["id"]) == "some" for l in ok) for c in CAPS}
-    paras = sum(f["paragraphs_kept"] for l in L for f in l["filings"])
-    allp = sum(f["paragraphs_in_filing"] for l in L for f in l["filings"])
     quotes = sum(len(l["map"]["priorities"]) + len(l["map"]["figures"]) for l in ok)
     dropped = sum(len(l.get("dropped", [])) for l in ok)
     best = max(CAPS, key=lambda c: (strong[c["id"]], some[c["id"]]))
@@ -153,16 +151,16 @@ def page(data) -> str:
 <h2 id="how">How it works</h2>
 <ol class="steps">
 <li><b>Fetch.</b> Pulls each lender's newest 10-K and the 10-Q filed after it from SEC EDGAR.</li>
-<li><b>Cut by code.</b> Keeps the Business and MD&amp;A sections and the paragraphs about lending, borrowers and growth: {paras:,} of {allp:,} paragraphs, so the model reads a few percent of each filing.</li>
-<li><b>Map.</b> Claude Opus 5.5 reads each lender's excerpts once, in one Message Batch, and returns priorities, reported figures, a fit for each capability, a first idea and a short brief, as JSON.</li>
-<li><b>Check by code.</b> Every quote must appear word for word in the paragraph it cites, and every figure's number must sit inside its quote. {dropped} item{"s" if dropped != 1 else ""} failed and {"were" if dropped != 1 else "was"} removed.</li>
+<li><b>Cut by code.</b> Keeps the Business and MD&amp;A sections and the paragraphs about lending, borrowers and growth, up to about 60,000 characters (about 15,000 tokens) per filing.</li>
+<li><b>Map.</b> Claude Opus 5.5 reads each lender's excerpts once, in one Message Batch, and returns priorities, reported figures, a fit for each capability, where it fits first and a short summary, as JSON.</li>
+<li><b>Check by code.</b> Every quote must appear word for word in the paragraph it cites, and every figure's number and unit must sit inside its quote. A sentence is removed if it has a number not found in the lender's checked quotes or cited paragraphs, or if it reads as a sales pitch. {dropped} item{"s" if dropped != 1 else ""} failed and {"were" if dropped != 1 else "was"} removed.</li>
 </ol>
 <h3>The five capabilities</h3><ul class="caps">{caps_html}</ul>
 </div>
 
 <aside class="side" aria-label="About this build">
  <nav aria-label="On this page"><a href="#board-h">Board</a><a href="#grid">The fit grid</a><a href="#detail">Lender detail</a><a href="#how">How it works</a></nav>
- <div><h3>Data</h3><p>Lender text and figures: each lender's own 10-K and 10-Q on SEC EDGAR, linked in its detail. Capability list: Method's public Fall 2026 release notes for lenders and commerce. Nothing is synthetic. Fit calls, first ideas and briefs are model output, checked against the filings by code.</p></div>
+ <div><h3>Data</h3><p>Lender text and figures: each lender's own 10-K and 10-Q on SEC EDGAR, linked in its detail. Capability list: one vendor's public Fall 2026 release notes for lenders and commerce. Nothing is synthetic. Fit calls and summaries are model output, checked against the filings by code.</p></div>
  <div><h3>Cost</h3><p>{len(ok)} lenders in one batch on Claude Opus 5.5: <b>{data["total_cost_usd"]:.2f} USD</b> in total. Run {e(data["generated"])}.</p></div>
  <div><h3>Run it yourself</h3><p>Python 3.12. SEC asks for a name and email.</p><pre>SEC_USER_AGENT="you you@x.com" \\
   python scripts/fetch_filings.py

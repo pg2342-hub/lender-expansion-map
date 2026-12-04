@@ -65,3 +65,32 @@ def test_free_text_numbers_must_come_from_quotes():
     src = "originations were $4.9 billion and grew 69% in 2026"
     assert unsupported_numbers("Originations of $4.9 billion grew 69% in 2026.", src) == []
     assert unsupported_numbers("Average loan is $3,400 and 12 steps.", src) == ["$3,400", "12"]
+
+
+def test_numbers_match_whole_tokens_and_units():
+    assert not number_in("$4.9 million", "originations were $4.9 billion")
+    assert not number_in("5%", "revenue grew 15% this year")
+    assert number_in("15%", "revenue grew 15% this year")
+    from mapper.check import unsupported_numbers
+    assert unsupported_numbers("Loans 60 days past due.", "we have 1,600 members") == ["60"]
+    assert unsupported_numbers("Rates rose 9%.", "rates rose 19%") == ["9%"]
+
+
+def test_quotes_with_dashes_or_too_short_fail():
+    para = "Our platform — built in house — serves members across the country every day."
+    assert not quote_ok("Our platform — built in house", para)
+    assert not quote_ok("built in house", para)
+    assert quote_ok("serves members across the country every day", para)
+
+
+def test_seller_voice_and_unsupported_sentences_are_removed():
+    paras = {"K-001": "Personal loan originations were $4.9 billion in the quarter."}
+    ans = {"priorities": [], "figures": [], "business": "The lender makes personal loans. Our data would help them.",
+           "brief": "Originations were $4.9 billion. Average loan is $3,400.",
+           "top_initiative": {"capability_id": "payoff", "initiative": "Pitch payoff data.", "why_now": "", "what_to_test_first": ""},
+           "fits": [{"capability_id": "payoff", "fit": "some", "why": "x", "evidence": ["K-001"], "first_question": "q"}]}
+    clean, dropped = check(ans, paras)
+    assert clean["business"] == "The lender makes personal loans."
+    assert clean["brief"] == "Originations were $4.9 billion."
+    assert clean["top_initiative"]["initiative"] == ""
+    assert sorted(d["kind"] for d in dropped) == ["number", "voice", "voice"]

@@ -84,8 +84,7 @@ def main() -> int:
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "excerpt.json").write_text(json.dumps(
             {"ticker": t, "name": l["name"], "cik": cik, "filings": meta, "paragraphs": paras}, indent=1), encoding="utf-8")
-    if missing:
-        (ROOT / "data" / "filings" / "missing.json").write_text(json.dumps(missing), encoding="utf-8")
+    (ROOT / "data" / "filings" / "missing.json").write_text(json.dumps(missing), encoding="utf-8")
     return 0
 
 

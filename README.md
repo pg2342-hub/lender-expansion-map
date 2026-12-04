@@ -8,8 +8,8 @@ Demo: https://pranavgudise.dev/lender-expansion-map/
 
 1. **Fetch** (`scripts/fetch_filings.py`): newest 10-K per lender, and the 10-Q filed after it.
 2. **Cut by code** (`mapper/excerpt.py`): keeps Business and MD&A paragraphs about lending, borrowers and growth, so the model reads about 15,000 tokens per filing, not 150,000.
-3. **Map** (`scripts/run_map.py`): one Message Batch on Claude Opus 5.5, structured JSON out: priorities, reported figures, a fit per capability, a first idea to bring, and a short brief.
-4. **Check by code** (`mapper/check.py`): drops any quote not found in its cited paragraph and any figure whose number is not in its own quote.
+3. **Map** (`scripts/run_map.py`): one Message Batch on Claude Opus 5.5, structured JSON out: priorities, reported figures, a fit per capability, where it fits first, and a short summary, written about the lender in the third person.
+4. **Check by code** (`mapper/check.py`): drops any quote not found word for word in its cited paragraph, any figure whose number and unit are not in its own quote, and any sentence with a number not found in the lender's checked quotes or cited paragraphs or written as a sales pitch. Each removal is listed on the page.
 5. **Page** (`scripts/build_demo.py`): builds `docs/index.html` from `runs/map.json`.
 
 The five capabilities (`capabilities.yml`) are taken from one vendor's public Fall 2026 release notes for lenders and commerce. Lenders are in `lenders.yml`.

@@ -76,7 +76,7 @@ def main() -> int:
         msg = res.result.message
         u = msg.usage.model_dump()
         text = next((blk.text for blk in msg.content if blk.type == "text"), "")
-        rec = {"ticker": t, "batch": batch.id, "model": msg.model, "stop_reason": msg.stop_reason,
+        rec = {"ticker": t, "batch": batch.id, "run_date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "model": msg.model, "stop_reason": msg.stop_reason,
                "usage": {k: u.get(k) or 0 for k in ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens")},
                "answer": json.loads(text) if msg.stop_reason == "end_turn" and text else None}
         rec["cost_usd"] = cost(rec["usage"])
@@ -89,9 +89,10 @@ def main() -> int:
 
 def assemble() -> None:
     """Check every saved answer against its excerpts and write runs/map.json. Needs no API key."""
-    out = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "model": MODEL, "lenders": [], "total_cost_usd": 0.0}
-    for p in sorted((ROOT / "runs" / "raw").glob("*.json")):
-        rec = json.loads(p.read_text())
+    raws = [json.loads(p.read_text()) for p in sorted((ROOT / "runs" / "raw").glob("*.json"))]
+    run = max((r.get("run_date", "") for r in raws), default="") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    out = {"generated": run, "model": MODEL, "lenders": [], "total_cost_usd": 0.0}
+    for rec in raws:
         ex = json.loads((ROOT / "data" / "filings" / rec["ticker"] / "excerpt.json").read_text())
         row = {"ticker": ex["ticker"], "name": ex["name"], "filings": ex["filings"], "cost_usd": rec.get("cost_usd", 0),
                "usage": rec.get("usage", {})}
