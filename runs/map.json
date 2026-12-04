@@ -1,0 +1,1499 @@
+{
+ "generated": "2026-12-04",
+ "model": "claude-opus-5-5",
+ "lenders": [
+  {
+   "ticker": "ENVA",
+   "name": "Enova",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526060461/enva-20251231.htm",
+     "paragraphs_in_filing": 6153,
+     "paragraphs_kept": 65,
+     "chars_kept": 59876
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-10-22",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526429122/enva-20260930.htm",
+     "paragraphs_in_filing": 4126,
+     "paragraphs_kept": 75,
+     "chars_kept": 46428
+    }
+   ],
+   "cost_usd": 0.1293,
+   "usage": {
+    "input_tokens": 32533,
+    "output_tokens": 6040,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1529
+   },
+   "map": {
+    "business": "Enova is an online lender to non-prime consumers (CashNetUSA, NetCredit) and small businesses (OnDeck, Headway Capital) in the US and Brazil. It offers installment loans and lines of credit, underwritten by its own machine-learning decision engine, and funds approved loans into the borrower's bank account.",
+    "priorities": [
+     {
+      "priority": "Grow originations by spending more on marketing to capture demand",
+      "quote": "Marketing expense increased to $229.7 million in the current quarter compared to $147.4 million in the prior year quarter due primarily to growth in the overall business with higher online advertising costs intended to capture increasing market demand for both our consumer and small business loan products and higher commissionable originations in our small business portfolio.",
+      "para_id": "Q-049"
+     },
+     {
+      "priority": "Win repeat business from returning customers",
+      "quote": "We have been able to consistently acquire new customers and successfully generate repeat business from returning customers when they need financing.",
+      "para_id": "K-005"
+     },
+     {
+      "priority": "Keep credit quality stable while volume grows",
+      "quote": "We believe that these models are an integral component of our operations and allow us to complete a high volume of customer transactions while actively managing risk and the related credit quality of our loan and finance receivable portfolios.",
+      "para_id": "K-006"
+     },
+     {
+      "priority": "Launch new products for underserved consumers and small businesses",
+      "quote": "We plan to attract new categories of consumers and small businesses not well served by traditional lenders through the introduction of new products and services.",
+      "para_id": "K-026"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Credit or financing extended",
+      "value": "$7.2 billion",
+      "period": "Nine months ended September 30, 2026",
+      "quote": "In 2025, we extended approximately $7.8 billion in credit or financing to borrowers and for the nine months ended September 30, 2026, we extended approximately $7.2 billion in credit or financing to borrowers.",
+      "para_id": "Q-002"
+     },
+     {
+      "label": "Combined consumer loans and finance receivables",
+      "value": "$1,913.3 million",
+      "period": "As of September 30, 2026",
+      "quote": "The ending balance, including principal and accrued fees/interest outstanding, of combined consumer loans and finance receivables at September 30, 2026 increased 23.7% to $1,913.3 million compared to $1,546.7 million at September 30, 2025, due primarily to originations outpacing repayments.",
+      "para_id": "Q-042"
+     },
+     {
+      "label": "Consumer net charge-off rate",
+      "value": "15.1%",
+      "period": "Quarter ended September 30, 2026",
+      "quote": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025, and charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter.",
+      "para_id": "Q-043"
+     },
+     {
+      "label": "Marketing expense",
+      "value": "$622.7 million",
+      "period": "Nine months ended September 30, 2026",
+      "quote": "Marketing expense increased to $622.7 million in the current nine-month period compared to $429.5 million in the prior year nine-month period.",
+      "para_id": "Q-059"
+     },
+     {
+      "label": "Consumer line of credit limit range",
+      "value": "$100 and $7,000",
+      "period": "As of 10-Q for September 30, 2026",
+      "quote": "Line of credit accounts allow customers to draw on their unsecured line of credit in increments of their choosing up to their credit limit, which ranges between $100 and $7,000.",
+      "para_id": "Q-012"
+     },
+     {
+      "label": "Consumer installment loan size range",
+      "value": "$300 and $10,000",
+      "period": "As of 10-Q for September 30, 2026",
+      "quote": "Loan sizes for these products range between $300 and $10,000.",
+      "para_id": "Q-010"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "some",
+      "why": "Enova lists amount and status of outstanding debt as an underwriting factor and competes on quick decisions. But it already uses credit bureau data, third-party sources and multiple vendors, and the filing does not name application friction or prefill as a problem.",
+      "evidence": [
+       "K-031",
+       "K-005",
+       "K-038",
+       "K-022",
+       "K-033"
+      ],
+      "first_question": "How do you capture an applicant's outstanding debts today, and where do applicants drop off between start and decision?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "strong",
+      "why": "The filing names repeat business from returning customers as a goal. It says new customers default more than returning ones. Marketing spend is rising fast. Timely offers to existing borrowers serve all three. Enova's own decision engine already makes marketing decisions across the relationship, so this would add outside-debt data to that engine, not replace it.",
+      "evidence": [
+       "K-005",
+       "K-055",
+       "Q-049",
+       "K-030"
+      ],
+      "first_question": "What triggers a re-offer to a past or current borrower today, and do you use any outside-debt changes in that decision?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "none",
+      "why": "The filing describes funds deposited to the borrower's own bank account and names no debt consolidation product. There is no evidence of a need to pay creditors directly.",
+      "evidence": [
+       "K-027",
+       "K-007"
+      ],
+      "first_question": "Do any NetCredit installment loans get used for debt consolidation, and would you ever fund creditors directly?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "some",
+      "why": "Enova runs consumer lines of credit with limits of $100 to $7,000. It offers risk-tiered rates and performance-based rate and fee reductions. These features already run on its own performance data and models, so outside-debt data would only add input to an existing process.",
+      "evidence": [
+       "Q-012",
+       "K-026",
+       "K-030"
+      ],
+      "first_question": "What data drives line increases and performance-based rate reductions today, and how often are limits reviewed?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "Enova offers no card or rewards product in the filings. Its customers have limited access to credit cards.",
+      "evidence": [
+       "K-001",
+       "K-016"
+      ],
+      "first_question": "Are card or rewards products on your roadmap at all?"
+     }
+    ],
+    "already_in_place": "Enova runs its own decision engine with more than 100 algorithms and over 1,000 variables. The engine is built on 95+ terabytes of customer behavior data and draws on third-party data sources and credit bureau scores. That engine already makes automated marketing, underwriting, fraud and collections decisions across the customer relationship. Enova works with multiple vendors to verify applicant data and bank account authority. It deposits loan funds into the borrower's bank account rather than paying creditors. It already offers risk-tiered rates and performance-based rate and fee reductions on its products. Position any capability as an extra data feed into these systems, not as a replacement.",
+    "top_initiative": {
+     "capability_id": "signals",
+     "initiative": "Feed outside-debt change signals on existing and past consumer borrowers into Enova's decision engine to time repeat-loan and line offers.",
+     "why_now": "Enova says it wins repeat business from returning customers, and that returning customers default less than new ones. Its nine-month marketing spend rose to $622.7 million from $429.5 million. Better-timed offers to known borrowers could add originations without more paid acquisition.",
+     "what_to_test_first": "Run a read-only retro study on a sample of past NetCredit and CashNetUSA borrowers, with proper consent and permissible purpose. Check whether outside-debt signals (new inquiries, utilization shifts, new accounts) predicted who came back for a repeat loan and who later charged off. Compare the lift against Enova's existing model scores. If it holds up, run a small live holdout with signal-triggered offers to one cohort and normal treatment to another."
+    },
+    "brief": "Enova is growing fast. It extended $7.2 billion in the first nine months of 2026, and consumer balances rose 23.7%. Marketing spend is up sharply to capture demand. The filings stress repeat business from returning customers, who default less than new ones. Portfolio signals fit that goal best. Line repricing and application prefill fit only partly, because Enova already runs its own decision engine and rate-reduction features. Payoff and wallet have no support in the filings. First test: a read-only retro study on past borrowers. It checks whether outside-debt changes predicted repeat loans and charge-offs better than Enova's current models. Risk: Enova serves people with limited access to traditional credit, so outside-debt data may be thin. Its 1,000-variable engine may also leave little lift."
+   },
+   "dropped": [],
+   "paragraphs": {
+    "K-006": "Once a potential customer submits an application, we quickly provide a credit or purchase decision. If a loan or financing is approved, we or our lending partner typically fund the loan or financing the next business day or, in some cases, the same day. During the entire process, from application through payment, we provide access to our well-trained customer service team. All of our operations, from customer acquisition through collections, are structured to build customer satisfaction and loyalty, in the event that a customer has a need for our products in the future. We have developed a series of sophisticated proprietary scoring models to support our various products. We believe that these models are an integral component of our operations and allow us to complete a high volume of customer transactions while actively managing risk and the related credit quality of our loan and finance receivable portfolios. We believe our successful application of these technological innovations differentiates our capabilities relative to competing platforms as evidenced by our history of strong growth and stable credit quality.",
+    "K-038": "We believe that the principal competitive factors in the consumer and small business loan and financing industry consist of the ability to provide sufficient loan or financing size to meet customers\u2019 financing requests, speed of funding, customer privacy, ease of access, transparency of fees and interest and customer service. We believe we have a significant competitive advantage as an early mover in many of the markets that we serve. New entrants face obstacles typical to launching new lending operations, such as successfully implementing underwriting and fraud prevention processes, incurring high marketing and customer acquisition costs, overcoming customer brand loyalty and having or obtaining sufficient capital to withstand early losses associated with unseasoned loan portfolios. In addition, there are substantial regulatory and compliance costs, including the need for expertise to customize products and obtain licenses to lend in various states in the United States and in international jurisdictions. Our proprietary technology, analytics expertise, scale, international reach, brand recognition and regulatory compliance would be difficult for a new competitor to duplicate.",
+    "K-001": "We are a leading technology and analytics company focused on providing online financial services. In 2025, we extended approximately $7.8 billion in credit or financing to borrowers. As of December 31, 2025, we offered or arranged loans or draws on lines of credit to consumers in 37 states in the United States and Brazil. We also offered or arranged financing to small businesses in 49 states and Washington D.C. in the United States. We use our proprietary technology, analytics and customer service capabilities to quickly evaluate, underwrite and fund loans or provide financing, allowing us to offer consumers and small businesses credit or financing when and how they want it. Our customers include the large and growing number of consumers and small businesses that have bank accounts but use alternative financial services because of their limited access to more traditional credit from banks, credit card companies and other lenders. We were an early entrant into online lending, launching our online business in 2004, and through December 31, 2025, we have completed approximately 69.3 million customer transactions and collected more than 95 terabytes of currently accessible customer behavior data since launch, allowing us to better analyze and underwrite our specific customer base. We have significantly diversified our business over the past several years having expanded the markets we serve and the financing products we offer. These financing products include installment loans and line of credit accounts.",
+    "K-005": "We have been able to consistently acquire new customers and successfully generate repeat business from returning customers when they need financing. We believe our customers are loyal to us because they are satisfied with our products and services. We acquire new customers from a variety of sources, including visits to our own websites, mobile sites or applications, and through direct marketing, affiliate marketing, lead providers and relationships with other lenders. We believe that the online convenience of our products and our 24/7 availability to accept applications with quick approval decisions are important to our customers.",
+    "Q-012": "Consumer line of credit accounts. Certain subsidiaries directly offer, or purchase participation interests in receivables through our Bank Programs, new consumer line of credit accounts in 33 states (and continue to service existing line of credit accounts in two additional states) in the United States. Line of credit accounts allow customers to draw on their unsecured line of credit in increments of their choosing up to their credit limit, which ranges between $100 and $7,000. Customers may pay off their account balance in full at any time or make required minimum payments in accordance with the terms of the line of credit account. The repayment period varies depending upon certain factors, which may include outstanding principal and differences in minimum payment calculations by product. Customers are typically charged a fee when funds are drawn and subsequently incur fee- or interest-based charges at a fixed rate, depending upon the product and the state in which the customer resides. The average annualized yield for these products was 147% for the year ended December 31, 2025.",
+    "K-033": "Working together with multiple vendors, our systems first determine whether customer information submitted matches other indicators regarding the application and that the applicant can authorize transactions for the submitted bank account. To prevent more organized and systematic fraud, we have developed predictive models that incorporate signals from various sources that we have found to be useful in identifying fraud. These models utilize advanced data mining algorithms, machine learning-enabled algorithms and artificial intelligence to effectively identify fraudulent applications with a very low false positive rate. In addition, we have built strong loan processing teams that handle suspicious activities efficiently while minimizing friction in customer experience. Our fraud prevention system incorporates algorithms to differentiate customers in an effort to identify suspected fraudulent activity and to reduce our risks of loss from fraud.",
+    "K-007": "Our online financing products and services provide customers with a deposit of funds to their bank account in exchange for a commitment to repay the amount deposited plus fees and/or interest. We originate, arrange, guarantee, purchase or purchase a participating interest in installment loans and line of credit accounts to consumers and small businesses. We have one reportable segment that includes all of our online financial services. Our loans and finance receivables generally have regular payments that amortize principal. Interest income is generally recognized on an effective, non-accelerated yield basis over the contractual term of the installment loan or estimated outstanding period of the draw on line of credit accounts.",
+    "Q-042": "Demand for our consumer loan products and services in the United States has historically been highest in the third and fourth quarters of each year, corresponding to the holiday season, and lowest in the first quarter of each year, corresponding to our customers\u2019 receipt of income tax refunds. The ending balance, including principal and accrued fees/interest outstanding, of combined consumer loans and finance receivables at September 30, 2026 increased 23.7% to $1,913.3 million compared to $1,546.7 million at September 30, 2025, due primarily to originations outpacing repayments.",
+    "Q-059": "Marketing expense increased to $622.7 million in the current nine-month period compared to $429.5 million in the prior year nine-month period. The increase was due primarily to growth in the overall business with higher online advertising costs intended to capture increasing market demand for both our consumer and small business loan products and higher commissionable originations in our small business portfolio.",
+    "K-022": "Proprietary analytics, data and underwriting. We have developed a fully integrated decision engine that evaluates and rapidly makes credit and other determinations throughout the customer relationship, including automated decisions regarding marketing, underwriting, customer contact and collections. Our decision engine currently handles more than 100 algorithms and over 1,000 variables. These algorithms are constantly monitored, validated, updated and optimized to continuously improve our operations. Our machine learning-enabled proprietary models are built on over 21 years of lending history, using advanced statistical methods that take into account our experience with the millions of transactions we have processed during that time, and the use of data from numerous third-party sources. Since we designed our system specifically for our specialized products, we believe our system provides more predictive assessments of future loan behavior than traditional credit assessments, such as the Fair Isaac Corporation score (\u201cFICO score\u201d), and therefore, results in better evaluation of our customer base. With OnDeck, we have a loan decision process, including the proprietary OnDeck Score\u00ae, which provides us with significant visibility and predictability to assess the creditworthiness of small businesses and allows us to better serve more customers across more industries.",
+    "Q-043": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025, and charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter. These levels were in the normal range for both periods, although slightly toward the higher end in the prior year quarter. Compared to the prior sequential quarter ending June 30, 2026, the percentage",
+    "K-016": "United States. We began our online business in the United States in May 2004. As of December 31, 2025, we provided services in all 50 states and Washington D.C. We market our financing products under the names CashNetUSA at www.cashnetusa.com, NetCredit at www.netcredit.com, OnDeck at www.ondeck.com and Headway Capital at www.headwaycapital.com, and we market our money transfer platform under the name Pangea at www.pangeamoneytransfer.com. The United States represented 97.5% of our total revenue in 2025 and 98.0% of our total revenue in 2024.",
+    "K-027": "Our consumer and small business financing transactions are conducted almost exclusively online. When a customer is approved for a new loan, nearly all customers choose to have funds promptly deposited in their bank account and choose to use a pre-authorized debit for repayment from their bank account or debit card.",
+    "Q-010": "Consumer installment loans. Certain subsidiaries (i) directly offer installment loans, (ii) as part of our Bank Programs, as discussed below, purchase, or purchase a participating interest in, installment loans or (iii) as part of our CSO program, arrange and guarantee installment loans, as discussed below, to consumers in 36 states in the United States. Internationally, we also offer or arrange unsecured consumer installment loan products in Brazil. Terms for our consumer installment loan products range between 3 and 60 months with an average contractual term of 39 months. These loans have regular payments that amortize principal. Loan sizes for these products range between $300 and $10,000. The majority of these loans accrue interest daily at a fixed rate for the life of the loan and have no fees. The average annualized yield for these loans was 90% for the year ended December 31, 2025. Loans may be repaid early at any time with no additional prepayment charges.",
+    "Q-049": "Marketing expense increased to $229.7 million in the current quarter compared to $147.4 million in the prior year quarter due primarily to growth in the overall business with higher online advertising costs intended to capture increasing market demand for both our consumer and small business loan products and higher commissionable originations in our small business portfolio.",
+    "Q-002": "We are a leading technology and analytics company focused on providing online financial services. In 2025, we extended approximately $7.8 billion in credit or financing to borrowers and for the nine months ended September 30, 2026, we extended approximately $7.2 billion in credit or financing to borrowers. As of September 30, 2026, we offered or arranged loans or draws on lines of credit to consumers in 38 states in the United States and Brazil. We also offered or arranged financing to small businesses in 49 states and Washington D.C. in the United States. We use our proprietary technology, analytics and customer service capabilities to quickly evaluate, underwrite and fund loans or provide financing, allowing us to offer consumers and small businesses credit or financing when and how they want it. Our customers include the large and growing number of consumers and small businesses that have bank accounts but use alternative financial services because of their limited access to more traditional credit from banks, credit card companies and other lenders. We were an early entrant into online lending, launching our online business in 2004, and through September 30, 2026, we have completed approximately 72.9 million customer transactions and collected more than 95 terabytes of currently accessible customer behavior data since launch, allowing us to better analyze and underwrite our specific customer base. We have significantly diversified our business over the past several years, having expanded the markets we serve and the financing products we offer. These financing products include installment loans and line of credit accounts.",
+    "K-030": "We have developed a fully integrated decision engine that evaluates and rapidly makes credit and other determinations throughout the customer relationship, including automated decisions regarding marketing, fraud, underwriting, customer contact and collections that leverage artificial intelligence and machine learning-enabled models. Our decision engine currently handles more than 100 algorithms and over 1,000 variables. The algorithms in use are constantly monitored, validated, updated and optimized to continuously improve our operations. In order to support the daily running and ongoing improvement of our decision engine, we have assembled a highly skilled team of approximately 90 data and analytics professionals as of December 31, 2025.",
+    "K-026": "Introduce new products and services. We plan to attract new categories of consumers and small businesses not well served by traditional lenders through the introduction of new products and services. We have introduced new products and customer-friendly product features to meet customer demand for timely, flexible credit options including installment loans, line of credit accounts, and small business loans and financing, many of which offer risk-tiered rate structures and some that offer performance-based rate reduction features. We also offer international money transfer services for people working in the U.S. sending money to people overseas. All of these leverage our analytics expertise and our flexible and scalable technology platform. One of our first, industry changing product introductions was offering short-term unsecured installment loans and line of credit accounts to working people who previously were limited to two-week loans, bank overdrafts, or pawn loans. Next, starting over ten years ago, our NetCredit business began offering one of the first longer duration installment loan products reporting to major credit-reporting agencies for near-prime consumers in the U.S. and, in 2019, we launched a line of credit product for that market with a performance-based fee reduction feature. In 2014, we launched our business in Brazil, where we arrange installment loans with convenient repayment features for borrowers in partnership with a third-party lender. In October 2020, we acquired OnDeck, a small business lending company, to expand our small business lending and funding offerings in the U.S., joining it with our line of credit product from Headway Capital (established in 2014). In 2016, we launched a program for chartered banks where we provide technology, loan servicing and marketing services to banks to allow them to offer unsecured consumer installment loans and line of credit accounts; with the acquisition of OnDeck, the program expanded to small business installment loans and line of credit accounts. In March 2021, we added international money transfer services with the acquisition of Pangea, which provides mobile international money transfer services to customers in the U.S. In December 2025, we agreed to acquire Grasshopper, which we expect will provide opportunities for simplicity in certain regulatory areas, expanded product and market reach and access to lower-cost funding. We intend to continue to evaluate and offer new products and services that complement our online specialty financial services in order to meet the growing needs of consumers and small businesses.",
+    "K-031": "Our underwriting systems are able to assess risks associated with each customer individually based on specific customer information and historical trends in our portfolio. We use a combination of numerous factors when evaluating a potential consumer loan applicant, which may include a consumer\u2019s income, rent or mortgage payment amount, employment history, external credit reporting agency scores, amount and status of outstanding debt and other recurring expenditures, fraud reports, repayment history, charge-off history and the length of time the customer has lived at his or her current address. While the relative weight or importance of the specific variables that we consider when underwriting a loan changes from product to product, generally, the key factors that we consider for loans include monthly gross income, disposable income, length of employment, duration of residency, credit report history and prior loan performance history if the applicant is a returning customer. Similar factors are considered for small business loan applicants and also include length of time in business, online business reviews, and sales volumes. Our customer base for consumer loans is predominantly in the low to fair range of FICO scores, with scores generally between 500 and 680 for most of our loan products. We generally do not take into account a potential customer\u2019s FICO score when deciding whether to make a loan. A Vantage-Score is one of the factors in our credit models for our near-prime loan products in the United States. Since we designed our system specifically for our specialized products, we believe our system provides more predictive assessments of future payment behavior and results in better evaluation of our customer base when compared to traditional credit assessments, such as a FICO score. In the small business space, we utilize the OnDeck Score\u00ae in our decision models, which incorporates small business credit scores from various commercial credit bureaus, the cash flow data of the small business and the personal credit attributes of the business\u2019 owner(s).",
+    "K-055": "The percentage of loans greater than 30 days delinquent decreased to 7.8% at December 31, 2025 compared to 8.2% at December 31, 2024, driven primarily by a lower percentage of originations to new customers, which typically default at a higher rate compared to returning customers, and a mix shift to installment loans, which have lower yields and default rates compared to line of credit products. Charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance of 16.0% for the three months ended December 31, 2025 (the \u201c2025 fourth quarter\u201d) was stable compared to 16.1% for the three months ended December 31, 2024 (the \u201c2024 fourth quarter\u201d), driven primarily by fairly stable credit performance in most of our products in the consumer loan portfolio. The trend in charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance across the four quarters of 2025 was generally in line with seasonal norms, with the second and third quarters being slightly higher than similar quarters in the prior year, but still in a reasonable range for the consumer portfolio and consistent with other quarters in the past four years. Demand for our consumer loan products and services in the United States has historically been highest in the third and fourth quarters of each year, corresponding to the holiday season, and lowest in the first quarter of each year, corresponding to our customers\u2019 receipt of income tax refunds. Lower originations, particularly to new customers, which typically default at a higher percentage than returning customers, generally result in lower delinquencies and charge-offs as the book is more seasoned."
+   }
+  },
+  {
+   "ticker": "FIGR",
+   "name": "Figure Technology Solutions",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-03-16",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2064124/000206412426000009/figr-20251231.htm",
+     "paragraphs_in_filing": 4056,
+     "paragraphs_kept": 81,
+     "chars_kept": 59866
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-11-16",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2064124/000162828026074112/figr-20260930.htm",
+     "paragraphs_in_filing": 2455,
+     "paragraphs_kept": 73,
+     "chars_kept": 45445
+    }
+   ],
+   "cost_usd": 0.1192,
+   "usage": {
+    "input_tokens": 33608,
+    "output_tokens": 5188,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "Figure Technology Solutions runs a blockchain-based loan origination system (LOS) and the Figure Connect loan marketplace. HELOCs were over 98% of 2025 originations, sold under its own brand and through 307 partners. It also offers digital-asset-secured personal loans, crypto and stablecoin products, and, since September 2026, Kiavi's investor DSCR and RTL loans. It retains servicing on loans it sells.",
+    "priorities": [
+     {
+      "priority": "Keep the application and funding process fast, cheap and automated",
+      "quote": "This is a result of our entirely automated application process that takes as little as five minutes to complete and as few as five days to fund.",
+      "para_id": "K-003"
+     },
+     {
+      "priority": "Use funnel data to find more steps to automate",
+      "quote": "We analyze the data from tens of thousands of applications flowing through our system to understand opportunities for driving further automation and improvements.",
+      "para_id": "K-019"
+     },
+     {
+      "priority": "Grow the partner network that originates on Figure's technology",
+      "quote": "We intend to continue broadening our network of partners that originate with Figure\u2019s technology.",
+      "para_id": "K-064"
+     },
+     {
+      "priority": "Add new consumer lending products on the HELOC technology",
+      "quote": "We continue to expand our product offerings through the release of new consumer lending products centered around the proven technology utilized in HELOC origination and entrance into the broader capital markets, including a marketplace that allows partners to trade and invest in products across multiple asset classes.",
+      "para_id": "K-064"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Home equity lending facilitated",
+      "value": "$8.3 billion",
+      "period": "FY2025",
+      "quote": "For the year ended December 31, 2025, we facilitated approximately $8.3 billion of home equity lending, representing an increase of 62% compared to the year ended December 31, 2024.",
+      "para_id": "K-005"
+     },
+     {
+      "label": "Active partners",
+      "value": "307",
+      "period": "As of 2025-12-31",
+      "quote": "As of December 31, 2025 we had 307 active partners.",
+      "para_id": "K-005"
+     },
+     {
+      "label": "HELOC share of originations",
+      "value": "98%",
+      "period": "FY2025",
+      "quote": "During the year ended December 31, 2025, HELOCs comprised over 98% of our total loan originations.",
+      "para_id": "K-013"
+     },
+     {
+      "label": "Average production cost per loan",
+      "value": "$717",
+      "period": "FY2025",
+      "quote": "Additionally, the average production cost per loan was reduced to approximately $717 for the year ended December 31, 2025 from a mortgage industry average of $11,109 as of September 30, 2025, the most recent period available, according to the Mortgage Bankers Association (\u201cMBA\u201d).",
+      "para_id": "K-003"
+     },
+     {
+      "label": "Weighted average UPB of HELOCs serviced",
+      "value": "$21.6 billion",
+      "period": "Q3 2026 (as of 2026-09-30)",
+      "quote": "Servicing fees increased $10.5 million, or 132.9%, driven by an $11.0 billion, or 104.6%, increase in the weighted average unpaid principal balance of HELOC loans serviced, rising to $21.6 billion at September 30, 2026, from $10.5 billion at September 30, 2025, as well as an increase of 4 basis points in the weighted average servicing fee rate from 30 basis points to 34 basis points.",
+      "para_id": "Q-031"
+     },
+     {
+      "label": "Figure Connect volume growth",
+      "value": "276.5%",
+      "period": "Q3 2026 vs Q3 2025",
+      "quote": "Ecosystem and technology fees increased $74.1 million, or 207.6%, primarily due to growth of 276.5% in Figure Connect Volume, as well as a $7.3 million increase in program fees due to a $1.7 billion increase in the volume of securitizations for which we earn program fees.",
+      "para_id": "Q-029"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "some",
+      "why": "Figure says it wants a faster, more automated application and funnel. Its LOS verifies information in submitted applications, and it pays for third-party verification tools. Live liability data could add to that. But Figure already automates much of the application and income verification. The filing never names liability or debt verification as a gap.",
+      "evidence": [
+       "K-003",
+       "K-019",
+       "Q-016",
+       "K-072"
+      ],
+      "first_question": "How do you verify an applicant's existing debts today, and where does that step add time or manual review in the five-minute application?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "Figure services a large and growing HELOC book. HELOC borrowers can redraw without closing costs, so there is a base for timed offers. Figure also must repurchase loans that go delinquent early, so outside-debt changes could matter to it. The filing names no goal for marketing to existing borrowers. Many loans are sold, so it is unclear who owns that relationship.",
+      "evidence": [
+       "K-003",
+       "Q-014",
+       "Q-031",
+       "K-073"
+      ],
+      "first_question": "Do you run redraw or re-engagement campaigns for serviced HELOC borrowers, and do loan owners or partners have to approve them?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "none",
+      "why": "The filing does not say HELOC proceeds are used to pay off cards or loans. It does not mention paying creditors directly. It ties volume to home improvement, not debt consolidation.",
+      "evidence": [
+       "K-043"
+      ],
+      "first_question": "What share of HELOC draws go to paying down other debt, and how are those payoffs handled today?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "none",
+      "why": "The filing names no goal to raise limits or reprice. It notes that Regulation Z limits changing HELOC terms after origination. Lines are also tied to home value, not outside debt.",
+      "evidence": [
+       "K-026"
+      ],
+      "first_question": "Do you ever change HELOC limits or rates after origination, and what drives that decision?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "The filing describes no card or rewards product. Figure Pay credit loans were installment loans and are described as past sales.",
+      "evidence": [
+       "Q-023"
+      ],
+      "first_question": "Are any card or rewards products on the roadmap?"
+     }
+    ],
+    "already_in_place": "Figure built and runs its own LOS, which partners also license. The application is fully automated. The platform automates income verification and uses an automated valuation model and digital lien matching. It services the loans itself, including payment processing and collections. It records loans on its own blockchain registry (Provenance, DART). It already pays for third-party verification and fraud detection tools. Any pitch should add to these systems, not replace them.",
+    "top_initiative": {
+     "capability_id": "connect",
+     "initiative": "Add consented live liability data to the HELOC application inside Figure's LOS. The goal is to cut manual debt checks for Figure-branded loans and, later, for the 307 partners.",
+     "why_now": "Figure says it studies its funnel for more automation and competes on a five-minute application and a $717 cost per loan. It also expects operations and verification costs to grow with volume. New products and the Kiavi loans will add more application types.",
+     "what_to_test_first": "A read-only shadow test on a sample of Figure-branded HELOC applications. With consent, pull liabilities in parallel and compare them to what the current process captures: match rate, missed debts and time saved. Do not change any credit decision or the application flow."
+    },
+    "brief": "Figure wants to keep HELOC origination fast and cheap, grow its 307-partner network, and put new loan products on the same LOS. It runs its own automated application, income verification, servicing and blockchain registry. So the useful fit is a data add-on, not a platform swap. Liability prefill (connect) is the closest match. Figure already pays for third-party verification and says it mines funnel data for more automation. Portfolio signals on its $21.6 billion serviced HELOC book is a second, weaker option. Payoff, line increase and wallet have no support in the filing. First test: a read-only shadow pull on a sample of Figure-branded applications, measuring match rate and time saved. Risk: its current tools may already capture debts well enough, leaving little to gain.</br>"
+   },
+   "dropped": [],
+   "paragraphs": {
+    "Q-014": "(A) HELOC loans are subject to monthly, amortizing borrower payments and may be prepaid and redrawn within a limited period of time. Personal, mortgage, and other loans are not considered significant.",
+    "K-019": "Our technology platform operates as the interface that drives efficiency, transparency, and certainty into the end-to-end loan origination and distribution process for our customers, partners, and our loan purchasers. We invest substantial resources in research and development to expand our platform by developing new components, features, and product offerings. Our product, engineering, and design teams build our platform and products in light of direct customer feedback, partner dialogue, market opportunity, and investor requirements. In addition, we continuously monitor our funnel to gain a deep understanding of the tasks and workflows we can make more efficient and user-friendly. We analyze the data from tens of thousands of applications flowing through our system to understand opportunities for driving further automation and improvements. We expect costs related to our research and development activities to increase in absolute dollars but decline as a percentage of total revenue as we continue to grow our business. We intend to leverage our existing platform in addition to hiring product, engineering, and design teams to expand our technology and launch products.",
+    "Q-023": "We routinely sell HELOCs, and in the past we have also sold personal loans, mortgage loans and Figure Pay credit loans, with servicing rights retained. Figure Pay credit loans are short duration, installment loans that consumers can use at their discretion. Loan servicing activities include account maintenance, collections, processing payments from customers, and distributions to third-party loan owners. During each reporting period, a servicing asset is recognized when the benefits of servicing are determined to be greater than adequate compensation for the servicing activities that we perform, and conversely, a servicing liability is recognized if the benefits of servicing are determined to be less than adequate compensation for the servicing activities that we perform. We carry servicing assets at fair value. Any changes in the fair value are included in our results of operations as net fair value adjustments. These gains are recognized through both our Figure-branded and Partner-branded channels.",
+    "K-013": "In addition to fees generated from our partners, we earn volume-based fees from partners and users who utilize our technology solutions to transact in our ecosystem. Within this usage-based model, we target positive unit economics in each of our solutions. In addition to our growing stream of ecosystem and technology fees, we also earn origination, gain on sale, and servicing revenue from assets generated through our LOS. During the year ended December 31, 2025, HELOCs comprised over 98% of our total loan originations.",
+    "K-073": "We have contractual agreements with loan buyers to repurchase loans under certain circumstances, including in the event of borrower delinquencies within the first 30 to 90 days of loan origination. We record a loss on those loans based on the fair value at the date on which we identify the repurchase obligation.",
+    "K-043": "We experience seasonal fluctuations in our business as a result of consumer spending patterns which we expect to mimic the seasonality of our general business in the near term. Historically, our Consumer Loan Marketplace volume has been the strongest during the second and third quarters due to increases in home improvements and our origination volume is at its lowest during the first and fourth quarters. Adverse events that occur during our second and third quarters could have a disproportionate effect on our financial results for the fiscal year.",
+    "K-003": "Figure aims to address these challenges by using blockchain-based technology to innovate beyond legacy processes. We built a transformative, scaled and fast growing technology platform that displaces trust with truth in the financial ecosystem. Our platform also supports legacy systems, and our goal is to shift customer adoption towards blockchain-based solutions. Furthermore, our technology significantly reduces complexity and increases speed for market participants across the application, underwriting, funding and subsequent capital markets processes. Using our Loan Origination System (\u201cLOS\u201d), the time it takes to fund a home equity loan from application has been reduced to a median of 10 days from an industry median of approximately 43 days (based on data from industry sources) as of December 31, 2025. In comparison, for asset classes outside of mortgages, such as personal loans, there are many loan originators that utilize digitized, fast and automated processes that can fund as fast as same-day or often in as little as three to five days. Additionally, the average production cost per loan was reduced to approximately $717 for the year ended December 31, 2025 from a mortgage industry average of $11,109 as of September 30, 2025, the most recent period available, according to the Mortgage Bankers Association (\u201cMBA\u201d). This is a result of our entirely automated application process that takes as little as five minutes to complete and as few as five days to fund. Our platform automates income verification and offers customers the ability to redraw without incurring closing or out-of-pocket costs. Additionally, our platform employs an automatic valuation model, replacing the traditional, time-consuming appraisal process, and utilizes a digital lien matching process instead of the traditional analog title search. It also facilitates remote closings, including remote notaries, in jurisdictions where permitted by applicable laws. Importantly, we have brought a liquid capital market for loans behind this low cost, automated and blockchain-based origination engine.",
+    "K-005": "We began addressing the consumer credit market in 2018 with our Figure-branded product, which catered to direct-to-consumer home equity loans. We then expanded further through Partner-branded strategies, in which a growing number of partners use our technology to independently originate home equity loans. For the year ended December 31, 2025, we facilitated approximately $8.3 billion of home equity lending, representing an increase of 62% compared to the year ended December 31, 2024. As of December 31, 2025 we had 307 active partners.",
+    "K-072": "Operations and processing expenses primarily consist of payroll and other personnel-related costs, including stock-based compensation for personnel engaged in onboarding, loan servicing, customer support and other related operational teams. These expenses also include the costs of third-party systems and tools we use as part of the loan origination process, including information verification, fraud detection, and payment processing activities. We expect operations and processing expenses to increase as we continue to grow our business and expand our product offerings.",
+    "K-064": "We continue to expand our product offerings through the release of new consumer lending products centered around the proven technology utilized in HELOC origination and entrance into the broader capital markets, including a marketplace that allows partners to trade and invest in products across multiple asset classes. In addition to our HELOC product, we provide technology platforms giving consumers exposure to a variety of assets in an efficient and secure way. We intend to continue broadening our network of partners that originate with Figure\u2019s technology. While our current roster of partners includes many of the largest mortgage originators across the country, we believe that we have significant room to grow those relationships as we drive adoption across their sales force and engrain our technology in their core offerings. Additionally, we see a substantial opportunity to further expand the group of companies that we partner with as our technology offering would benefit a diverse constituency (including mortgage originators, banks, credit unions, mortgage servicers and other consumer lenders). Our relationship with our partners is based on our partners\u2019 right to use our solutions. Once a partner is approved and onboarded, the partner enters into a contractual agreement with us for the right to use our LOS and Figure Connect marketplace in exchange for fees. These agreements typically have a fixed term with auto-renewals unless notice is given to terminate, are non-exclusive and do not obligate our partners to use our solutions. As we launch new products, we expect to generate significant momentum by capitalizing on our proven track record, reputation and to our established network of partners to support our ability to quickly scale in adjacent products.",
+    "Q-029": "Ecosystem and technology fees increased $74.1 million, or 207.6%, primarily due to growth of 276.5% in Figure Connect Volume, as well as a $7.3 million increase in program fees due to a $1.7 billion increase in the volume of securitizations for which we earn program fees. Our ecosystem fees are based on a sliding scale that decreases as higher volume tiers are reached, resulting in lower fee rates as an individual partner\u2019s origination volume increases.",
+    "Q-016": "Through our Partner-branded channel, we earn volume-based technology and processing fees, based on the principal balance of each loan originated on our LOS and the principal balance of loans transacted on Figure Connect. Such fees arise from contracts entered into with partners to provide access to a cloud-based lending marketplace platform that is developed by us. Our platform enables partners, who are retail and wholesale lenders, to originate loans branded under the partners\u2019 name, by having access to a suite of services such as submission of loan applications, verifying information provided within submitted applications, risk underwriting, delivery of electronic loan offers, and electronic loan documentation signed by the borrower.",
+    "K-026": "\u2022Truth in Lending Act including the Home Ownership and Equity Protection Act, and Regulation Z promulgated thereunder and similar state laws, which require certain disclosures to borrowers regarding the terms and conditions of their loans and credit transactions, require creditors to comply with certain lending practice restrictions, and limit the ability of a creditor to impose certain loan terms, take certain actions, or change the terms of a HELOC or other loans we make after origination.",
+    "Q-031": "Servicing fees increased $10.5 million, or 132.9%, driven by an $11.0 billion, or 104.6%, increase in the weighted average unpaid principal balance of HELOC loans serviced, rising to $21.6 billion at September 30, 2026, from $10.5 billion at September 30, 2025, as well as an increase of 4 basis points in the weighted average servicing fee rate from 30 basis points to 34 basis points."
+   }
+  },
+  {
+   "ticker": "LC",
+   "name": "LendingClub",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-12",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000018/lc-20251231.htm",
+     "paragraphs_in_filing": 3987,
+     "paragraphs_kept": 102,
+     "chars_kept": 59024
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-10-29",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000201/hapn-20260930.htm",
+     "paragraphs_in_filing": 3288,
+     "paragraphs_kept": 52,
+     "chars_kept": 26681
+    }
+   ],
+   "cost_usd": 0.1093,
+   "usage": {
+    "input_tokens": 27227,
+    "output_tokens": 5470,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "LendingClub, renamed Happen, Inc. in June 2026, is a nationally chartered digital marketplace bank. It makes unsecured personal loans, auto refinance loans and point-of-sale loans for major purchases to the 'motivated middle'. It keeps some loans and sells the rest to marketplace investors, funded by a digital deposit base.",
+    "priorities": [
+     {
+      "priority": "Refinance members' higher-cost debt into lower-cost, fixed-rate loans",
+      "quote": "We are able to help members refinance their higher-cost debt into a lower-cost, fixed-rate product, thereby providing both interest expense savings and a pathway toward an improved financial position.",
+      "para_id": "K-016"
+     },
+     {
+      "priority": "Grow repeat borrowing from existing members at low acquisition cost",
+      "quote": "These repeat members have very low acquisition costs, demonstrate better loan performance, and are avid proponents of LendingClub, creating a powerful foundation for future products.",
+      "para_id": "K-016"
+     },
+     {
+      "priority": "Keep applications low-friction and fund quickly",
+      "quote": "Once an offer is selected, we run credit and identity verifications, relying on automation, when possible, to reduce friction, and, for 80% of approved applicants, deposit net loan proceeds within 24 hours.",
+      "para_id": "K-019"
+     },
+     {
+      "priority": "Launch home improvement financing in 2026 with direct payments to merchants and contractors",
+      "quote": "By leveraging our existing purchase finance capabilities, we intend to expand our loan offerings in 2026 to include home improvement financing, enabling payments directly to partner retail merchants and contractors and streamlining the customer financing experience.",
+      "para_id": "K-008"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Growth in loan originations",
+      "value": "$2.4 billion, or 33%",
+      "period": "FY2025 vs FY2024",
+      "quote": "Loan originations increased $2.4 billion, or 33%, for the year ended December 31, 2025 compared to the same period in 2024.",
+      "para_id": "K-055"
+     },
+     {
+      "label": "Marketing expense increase",
+      "value": "$48.8 million, or 49%",
+      "period": "FY2025 vs FY2024",
+      "quote": "Marketing expense increased $48.8 million, or 49%, for the year ended December 31, 2025 compared to the same period in 2024.",
+      "para_id": "K-079"
+     },
+     {
+      "label": "Approved applicants funded within 24 hours",
+      "value": "80%",
+      "period": "As described in FY2025 10-K",
+      "quote": "Once an offer is selected, we run credit and identity verifications, relying on automation, when possible, to reduce friction, and, for 80% of approved applicants, deposit net loan proceeds within 24 hours.",
+      "para_id": "K-019"
+     },
+     {
+      "label": "Origination fees",
+      "value": "$372.8 million",
+      "period": "FY2025",
+      "quote": "Origination fees were $372.8 million and $283.4 million for the years ended December 31, 2025 and 2024, respectively, an increase of 32%.",
+      "para_id": "K-064"
+     },
+     {
+      "label": "Net income",
+      "value": "$59.3 million",
+      "period": "Q3 2026",
+      "quote": "Net income grew to $59.3 million, with diluted EPS of $0.50, compared to $44.3 million, with diluted EPS of $0.37, in the prior year.",
+      "para_id": "Q-004"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "strong",
+      "why": "Debt consolidation is the core use case. The balance transfer feature needs an accurate list of the borrower's card debts and balances. The filing also says it wants less friction at verification. Underwriting is proprietary, so the pitch is the debt list and prefill, not credit decisioning.",
+      "evidence": [
+       "K-007",
+       "K-016",
+       "K-019"
+      ],
+      "first_question": "How do applicants list the card debts they want paid down in a balance transfer today, and how often do those balances change between application and funding?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "Repeat borrowing and TopUp are named priorities. Timing offers to changes in outside debt could help. But the lender says its own data already informs marketing and helps it anticipate member needs, so the added value is uncertain.",
+      "evidence": [
+       "K-004",
+       "K-007",
+       "K-015",
+       "K-016"
+      ],
+      "first_question": "What triggers a TopUp or repeat-loan offer today, and does any of it use changes in members' outside debts after funding?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "some",
+      "why": "The lender already pays card creditors directly through balance transfers and plans direct payments to home improvement merchants. The filing only mentions credit card debt for direct paydown, so the only open question is coverage beyond cards or post-payoff tracking.",
+      "evidence": [
+       "K-007",
+       "K-008"
+      ],
+      "first_question": "Does your balance transfer flow cover only credit cards, and how do you confirm each payoff has posted?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "none",
+      "why": "The filings describe fixed-rate, fixed-term installment loans. They mention no credit lines and no repricing of existing loans. TopUp is a new loan, which is better covered by signals.",
+      "evidence": [
+       "K-006",
+       "K-007"
+      ],
+      "first_question": "Are there any revolving or repriceable products on the roadmap?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "There is no credit card product in the filings. The rewards mentioned are cash back on LevelUp Checking debit use and on-time loan payments, not card rewards programs.",
+      "evidence": [
+       "K-011"
+      ],
+      "first_question": "Is a credit card or card-linked rewards product being considered?"
+     }
+    ],
+    "already_in_place": "The lender already pays card creditors directly when a borrower uses a balance transfer (K-007). It plans direct payments to home improvement merchants and contractors (K-008). It runs its own underwriting and data platform with more than 150 billion cells of data (K-015). It offers TopUp for existing borrowers (K-007) and digital tools that give members insight into their debt (K-003). Do not pitch against direct payoff or underwriting. Position connect as an input to these flows.",
+    "top_initiative": {
+     "capability_id": "connect",
+     "initiative": "Prefill the personal loan application with the borrower's live card and loan balances, so the existing balance transfer feature starts from a verified debt list.",
+     "why_now": "Originations grew 33% in 2025 and marketing expense grew 49%, so each started application costs more. The filing names debt refinancing and low-friction verification as goals. Better conversion of balance transfer applicants protects that spend.",
+     "what_to_test_first": "Run a read-only shadow test on a sample of consenting applicants. Pull liabilities in parallel without changing the application or decision. Compare the results with the debts applicants entered and the debts actually paid down at funding. Measure the match rate, missed balance-transfer-eligible debts, and balance drift."
+    },
+    "brief": "Happen (formerly LendingClub) wants to refinance members' higher-cost debt into fixed-rate loans. It also wants more repeat borrowing and fast, low-friction funding. It already pays card creditors directly through balance transfers and runs its own underwriting data. So payoff and decisioning are not the opening. The best fit is connect: give the balance transfer flow a live list of each applicant's cards and loans with current balances. The first test is a read-only shadow pull on consenting applicants. Compare the pulled debts with what applicants typed and what was paid down at funding, with no change to decisions. Signals for TopUp timing is a possible second step. Risk: with deep proprietary data and an existing payoff flow, the lender may see little gain over its current bureau-based process.\n"
+   },
+   "dropped": [
+    {
+     "kind": "figure",
+     "item": "Members since founding",
+     "why": "number not in its own quote"
+    }
+   ],
+   "paragraphs": {
+    "K-006": "\u2022Personal Loans. Unsecured, fixed-rate, and fixed-term consumer loans that may be used for various purposes. We currently offer borrowers multiple features to lower their cost of debt and enhance their",
+    "K-019": "\u2022Access to affordable credit. We allow members to easily apply for a loan from a desktop or mobile device, presenting a variety of rate and term options with no impact to their credit score. Once an offer is selected, we run credit and identity verifications, relying on automation, when possible, to reduce friction, and, for 80% of approved applicants, deposit net loan proceeds within 24 hours.",
+    "K-004": "Our sales and marketing efforts are designed to efficiently attract and retain members and support member satisfaction. We attract members through various channels such as our website and mobile app, online affiliate partners, direct mail, paid search engines, online display advertising, email, social media, strategic relationship referrals and small businesses such as merchants, healthcare providers and soon, home improvement providers. When our members need another loan or deposit product, many return to LendingClub \u2013 at a very low acquisition cost to us and experience a simple, streamlined application process for them \u2013 which increases the lifetime value of these repeat members while providing them additional opportunities to improve their financial position.",
+    "K-015": "\u2022Unmatched data and analytics, which power our customer experience and underwriting results. We believe that lending is essentially a data problem and that we have the technology and expertise to solve it. We serve members across a wide band of the credit spectrum and more than $100 billion of loans have been originated through our platform since 2006. Through our interactions with applicants and members, we have collected more than 150 billion cells of performance and behavioral data across thousands of attributes and various economic cycles. That data informs our activities across the customer lifecycle \u2013 from marketing to underwriting, pricing, and servicing \u2013 and informs our proprietary credit decisioning and machine learning models to rapidly adapt and adjust to changing environments. As a result of our data advantage and iterative credit modeling, third-party data shows that we are able to assess credit risk more effectively than traditional scoring models and our peer set, which allows us to expand access to credit and generate savings for members while also generating competitive risk-adjusted returns. We also believe these advantages result in lower customer acquisition costs and give us a deep understanding of our members, which helps us anticipate their needs, informs future product offerings, and enables us to effectively customize offers.",
+    "K-008": "\u2022Major Purchase Finance. Unsecured, fixed-rate, and fixed-term consumer loans that help borrowers manage larger planned expenses such as elective medical, dental, and other healthcare procedures, as well as other higher cost goods and services. We partner with providers and merchants who offer our financing options directly to their customers. By leveraging our existing purchase finance capabilities, we intend to expand our loan offerings in 2026 to include home improvement financing, enabling payments directly to partner retail merchants and contractors and streamlining the customer financing experience.",
+    "K-016": "\u2022Strong, growing, and engaged customer base. Our scalable technology, customer-focused culture, and use of data and analytics has enabled us to provide loans and deposit accounts to our millions of members. Our typical member is among the industry\u2019s most sought-after consumers: borrowers who have relatively high incomes and higher than average FICO scores. Many of our members have accumulated higher-cost debt and they want better, lower-cost solutions. We are able to help members refinance their higher-cost debt into a lower-cost, fixed-rate product, thereby providing both interest expense savings and a pathway toward an improved financial position. Our high net promoter score reflects the strong affinity our members have for our brand and the value we provide. In fact, many of our members return to us for a subsequent personal loan and/or to increase their savings through other loan products, like auto refinance, and deposit products. These repeat members have very low acquisition costs, demonstrate better loan performance, and are avid proponents of LendingClub, creating a powerful foundation for future products.",
+    "K-079": "Marketing expense increased $48.8 million, or 49%, for the year ended December 31, 2025 compared to the same period in 2024. The increase was primarily due to an increase in variable marketing expenses based on higher origination volume as well as the resumption of certain marketing initiatives.",
+    "K-011": "Our deposit business includes sourcing deposits directly from customers and from third-party marketing channels and deposit brokers. For consumer depositors, we offer a range of FDIC-insured deposit products, including high-yield savings accounts, checking accounts, and certificates of deposit (CDs). Our LevelUp Savings product delivers a competitive interest rate and rewards members with our best interest rate on savings for engaging in positive ongoing savings behavior. Our flagship LevelUp Checking delivers an award-winning digital experience and member-friendly features, such as ATM fee rebates, no overdraft fees, and early direct deposits. Further, LevelUp Checking rewards our members with cash back when they make on-time LendingClub personal loan payments through their LevelUp Checking account and when they use their LevelUp Checking debit card for qualifying gas, grocery, and pharmacy purchases.",
+    "K-064": "Origination fees were $372.8 million and $283.4 million for the years ended December 31, 2025 and 2024, respectively, an increase of 32%. The increase was primarily due to higher origination volumes of marketplace loans.",
+    "K-007": "financial position, including balance transfers (where a borrower\u2019s existing credit card debt(s) are directly paid down and the debt is consolidated into a fixed-rate term loan), joint applications (where borrowers may receive a better rate when they jointly apply for a personal loan), and TopUp (where borrowers can easily combine their existing LendingClub loan with additional loan proceeds into a new single payment loan).",
+    "Q-004": "We delivered several financial achievements in the third quarter of 2026, including record pre-tax income. This growth was primarily driven by an increase in loan origination volume, higher net interest income due to an increase in total interest-earning assets, as well as strong credit performance. Net income grew to $59.3 million, with diluted EPS of $0.50, compared to $44.3 million, with diluted EPS of $0.37, in the prior year.",
+    "K-055": "\u2022Loan originations: Loan originations increased $2.4 billion, or 33%, for the year ended December 31, 2025 compared to the same period in 2024. The increase was driven by an increase in unsecured personal loan origination volume."
+   }
+  },
+  {
+   "ticker": "OMF",
+   "name": "OneMain",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-06",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1584207/000158420726000008/omf-20251231.htm",
+     "paragraphs_in_filing": 3677,
+     "paragraphs_kept": 94,
+     "chars_kept": 46321
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-10-30",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1584207/000158420726000041/omf-20260930.htm",
+     "paragraphs_in_filing": 2155,
+     "paragraphs_kept": 44,
+     "chars_kept": 19854
+    }
+   ],
+   "cost_usd": 0.0952,
+   "usage": {
+    "input_tokens": 21183,
+    "output_tokens": 5266,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "OneMain is a nonprime consumer lender. It originates and services fixed-rate personal loans and dealer auto loans, and offers BrightWay credit cards through a third-party bank partner. It sells through more than 1,300 branches, a digital platform, phone, affiliates and dealers in 48 states. At September 30, 2026 it had $28.1 billion of managed receivables from about 4.3 million customer accounts. Card accounts are growing fast, and loss provisions rose on higher net charge-offs.",
+    "priorities": [
+     {
+      "priority": "Grow cards and auto to deepen existing customer relationships and win new customers",
+      "quote": "Our auto finance and credit card offerings continue to deepen our existing customer relationships, attract new customers, and further our vision to be the lender of choice for nonprime consumers.",
+      "para_id": "K-005"
+     },
+     {
+      "priority": "Responsible underwriting based on ability to repay",
+      "quote": "Our goal is to continue to improve the way we serve our customers and extend responsible credit, so customers are able to repay their loans.",
+      "para_id": "K-015"
+     },
+     {
+      "priority": "Watch credit quality closely as charge-offs rise",
+      "quote": "We monitor delinquency trends to evaluate the risk of future credit losses and employ advanced analytical tools to manage performance.",
+      "para_id": "K-070"
+     },
+     {
+      "priority": "Compete on customer experience and speed across channels",
+      "quote": "Competition in these markets is primarily driven by customer experience, price, speed and quality of service, flexibility of terms, credit availability, product offerings, and operational capability.",
+      "para_id": "K-033"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Managed receivables and customer accounts",
+      "value": "$28.1 billion; 4.3 million accounts",
+      "period": "At 2026-09-30",
+      "quote": "At September 30, 2026, we had $28.1 billion of managed receivables due from approximately 4.3 million customer accounts, compared to $26.3 billion of managed receivables due from approximately 3.8 million customer accounts at December 31, 2025.",
+      "para_id": "Q-006"
+     },
+     {
+      "label": "Personal loans outstanding",
+      "value": "2.4 million loans; $22.1 billion",
+      "period": "At 2026-09-30",
+      "quote": "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025.",
+      "para_id": "Q-002"
+     },
+     {
+      "label": "Open BrightWay credit card accounts",
+      "value": "1.5 million accounts; $1.4 billion",
+      "period": "At 2026-09-30 (vs 1.1 million at 2025-12-31)",
+      "quote": "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+      "para_id": "Q-004"
+     },
+     {
+      "label": "Increase in provision for finance receivable losses",
+      "value": "$127 million or 26%",
+      "period": "Three months ended 2026-09-30 vs same period 2025",
+      "quote": "Provision for finance receivable losses increased $127 million or 26% and $235 million or 16% in the three and nine months ended September 30, 2026 when compared to the same period in 2025 due to growth in receivables and higher net charge-offs.",
+      "para_id": "Q-014"
+     },
+     {
+      "label": "Branch locations",
+      "value": "more than 1,300",
+      "period": "At 2025-12-31",
+      "quote": "Our branch network of more than 1,300 locations is staffed by experienced loan specialists.",
+      "para_id": "K-003"
+     },
+     {
+      "label": "Net income",
+      "value": "$563 million",
+      "period": "Nine months ended 2026-09-30",
+      "quote": "During the nine months ended September 30, 2026, OMH generated net income of $563 million.",
+      "para_id": "Q-030"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "some",
+      "why": "Every application gets an ability-to-pay check, monthly budgeting and an income and expense review. Live liability data could feed that step and speed digital applications. But OneMain already buys bureau and alternative data, and runs its own models. The gain is speed and accuracy on top of what exists, not a new capability.",
+      "evidence": [
+       "K-015",
+       "K-016",
+       "K-013",
+       "K-014",
+       "K-033"
+      ],
+      "first_question": "In the monthly budgeting step, where do the applicant's existing debt payments come from today, and how often do branch staff correct them by hand?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "OneMain says cards and auto deepen existing customer relationships. The card book grew from 1.1 million to 1.5 million accounts in nine months. Provisions rose 26% on higher net charge-offs. Signals on outside debts could time cross-sell offers to existing loan customers and add context to risk. The filing does not say OneMain watches borrowers' outside debts today. Its monitoring is of its own delinquency buckets, using its own analytics.",
+      "evidence": [
+       "K-005",
+       "Q-004",
+       "Q-014",
+       "K-070",
+       "K-034"
+      ],
+      "first_question": "When you pick existing personal loan customers for a BrightWay card or a new loan offer, what data on their outside debts do you use, and how fresh is it?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "none",
+      "why": "The filing describes personal loans for customers who need timely access to cash. It does not mention debt consolidation or paying creditors at funding. There is no stated goal or problem this serves.",
+      "evidence": [
+       "K-008",
+       "Q-002"
+      ],
+      "first_question": "What share of personal loan customers use proceeds to pay off other debts, and do you ever disburse to creditors?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "some",
+      "why": "BrightWay cards are revolving and designed to reward responsible credit activity, and the book is growing fast. Outside-debt data could inform who gets a higher limit and when. But the filing does not mention line increases or repricing. Cards are fixed rate and originated through a third-party bank partner, which may own those decisions. Personal loans are fixed rate and fixed term, so repricing does not apply there.",
+      "evidence": [
+       "K-045",
+       "Q-004",
+       "K-010"
+      ],
+      "first_question": "How are BrightWay credit line increases decided today, and which decisions sit with OneMain versus the bank partner?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "BrightWay rewards responsible credit activity. Nothing in the filing points to linking customers' other cards or using outside rewards data.",
+      "evidence": [
+       "K-045"
+      ],
+      "first_question": "Does the BrightWay roadmap include anything that needs to see a customer's other cards?"
+     }
+    ],
+    "already_in_place": "OneMain already buys data from credit bureaus and alternative data providers and uses proprietary models to acquire customers (K-013). It builds its own credit risk scoring models from application and alternative data (K-016). It runs central automated credit decisioning with income verification and monthly budgeting (K-015). It monitors delinquency with advanced analytical tools (K-070) and cites its extensive data and advanced analytics as a strength (K-034). Any pitch should add to these in-house systems, not replace them. The filing shows no direct-to-creditor payoff.",
+    "top_initiative": {
+     "capability_id": "signals",
+     "initiative": "Use outside-debt signals on existing personal loan customers to time BrightWay card and other offers, as part of OneMain's stated aim to deepen existing customer relationships.",
+     "why_now": "Card accounts grew from about 1.1 million to 1.5 million in nine months, and the filing names cards as a way to deepen existing relationships. Provisions rose 26% in the quarter on higher net charge-offs. Better-timed, better-informed offers to the current base serve both points.",
+     "what_to_test_first": "A read-only back-test on a consented sample of existing personal loan customers. Run signal rules on their outside debts over a past window, with no customer contact. Compare flagged versus unflagged customers on later card take-up and on OneMain's own 30-89 day delinquency. Then hold out a control group in a small offer pilot."
+    },
+    "brief": "OneMain wants to grow cards and auto to deepen ties with its existing nonprime customers. Card accounts rose from 1.1 million to 1.5 million in nine months. It also stresses responsible underwriting while provisions rose 26% on higher net charge-offs. The best fit is portfolio signals. Outside-debt changes could tell OneMain which loan customers to offer a card, and when. Connect and line increases fit partly. Payoff and wallet have no support in the filing. The first test is read-only: back-test signal rules on a consented sample and compare against card take-up and OneMain's own delinquency. The honest risk is overlap. OneMain already buys bureau and alternative data and runs its own analytics, so the added value must be shown, not assumed."
+   },
+   "dropped": [],
+   "paragraphs": {
+    "Q-014": "Provision for finance receivable losses increased $127 million or 26% and $235 million or 16% in the three and nine months ended September 30, 2026 when compared to the same period in 2025 due to growth in receivables and higher net charge-offs.",
+    "K-070": "We monitor delinquency trends to evaluate the risk of future credit losses and employ advanced analytical tools to manage performance. Team members are actively engaged in collection activities throughout the early stages of delinquency. We closely track and report the percentage of receivables that are contractually 30-89 days past due as a benchmark of portfolio quality, collections effectiveness, and as a strong indicator of losses in coming quarters.",
+    "K-013": "We solicit customers through a variety of channels, including but not limited to direct mail offers, affiliate partners, our network of auto dealerships, targeted online advertising, search engines, and e-mail. We use proprietary modeling that utilizes our existing data and experience, along with data purchased from credit bureaus and alternative data providers, to acquire and develop new and profitable customer relationships.",
+    "Q-030": "During the nine months ended September 30, 2026, OMH generated net income of $563 million. OMH\u2019s net cash outflow from operating and investing activities totaled $709 million for the nine months ended September 30, 2026. At September 30, 2026, our scheduled interest payments for the remainder of 2026 totaled $133 million and there were no scheduled principal payments for 2026 on our existing unsecured debt. As of September 30, 2026, we had $12.3 billion of unencumbered receivables.",
+    "K-045": "We offer consumer loans, which consist of personal loans and auto finance, credit cards, and other products to help customers meet everyday needs and take steps to improve their financial well-being. We service the loans that we retain on our balance sheet, as well as loans owned by third parties. Additionally, our insurance subsidiaries offer optional credit and non-credit insurance and other optional products. We also offer credit cards under our BrightWay brand which are designed to offer a highly digital customer experience while also rewarding customers for responsible credit activity. Our resources allow us to operate in 48 states and provide a seamless experience through our customers\u2019 preferred channels, including in person, online or over the phone, using our digital platforms, distribution partnerships, or working with our expert team members at more than 1,300 locations.",
+    "K-015": "Our applications, regardless of whether they are completed in person, over the phone, or online, go through our best-in-class underwriting, including processes such as an ability-to-pay assessment, monthly budgeting, income verification, and central automated credit decisioning. Our goal is to continue to improve the way we serve our customers and extend responsible credit, so customers are able to repay their loans.",
+    "K-003": "Our branch network of more than 1,300 locations is staffed by experienced loan specialists. This network is complemented by our digital lending and servicing capabilities, central operations staff and our network of franchise and independent auto dealerships. Together, these resources allow us to operate in 48 states and serve more customers through their preferred channel: in person, digitally, and over the phone.",
+    "K-016": "Credit Risk. Credit quality is driven by our long-standing underwriting philosophy, which considers a prospective customer\u2019s willingness and capacity to repay the loan. We use credit risk scoring models at the time of the credit application to assess the applicant\u2019s likelihood of repaying the loan. We develop these models using numerous factors, including past customer credit repayment experience, application data, and alternative data sources, while periodically revalidating these models based on recent portfolio performance. Our underwriting process for personal loans includes an assessment of the applicant\u2019s income and expenses to ensure he or she has the capacity to repay the loan. For all secured consumer loans, we obtain a security interest in titled property.",
+    "K-034": "We believe that we possess several competitive strengths that allow us to compete effectively with other lenders in our industry. Our omnichannel operating model combines a branch network rooted in local communities with advanced digital capabilities, offering customers accessible and flexible options. Our national branch network has consistently proven to be a reliable distribution channel, and our addition of Foursight has expanded our network of auto dealerships. Additionally, our extensive data and advanced analytics have supported strong loss performance across economic cycles. Our funding model, which includes a diverse mix of funding sources and a strong liquidity track record, ensures consistent and reliable access to capital to support our operations and strategic initiatives. We also benefit from our deep understanding of local markets and customers. Together with our proprietary underwriting process, sophisticated data analytics and decisioning tools, and proven funding model, we are well positioned to price effectively, manage and monitor risk, and access capital through changing economic conditions.",
+    "K-008": "Products and Services. We offer personal loans through our branch network, central operations, digital affiliates, and our website, www.onemainfinancial.com, to consumers who need timely access to cash. Our personal loans are non-revolving, with a fixed rate, have fixed terms generally between three and six years, and are secured by automobiles, other titled collateral, or are unsecured. Our loans have no pre-payment penalties.",
+    "K-014": "Our digital platform allows current and prospective customers the ability to apply for and close a personal loan or credit card online. Our digital user experience includes video, chat, and co-browsing with customers. These tools simplify and optimize the customer experience.",
+    "K-005": "Our national branch network and digital platform, combined with our central operations and our network of auto dealerships, provide the opportunity for the Company to serve this market efficiently and responsibly. Our auto finance and credit card offerings continue to deepen our existing customer relationships, attract new customers, and further our vision to be the lender of choice for nonprime consumers. We believe we are well-positioned to capitalize on the significant growth and expansion opportunity within our industry. See also \u201cCompetition\u201d included in this report.",
+    "Q-002": "\u2022Personal Loans \u2014 We offer personal loans through our branch network, central operations, direct mail, digital affiliates, and our website, www.onemainfinancial.com, to customers who need timely access to cash. Our personal loans are non-revolving, with a fixed rate, have fixed terms generally between three and six years, and are secured by automobiles, other collateral, or are unsecured. At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025. We also service personal loans for our whole loan sale partners.",
+    "K-033": "There are numerous local, regional, and national competitors that serve nonprime consumers, both within our geographic network and through digital channels, offering similar products and services. Our consumer loans and credit cards compete with offerings from banks, credit unions, non-depository institutions, fintech platforms, auto finance companies, and other credit card issuers. Competition in these markets is primarily driven by customer experience, price, speed and quality of service, flexibility of terms, credit availability, product offerings, and operational capability.",
+    "Q-004": "\u2022Credit Cards \u2014 BrightWay credit cards are originated through a third-party bank partner from which we purchase the receivable balances. The credit cards are offered across our branch network, as well as through direct mail, our digital affiliates, and our website. Credit cards are open-ended, revolving, with a fixed rate, and are unsecured. At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+    "K-010": "BrightWay credit cards originate through a third-party bank partner from which we purchase the receivable balances. The credit cards are offered through our branch network, direct mail, our digital affiliates, and our website. Credit cards are open-ended, revolving, with a fixed rate, and are unsecured.",
+    "Q-006": "At September 30, 2026, Consumer and Insurance (\u201cC&I\u201d) is our only reportable segment, which includes consumer loans, credit cards, and optional products. At September 30, 2026, we had $28.1 billion of managed receivables due from approximately 4.3 million customer accounts, compared to $26.3 billion of managed receivables due from approximately 3.8 million customer accounts at December 31, 2025."
+   }
+  },
+  {
+   "ticker": "OPRT",
+   "name": "Oportun",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-27",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000015/oprt-20251231.htm",
+     "paragraphs_in_filing": 2309,
+     "paragraphs_kept": 84,
+     "chars_kept": 59885
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-11-04",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000119/oprt-20260930.htm",
+     "paragraphs_in_filing": 1770,
+     "paragraphs_kept": 70,
+     "chars_kept": 40695
+    }
+   ],
+   "cost_usd": 0.1308,
+   "usage": {
+    "input_tokens": 32166,
+    "output_tokens": 6634,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "Oportun (OPRT) is a CDFI-certified consumer lender serving people that mainstream banks often decline. It offers unsecured personal loans ($300 to $10,000, capped at 36% APR) and auto-secured personal loans. It also runs Set & Save, an automated savings product. It reaches 2.8 million members through its app, website, telesales, about 123 stores and Lending as a Service partners. Bank partners are Pathward and, since June 2026, Column.",
+    "priorities": [
+     {
+      "priority": "Bring credit losses down into a target range",
+      "quote": "improve credit outcomes, targeting an annualized net charge-off rate between 9% and 11% over time",
+      "para_id": "K-013"
+     },
+     {
+      "priority": "Raise portfolio yield while keeping expenses tight",
+      "quote": "fortify our business economics by both increasing our loan portfolio yield and maintaining tight expense controls",
+      "para_id": "K-013"
+     },
+     {
+      "priority": "Grow only through high-quality originations",
+      "quote": "identify high-quality originations, ensuring that we continue to lay the foundation for responsible growth",
+      "para_id": "K-013"
+     },
+     {
+      "priority": "Sell more to existing members with timely offers in the app",
+      "quote": "In addition, we plan to continue developing more cross-buying opportunities between our Set & Save savings product and our credit products, primarily through timely and relevant marketing to existing members via our mobile app.",
+      "para_id": "K-014"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Aggregate originations",
+      "value": "$571.8 million",
+      "period": "Three months ended 2026-09-30",
+      "quote": "Aggregate Originations increased to $571.8 million for the three months ended September 30, 2026",
+      "para_id": "Q-011"
+     },
+     {
+      "label": "Annualized net charge-off rate",
+      "value": "10.6%",
+      "period": "Three months ended 2026-09-30",
+      "quote": "Annualized Net Charge-Off Rate decreased 121 basis points to 10.6% from 11.8% for the three months ended September 30, 2026 and 2025, respectively",
+      "para_id": "Q-014"
+     },
+     {
+      "label": "Members",
+      "value": "2.8 million",
+      "period": "As of 10-K (FY2025)",
+      "quote": "in addition to our existing 2.8 million members",
+      "para_id": "K-015"
+     },
+     {
+      "label": "Customer acquisition cost (CAC)",
+      "value": "$131",
+      "period": "Three months ended 2026-09-30",
+      "quote": "CAC increased by 27.2%, from $103 for the three months ended September 30, 2025 to $131 for the three months ended September 30, 2026",
+      "para_id": "Q-033"
+     },
+     {
+      "label": "Average unsecured personal loan size",
+      "value": "$3,413",
+      "period": "Three months ended 2026-09-30",
+      "quote": "The average loan size for loans originated during the three months ended September 30, 2026 was $3,413.",
+      "para_id": "Q-005"
+     },
+     {
+      "label": "Portfolio yield",
+      "value": "34.4%",
+      "period": "Three months ended 2026-09-30",
+      "quote": "Portfolio yield increased to 34.4% for the three months ended September 30, 2026",
+      "para_id": "Q-013"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "none",
+      "why": "Oportun checks ability to pay on every applicant and is tightening underwriting for new members. Live debt balances at application could support that check. But it already runs its own application workflow and scores applicants with bureau and bank data. Many applicants are thin-file. So the link is real but indirect.",
+      "evidence": [],
+      "first_question": "How do you capture an applicant's existing debts today, and does that step slow down or drop applicants, especially in store and telesales?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "none",
+      "why": "The filing ties origination growth and lower losses to returning members. It also names timely offers to existing members as a plan. Alerts on outside-debt changes for current borrowers serve that goal directly. Rising CAC makes cheaper repeat lending more valuable. This should add to their own models and Set & Save data, not replace them.",
+      "evidence": [],
+      "first_question": "How do you decide today when to make a returning-member or Good Customer Program offer, and what data does that decision use for members who are not on Set & Save?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "none",
+      "why": "The filing describes loans for unplanned expenses like car repairs and planned purchases. It does not mention debt consolidation or paying creditors. Loan size is small, around $3,400. Oportun's own system already handles disbursement.",
+      "evidence": [],
+      "first_question": "What share of borrowers use the loan to pay down other debts, if you track it at all?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "none",
+      "why": "Oportun has no credit lines since it sold its card portfolio. It does run a Good Customer Program that refinances good borrowers. It also wants higher yield. Outside-debt data could help decide who gets a refinance or new loan and at what price. That link is indirect.",
+      "evidence": [],
+      "first_question": "How do you pick who qualifies for a Good Customer Program refinance, and at what rate and amount?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "Oportun sold its credit card portfolio in 2024. The filings describe no card, rewards or payments product.",
+      "evidence": [],
+      "first_question": "Is any card or rewards product back on the roadmap after the 2024 card portfolio sale?"
+     }
+    ],
+    "already_in_place": "Oportun builds much of this itself. Its own workflow system handles applications, document verification, disbursement and servicing (K-030). It scores 100% of applicants with proprietary models using bureau and bank transaction data (K-007, K-010). Set & Save links members' checking accounts and classifies their credit obligations and bills (K-011, K-012). It uses machine learning across the member lifecycle, including marketing and pricing (K-017). It also runs a Good Customer Program for refinances (K-066). Our data should feed these systems as an extra input, not compete with them. Card products were sold in 2024 (K-045), so wallet does not apply.",
+    "top_initiative": {
+     "capability_id": "signals",
+     "initiative": "Add outside-debt change alerts on current and recent borrowers to time returning-member and Good Customer Program offers in the app, and to flag rising risk early.",
+     "why_now": "Returning members drove the 11.7% Q3 2026 origination increase and helped lower charge-offs to 10.6%. Meanwhile, CAC rose to $131 on more direct mail. Better-timed offers to people Oportun already knows fit all three stated priorities: credit, economics and quality growth.",
+     "what_to_test_first": "A read-only back-test. Take a sample of borrowers from the past 12 months and pull their outside-debt changes. Check whether those changes would have flagged who later took a returning loan or refinance, and who went delinquent. Compare against Oportun's current model. If the lift is real, run a small holdout. Half of flagged members get an app offer and half do not."
+    },
+    "brief": "Oportun wants lower losses (a 9% to 11% charge-off target), higher yield with tight costs, and growth only from high-quality loans. Returning members are its best lever. They drove Q3 2026 origination growth and better credit, while CAC rose to $131. The clearest fit is portfolio signals: alerts on outside-debt changes to time offers to existing members and catch risk early. Prefill and refinance pricing are secondary. Payoff and wallet do not fit. Oportun already runs its own underwriting, workflow and Set & Save data. Pitch our data as an added input. Start with a read-only back-test on past borrowers, then a small holdout. Risk: many members are thin-file, so outside-debt coverage may be sparse, and lift may be small over Oportun's existing models."
+   },
+   "dropped": [
+    {
+     "kind": "fit",
+     "item": "connect",
+     "why": "cites paragraphs that do not exist: K-020: As part of our underwriting process, we verify income for all applicants and only approve loans that meet our ability-to-pay criteria., K-010: We ingest billions of data points into our risk model development using traditional (e.g., credit bureau data) and alternative (e.g., bank transactional information, public records) data., Q-014: The decreases in both periods were primarily attributable to continued diligence in underwriting, particularly among new members, the development and release of improved risk models, and continuous improvement of our collections strategies and operations."
+    },
+    {
+     "kind": "fit",
+     "item": "connect",
+     "why": "fit claimed with no evidence; set to none"
+    },
+    {
+     "kind": "fit",
+     "item": "signals",
+     "why": "cites paragraphs that do not exist: Q-011: representing an 11.7% increase driven by an increase in both returning members and secured loans, K-014: In addition, we plan to continue developing more cross-buying opportunities between our Set & Save savings product and our credit products, primarily through timely and relevant marketing to existing members via our mobile app., Q-014: Strong originations from returning members, and high quality in-store and telephony channels, also contributed to improved credit loss performance., Q-033: CAC increased by 27.2%, from $103 for the three months ended September 30, 2025 to $131 for the three months ended September 30, 2026"
+    },
+    {
+     "kind": "fit",
+     "item": "signals",
+     "why": "fit claimed with no evidence; set to none"
+    },
+    {
+     "kind": "fit",
+     "item": "payoff",
+     "why": "cites paragraphs that do not exist: K-018: Personal loans allow our members a fast and convenient way to address pressing financial needs (for example an unplanned car repair) as well as planned purchases and personal growth opportunities (such as a deposit on a home rental)., K-030: our proprietary workflow management system that handles loan applications, document verification, loan disbursement and servicing"
+    },
+    {
+     "kind": "fit",
+     "item": "line",
+     "why": "cites paragraphs that do not exist: K-066: The timing of principal payments is based upon the contractual amortization of loans, adjusted for the impact of prepayments, Good Customer Program refinances, and charge-offs., K-013: fortify our business economics by both increasing our loan portfolio yield and maintaining tight expense controls, K-040: We charge fixed interest rates on our loans, which vary based on the amount disbursed, applicable state law, and other factors"
+    },
+    {
+     "kind": "fit",
+     "item": "line",
+     "why": "fit claimed with no evidence; set to none"
+    },
+    {
+     "kind": "fit",
+     "item": "wallet",
+     "why": "cites paragraphs that do not exist: K-045: On November 12, 2024, the Company completed the sale of its credit cards receivable portfolio to a third-party credit card marketer and servicer."
+    }
+   ],
+   "paragraphs": {
+    "Q-014": "Annualized Net Charge-Off Rate decreased 121 basis points to 10.6% from 11.8% for the three months ended September 30, 2026 and 2025, respectively, and decreased 21 basis points to 11.7% from 12.0% for the nine months ended September 30, 2026 and 2025, respectively. The decreases in both periods were primarily attributable to continued diligence in underwriting, particularly among new members, the development and release of improved risk models, and continuous improvement of our collections strategies and operations. Strong originations from returning members, and high quality in-store and telephony channels, also contributed to improved credit loss performance.",
+    "Q-033": "Sales and marketing expenses to acquire our members increased by $4.6 million, or 28.0%, from $16.5 million for the three months ended September 30, 2025 to $21.1 million for the three months ended September 30, 2026 driven by an increase in direct mail marketing volume. As a result of the increase in sales and marketing expense, CAC increased by 27.2%, from $103 for the three months ended September 30, 2025 to $131 for the three months ended September 30, 2026.",
+    "K-013": "Our current strategic priorities are to: (a) improve credit outcomes, targeting an annualized net charge-off rate between 9% and 11% over time; (b) fortify our business economics by both increasing our loan portfolio yield and maintaining tight expense controls; and (c) identify high-quality originations, ensuring that we continue to lay the foundation for responsible growth.",
+    "K-015": "To expand our member base, we plan to efficiently invest in scaling the marketing capabilities for our credit and savings products, primarily through the use of A.I. Since 2020, Oportun has been expanding within new geographies, as a result of our partnership with Pathward, and we now offer our products nationwide. Using A.I. along with proprietary and third-party data, we are well-positioned to be highly targeted in reaching out to prospective new members, in addition to our existing 2.8 million members, with relevant and timely offers to help them on their path to financial health.",
+    "K-014": "We believe we have several responsible growth opportunities. We believe we can increase the percentage of our lending that is on a secured basis where we see more than 600 basis points lower credit losses, more deeply penetrate our untapped total addressable market by expanding our store network into states where we do not yet have a physical presence, and grow our Lending as a Service lead generation program. Available only in California as of the end of 2023, Oportun now also offers secured personal loans (\"SPL\") in Texas, Florida, Arizona, New Jersey, Illinois, Nevada and Utah; however, through our partnership with Pathward, we have the opportunity to expand the coverage of our Secured Personal Loans up to approximately an additional 33 states. In addition, we plan to continue developing more cross-buying opportunities between our Set & Save savings product and our credit products, primarily through timely and relevant marketing to existing members via our mobile app. Growth will be considered where feasible, with careful attention to efficiency, scalability, and sustainable unit economics.",
+    "Q-011": "Aggregate Originations increased to $571.8 million for the three months ended September 30, 2026 from $511.8 million for the three months ended September 30, 2025, representing an 11.7% increase driven by an increase in both returning members and secured loans.",
+    "Q-005": "Personal Loans - Our personal loan is a simple-to-understand, affordable, unsecured, fully amortizing installment loan with fixed payments throughout the life of the loan. Our loans do not have prepayment penalties or balloon payments, and range in size from $300 to $10,000 with terms of 12 to 54 months. Generally, loan payments are structured on a bi-weekly or semi-monthly basis to coincide with our members' receipt of income. As part of our underwriting process, we only approve loans that meet our ability-to-pay criteria. We charge fixed interest rates on our loans, which vary based on the amount disbursed, applicable state law, and other factors. As of September 30, 2026, for all active loans in our portfolio and at time of disbursement, the weighted average term and APR at origination was 38 months and 35.5%, respectively. The average loan size for loans originated during the three months ended September 30, 2026 was $3,413. As of September 30, 2026, unsecured personal loans were originated in 41 states, including through our partnerships with Pathward, N.A. (\u201cPathward\u201d) and Column National Association (\u201cColumn\u201d).",
+    "Q-013": "Portfolio yield increased to 34.4% for the three months ended September 30, 2026, from 33.0% for the three months ended September 30, 2025 and increased to 33.3% for the nine months ended September 30, 2026, from 33.0% for the nine months ended September 30, 2025. The increase in both periods was driven by an increase in origination fees from higher origination volume."
+   }
+  },
+  {
+   "ticker": "PGY",
+   "name": "Pagaya",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-03-02",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000018/pgy-20251231.htm",
+     "paragraphs_in_filing": 3153,
+     "paragraphs_kept": 104,
+     "chars_kept": 59787
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-11-02",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000066/pgy-20260930.htm",
+     "paragraphs_in_filing": 1388,
+     "paragraphs_kept": 72,
+     "chars_kept": 49219
+    }
+   ],
+   "cost_usd": 0.1244,
+   "usage": {
+    "input_tokens": 34321,
+    "output_tokens": 5561,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "Pagaya is a lending technology network, not a direct lender. Banks and fintech Partners originate personal, auto and point-of-sale loans using its AI underwriting. Pagaya earns fees on that Network Volume and funds the loans through securitizations and forward flow deals. Partners own marketing and the customer relationship.",
+    "priorities": [
+     {
+      "priority": "Grow through products Partners can plug in, such as Direct Marketing Engine, Affiliate Optimizer and FastPass",
+      "quote": "Our strategy for the next phase of our development is centered on product-led growth.",
+      "para_id": "K-018"
+     },
+     {
+      "priority": "Move existing Partners from one product to several",
+      "quote": "We are focused on expanding our relationships with existing Partners by transitioning them from single-product users to multi-product Partners.",
+      "para_id": "K-019"
+     },
+     {
+      "priority": "Cut verification friction for qualified borrowers without loosening credit",
+      "quote": "By removing friction from the verification steps for qualified borrowers, this product improves the customer experience while maintaining credit discipline.",
+      "para_id": "K-013"
+     },
+     {
+      "priority": "Hold up through the credit cycle with disciplined underwriting and diverse funding",
+      "quote": "We remain committed to building a through-the-cycle business capable of withstanding fluctuations in the macroeconomic environment.",
+      "para_id": "K-021"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Network Volume, quarter",
+      "value": "$3.6 billion",
+      "period": "Three months ended 2026-09-30",
+      "quote": "increased by 29% to $3.6 billion for the three months ended September 30, 2026 from $2.8 billion for the three months ended September 30, 2025",
+      "para_id": "Q-032"
+     },
+     {
+      "label": "Network Volume, nine months",
+      "value": "$9.8 billion",
+      "period": "Nine months ended 2026-09-30",
+      "quote": "as well as the growth in Network Volume, which increased by 24% to $9.8 billion for the nine months ended September 30, 2026 from $7.9 billion for the nine months ended September 30, 2025.",
+      "para_id": "Q-036"
+     },
+     {
+      "label": "Network Volume, full year",
+      "value": "$10.5 billion",
+      "period": "Year ended 2025-12-31",
+      "quote": "as well as the growth in Network Volume, which increased by 9% from $9.7 billion for the year ended December 31, 2024 to $10.5 billion for the year ended December 31, 2025.",
+      "para_id": "K-081"
+     },
+     {
+      "label": "Application volume evaluated since inception",
+      "value": "$4.6 trillion",
+      "period": "Inception through 2026-09-30",
+      "quote": "Since inception, we have evaluated more than $4.6 trillion in application volume.",
+      "para_id": "Q-015"
+     },
+     {
+      "label": "Revenue from fees, quarter",
+      "value": "$362.2 million",
+      "period": "Three months ended 2026-09-30",
+      "quote": "Revenue from fees for the three months ended September 30, 2026 increased by $22.3 million, or 7%, to $362.2 million, compared to $339.9 million for the three months ended September 30, 2025.",
+      "para_id": "Q-029"
+     },
+     {
+      "label": "Credit-related impairment losses on risk retention holdings (VIE noncontrolling share)",
+      "value": "$15.2 million",
+      "period": "Nine months ended 2026-09-30",
+      "quote": "This amount was primarily driven by $15.2 million of credit-related impairment losses on the risk retention holdings during the current period.",
+      "para_id": "Q-041"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "some",
+      "why": "The filing names FastPass, which removes verification friction. It also says lenders want data-driven verification and automated workflows. Live liability balances could feed that step. But Pagaya already runs FastPass and its own data network, and Partners own the application. That makes this an add-on data source, not a new product.",
+      "evidence": [
+       "K-013",
+       "K-017",
+       "K-018",
+       "K-006",
+       "Q-024"
+      ],
+      "first_question": "Which verification steps does FastPass skip or automate today, and does checking a borrower's existing debts and balances cause manual work or fallout?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "The filing flags rising rates that could strain borrowers and lead to higher delinquencies. It also reports credit impairments on retained securitization interests. Outside-debt monitoring could inform performance views on loans already in the network. But Pagaya does not describe servicing or making offers to existing borrowers. Its Direct Marketing Engine targets new customers.",
+      "evidence": [
+       "Q-018",
+       "Q-041",
+       "K-012",
+       "Q-052"
+      ],
+      "first_question": "Do you or your Partners track borrowers' outside debts after funding, for risk-retention holdings or for repeat-loan offers?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "none",
+      "why": "The filing does not mention debt consolidation or paying creditors at funding. Partners originate and fund the loans. Pagaya's role is underwriting and capital markets.",
+      "evidence": [
+       "Q-024",
+       "K-056"
+      ],
+      "first_question": "For personal loans on your network, do any Partners pay creditors directly at funding, and does that affect performance or eligibility for your Financing Vehicles?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "none",
+      "why": "The products named are installment personal loans, auto loans and point-of-sale financing. The filing does not mention credit lines, limit increases or repricing existing borrowers.",
+      "evidence": [
+       "Q-019"
+      ],
+      "first_question": "Are any Partners asking for help with line management or repricing on revolving products?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "The filing does not mention card products, rewards or payments.",
+      "evidence": [],
+      "first_question": "Is card lending on your roadmap as an asset class?"
+     }
+    ],
+    "already_in_place": "Pagaya runs its own AI underwriting and data network. It says it has evaluated more than $4.6 trillion in applications and also uses Partner and third-party data. It integrates with Partners via APIs. It already offers FastPass to reduce verification friction and a Direct Marketing Engine to target new customers. Partners, not Pagaya, handle marketing, customer interaction and loan funding, so any payoff flow would sit with Partners. Pitch connect as an input to FastPass, not a replacement for Pagaya's underwriting or data platform.",
+    "top_initiative": {
+     "capability_id": "connect",
+     "initiative": "Offer live, consented liability data as an optional input to FastPass. The goal is that more qualified borrowers skip manual debt and balance checks while credit discipline holds.",
+     "why_now": "Pagaya calls product-led growth its next phase and names FastPass as a product it is expanding. It also says lenders want data to drive automated, digital verification workflows. Network Volume grew 29% year over year in Q3 2026, so friction at verification now touches more applications.",
+     "what_to_test_first": "Run a read-only shadow test with one consenting Partner. For a few weeks, pull liability data on a sample of FastPass-eligible applications without using it in decisions. Compare it to the debts the current process captures. Measure match rate, missing debts found, and how many manual verification steps it could have replaced. Keep it as a holdout with no change to approvals."
+    },
+    "brief": "Pagaya wants product-led growth. It plans to sell Partners more plug-in products like FastPass while keeping underwriting tight through a rising-rate cycle. Network Volume reached $3.6 billion in Q3 2026, up 29%. The clearest fit is connect, as a data input to FastPass. The filing says FastPass removes verification friction, and that lenders want data-driven, automated verification. Signals has an indirect link to credit monitoring of retained securitization interests. Payoff, line and wallet have no support in the filings. First test: a read-only shadow run with one Partner, comparing live liability data to what the current process captures, with no change to decisions. Risk: Pagaya already runs its own data network and FastPass, and Partners own the borrower relationship, so consent and integration depend on Partners."
+   },
+   "dropped": [],
+   "paragraphs": {
+    "K-006": "While our business began with a focus on our flagship decline monetization lending product in the personal loan market, we have made significant investments in technology and infrastructure to expand our capabilities into new markets, such as auto loans and point-of-sale (POS) financing. We integrate with our Partners via APIs, requiring limited upfront investment and resulting in minimal latency in the processing of applications. This seamless connectivity allows us to act as a comprehensive utility for lenders, helping them serve more customers through a diverse range of products.",
+    "K-019": "We are focused on expanding our relationships with existing Partners by transitioning them from single-product users to multi-product Partners. By cross-selling additional products and features\u2014such as deploying Decline Monetization alongside Affiliate Optimizer\u2014we enable Partners to capture volume at multiple stages of the lending lifecycle. Furthermore, we are actively working to institutionalize these relationships through long-term agreements that establish stability and commitments around flow size, quality, and controls, mitigating the impact of cyclical changes in credit appetite.",
+    "Q-041": "Net loss attributable to noncontrolling interests for the nine months ended September 30, 2026 increased by $4.0 million, or 83%, to $8.7 million, compared to $4.8 million for the nine months ended September 30, 2025. The increase was driven by the net loss generated by our consolidated VIEs associated with our risk retention holdings, which represents the net loss of the consolidated VIEs held by other investors in the VIEs for which we have no economic exposure. This amount was primarily driven by $15.2 million of credit-related impairment losses on the risk retention holdings during the current period. For further information regarding credit-related impairment losses, see \u201c\u2014Total Revenue and Other Income\u201d and \u201c\u2014Gains and (Losses) on Investments in Loans and Securities.\u201d",
+    "K-013": "FastPass is designed to accelerate the transaction process. By removing friction from the verification steps for qualified borrowers, this product improves the customer experience while maintaining credit discipline.",
+    "K-012": "Designed for proactive growth, this product utilizes our data network to help Partners target and acquire new customers through direct channels (emails and direct mail), expanding their reach beyond inbound applicants.",
+    "K-081": "Revenue from fees increased by $256.8 million, or 26%, to $1,261.3 million for the year ended December 31, 2025 from $1,004.6 million for the year ended December 31, 2024. The increase was primarily due to a $215.2 million increase in Network AI fees, comprised of AI integration fees and capital markets execution fees, from $916.1 million for the year ended December 31, 2024 to $1,131.3 million for the year ended December 31, 2025. The increase in Network AI fees was primarily driven by improved economics in AI integration fees earned from certain Partners, as well as the growth in Network Volume, which increased by 9% from $9.7 billion for the year ended December 31, 2024 to $10.5 billion for the year ended December 31, 2025. These increases were partially offset by a decrease in capital markets execution fees earned from our ABS and forward flow transactions during the year ended December 31, 2025. Contract fees, comprised of administration and management fees, performances fees, and servicing fees, increased by $41.6 million from $88.5 million for the year ended December 31, 2024 to $130.0 million for the year ended December 31, 2025. This increase was due to higher net asset values of assets held by ABS Financing Vehicles driven by continued business growth, and an increase in performance fees, as the prior period included a reversal of performance fees.",
+    "K-056": "We have built, and we are continuing to scale, a leading AI and data network for the benefit of financial services and other service providers, their customers, and investors. Services providers integrated in our network, which we refer to as our \u2018\u2018Partners,\u2019\u2019 range from high-growth financial technology companies to incumbent banks and financial institutions. We believe Partners benefit from our network to extend financial products to their customers, in turn helping those customers fulfill their financial needs. These assets originated by Partners with the assistance of Pagaya\u2019s AI technology are eligible to be acquired by Financing Vehicles: (i) funds managed or advised by Pagaya or one of its affiliates, (ii) securitization vehicles sponsored or administered by Pagaya or one of its affiliates and (iii) other similar vehicles (\u201cFinancing Vehicles\u201d).",
+    "Q-032": "increased by 29% to $3.6 billion for the three months ended September 30, 2026 from $2.8 billion for the three months ended September 30, 2025, attributable to continued business growth as well as shifts in the composition of the asset classes and products comprising our Network Volume.",
+    "Q-015": "We believe our historical growth has been significantly influenced by improvements to our AI technology, which are in turn driven both by the deepening of our proprietary data network and the strengthening of our AI technology. As our existing Partners grow their usage of our network, new Partners join our network, and as we expand our network into new asset classes and products, the value of our data asset increases. Our technology improvements thus benefit from a flywheel effect that is characteristic of AI technology, in that improvements are derived from a continually increasing base of training data for our technology. We have found, and we expect to continue to experience, that more data leads to more efficient pricing and greater Network Volume. Since inception, we have evaluated more than $4.6 trillion in application volume.",
+    "Q-052": "To comply with risk retention regulatory requirements, we retain at least 5% of the credit risk of the securities issued by securitization vehicles (\u201cRisk Retention Holdings\u201d). In addition to these mandatory holdings, we may hold other interests in our securitization vehicles (\u201cAdditional Investments\u201d). Additional Investments consist of interests acquired on a discretionary basis, as well as interests previously classified as Risk Retention Holdings for which the regulatory holding requirements have expired. We may purchase these Additional Investments to facilitate the execution of specific securitization transactions, or for investment purposes where we believe the risk-adjusted return is attractive. We may also sell Additional Investments when we view the market opportunity as attractive.",
+    "K-018": "Our strategy for the next phase of our development is centered on product-led growth. We are focused on perfecting and expanding our suite of solutions\u2014such as Direct Marketing Engine, Affiliate Optimizer, and FastPass\u2014to solve fundamental challenges for lenders. By productizing our capabilities into plug-and-play solutions, we aim to become a necessary utility for lenders across the U.S., allowing them to serve more customers with improved experiences. We believe this approach creates a compounding flywheel effect: solving specific partner needs strengthens our product ecosystem, and enhancing product effectiveness deepens every partner relationship in return.",
+    "K-021": "We remain committed to building a through-the-cycle business capable of withstanding fluctuations in the macroeconomic environment. This involves maintaining disciplined underwriting while diversifying our funding sources to include asset-backed securitizations (ABS), forward flow agreements, and strategic private placements. We intend to continue optimizing our capital structure and improving unit economics to support long-term, profitable growth.",
+    "K-017": "As banking becomes more open, financial services providers are seeking to leverage transaction data to improve verification of consumer assets, income, employment, identity and credit history. In addition, financial services providers are investing in technology to help them harness this data to drive automated workflows that reduce the number of manual tasks. We believe that a digital-only experience is increasingly required to engage with customers and that our product allows our Partners to provide this desired experience to their customers.",
+    "Q-029": "Revenue from fees for the three months ended September 30, 2026 increased by $22.3 million, or 7%, to $362.2 million, compared to $339.9 million for the three months ended September 30, 2025. The increase was primarily due to a $14.9 million increase in contract fees, comprised of administration and management fees, to $50.1 million for the three months ended September 30, 2026 from $35.3 million for the three months ended September 30, 2025. The increase in contract fees was primarily driven by an increase in the assets held by securitization vehicles driven by continued business growth. Network AI fees, comprised of AI integration fees and capital markets execution fees, increased by $7.4 million to $312.0 million for the three months ended September 30, 2026 from $304.6 million for the three months ended September 30, 2025. The increase in Network AI fees was primarily driven by improved economics in AI integration fees earned from certain Partners, as well as growth in Network Volume, which increased by 29% to $3.6 billion for the three months ended September 30, 2026 from $2.8 billion for the three months ended September 30, 2025.",
+    "Q-036": "Revenue from fees for the nine months ended September 30, 2026 increased by $86.5 million, or 9%, to $1,026.8 million, compared to $940.3 million for the nine months ended September 30, 2025. The increase was primarily due to a $53.4 million increase in Network AI fees, comprised of AI integration fees and capital markets execution fees, to $897.4 million for the nine months ended September 30, 2026 from $843.9 million for the nine months ended September 30, 2025. The increase in Network AI fees was primarily driven by improved economics of AI integration fees earned from certain Partners, as well as the growth in Network Volume, which increased by 24% to $9.8 billion for the nine months ended September 30, 2026 from $7.9 billion for the nine months ended September 30, 2025. Contract fees, comprised of administration and management fees, performance fees, and servicing fees, increased by $33.0 million to $129.4 million for the nine months ended September 30, 2026 from $96.4 million for the nine months ended September 30, 2025, reflecting an increase in the quantity and value of loans held by securitization vehicles driven by continued business growth.",
+    "Q-018": "Macroeconomic pressures, including sustained high interest rates and inflation, continue to shape our operating environment. Central banks, including the Federal Reserve, have slightly raised interest rates during the third quarter of 2026 to combat inflationary trends, increasing borrowing costs and potentially straining borrowers\u2019 ability to service debt. This could lead to higher delinquencies, defaults, and charge-offs, reducing investor returns and dampening demand for assets generated on our platform. Inflation in the U.S., though moderating from its 2022-2023 peak, remains above historical norms, driving up operating costs such as employee compensation, financing expenses, and technology investments. Meanwhile, the elevated risk-free rate environment has shifted investor preferences, with some favoring safer assets over consumer credit. While our ability to raise funding remains intact, the cost of capital has risen, necessitating adjustments in conversion ratios to meet investor return expectations. Adverse developments in the financial sector, such as regional bank stresses, liquidity concerns, or prolonged U.S. federal debt ceiling debates, could further complicate our operating landscape. Should these events escalate into systemic liquidity issues, they could impair our Partners\u2019 and counterparties\u2019 ability to meet obligations, disrupt funding flows, or destabilize financial markets, adversely affecting our performance. Similarly, ongoing trade tensions, particularly between the U.S. and China, and potential tariff escalations could introduce additional uncertainty. Economic downturns or prolonged uncertainty may pressure the performance of assets acquired by Financing Vehicles from our network.",
+    "Q-019": "We believe that Network Volume metric is a helpful indicator for our overall scale and reach, as we generate revenue primarily on the basis of Network Volume. In addition, Network Volume directly influences Fee Revenue Less Production Cost (FRLPC), a key non-GAAP measure we use to assess operational efficiency. While maintaining a focus on profitable growth, which may result in a different targeted volume mix, we believe the growth in Network Volume highlights the scalability of our business, which, in turn, affects our operational leverage and profitability. Network Volume is primarily driven by our relationships with our Partners. We believe Network Volume has benefited from continuous improvements to our proprietary technology, enabling our network to more effectively identify assets for acquisition by the Financing Vehicles, thereby providing additional investment opportunities to investors. As a result, when viewed in combination with financial profitability metrics, the expansion of Network Volume provides insights into the effectiveness of our business strategies and the ability to leverage operational efficiencies across different asset classes. Network Volume is comprised of assets across several asset classes, including personal loans, auto loans, and point-of-sale receivables.",
+    "Q-024": "Production Costs are primarily comprised of expenses incurred when Network Volume is transferred from Partners into Financing Vehicles, as our Partners are responsible for marketing and customer interaction and facilitating additional application flow. Accordingly, the amount and growth of our Production Costs are highly correlated to Network Volume."
+   }
+  },
+  {
+   "ticker": "SOFI",
+   "name": "SoFi Technologies",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-17",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000013/sofi-20251231.htm",
+     "paragraphs_in_filing": 6508,
+     "paragraphs_kept": 78,
+     "chars_kept": 59933
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-11-05",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+     "paragraphs_in_filing": 4093,
+     "paragraphs_kept": 83,
+     "chars_kept": 59921
+    }
+   ],
+   "cost_usd": 0.1394,
+   "usage": {
+    "input_tokens": 37080,
+    "output_tokens": 6509,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "SoFi Technologies is a digital bank holding company. It offers personal, student, home and small business loans, plus deposits, credit cards, investing and crypto in one app. It also originates personal and home loans for third-party partners through its Loan Platform Business and sells a technology platform to other institutions.",
+    "priorities": [
+     {
+      "priority": "Sell more products to existing members to raise lifetime value and lower acquisition cost.",
+      "quote": "Doing more business with existing members results in increased revenue per member and lower acquisition cost, resulting in higher lifetime value per member.",
+      "para_id": "K-010"
+     },
+     {
+      "priority": "Move members' outside credit card balances to SoFi through a new consolidation product.",
+      "quote": "We also offer a Credit Card with Personal Loan Rollover product that allows eligible members to consolidate their credit card balances to SoFi at a promotional rate for an initial introductory period typically lasting 15 months, after which any remaining balance automatically converts to a personal loan.",
+      "para_id": "Q-030"
+     },
+     {
+      "priority": "Use data to make loan applications faster through automation.",
+      "quote": "We also leverage our data to provide existing members a streamlined application process through automation.",
+      "para_id": "Q-021"
+     },
+     {
+      "priority": "Grow and diversify fee-based revenue.",
+      "quote": "These results reflect our successful and ongoing efforts to diversify our revenue mix and generate increased fee-based revenue.",
+      "para_id": "Q-041"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Lending origination volume",
+      "value": "$16.9 billion",
+      "period": "Three months ended 2026-09-30",
+      "quote": "Origination volume for our Lending products was $16.9 billion and $43.9 billion for the three and nine months ended September 30, 2026, respectively, increasing 71% and 69% over the respective 2025 periods.",
+      "para_id": "Q-040"
+     },
+     {
+      "label": "Personal loans originated on behalf of third parties",
+      "value": "$3.6 billion",
+      "period": "Three months ended 2026-09-30",
+      "quote": "For the three months ended September 30, 2026 and 2025, we originated $3.6 billion and $3.4 billion, respectively, of personal loans on behalf of third parties.",
+      "para_id": "Q-066"
+     },
+     {
+      "label": "Total net charge-off ratio",
+      "value": "1.62%",
+      "period": "Three months ended 2026-09-30",
+      "quote": "For the three months ended September 30, 2026, the total net charge-off ratio was 1.62%, a decrease of 28 bps compared with the three months ended September 30, 2025, and total net charge-offs were $212.5 million, an increase of $49.2 million over the comparable period.",
+      "para_id": "Q-061"
+     },
+     {
+      "label": "Sales and marketing expense increase",
+      "value": "55%",
+      "period": "Three months ended 2026-09-30 vs 2025",
+      "quote": "Sales and marketing expenses increased by $157.1 million, or 55%, for the three months ended September 30, 2026 compared to the three months ended September 30, 2025.",
+      "para_id": "Q-063"
+     },
+     {
+      "label": "Lending weighted average origination FICO",
+      "value": "749",
+      "period": "Year ended 2025-12-31",
+      "quote": "We believe we have a high-quality loan portfolio, as indicated by our Lending segment weighted average origination FICO score of 749 during the year ended December 31, 2025.",
+      "para_id": "K-048"
+     },
+     {
+      "label": "Interchange fee revenue growth",
+      "value": "77%",
+      "period": "Third quarter 2026 vs 2025",
+      "quote": "We also continued to see healthy growth in interchange fee revenue in the third quarter of 2026, up 77% year-over-year, driven by increased spend across Money and Credit Card.",
+      "para_id": "Q-041"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "strong",
+      "why": "SoFi names debt consolidation as a personal loan use and launched a product to move outside card balances to SoFi. Both need an accurate list of the applicant's other cards and balances. SoFi already streamlines applications for existing members with its own data, so the clearest gap is new applicants and outside debts SoFi cannot see.",
+      "evidence": [
+       "Q-013",
+       "Q-030",
+       "Q-047",
+       "Q-021",
+       "Q-020",
+       "Q-063"
+      ],
+      "first_question": "For a Credit Card with Personal Loan Rollover applicant, how do you capture which outside cards and balances to consolidate today, and where do applicants drop off?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "Cross-selling existing members is the core strategy, and the member home experience suggests what members should consider doing. But SoFi already runs credit score monitoring and external account linking through SoFi Relay, plus its own monitoring tools. Outside-debt alerts would add to that, not replace it.",
+      "evidence": [
+       "K-010",
+       "Q-003",
+       "Q-018",
+       "Q-046",
+       "Q-019"
+      ],
+      "first_question": "What signals from SoFi Relay and credit score monitoring trigger a loan or Rollover offer in member home today, and what do they miss?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "some",
+      "why": "Debt consolidation loans and the Rollover product both involve paying off other lenders' balances. The filing does not say how SoFi moves those funds today. The Rollover product may already handle this in-house, so this needs confirming before any pitch.",
+      "evidence": [
+       "Q-013",
+       "Q-030",
+       "K-035"
+      ],
+      "first_question": "When a member consolidates cards through Rollover or a personal loan, do you pay the other issuers directly, and how do you confirm each payoff posted?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "some",
+      "why": "Credit card balances are growing and SoFi uses risk-based pricing from proprietary models. The filing does not mention line increase or repricing programs. The link is indirect.",
+      "evidence": [
+       "Q-056",
+       "Q-019",
+       "K-055"
+      ],
+      "first_question": "How do you decide card line increases today, and do you use any view of members' outside debt in that decision?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "some",
+      "why": "SoFi is growing card spend and offers cash back rewards on its Credit Card, Smart Card and Travel. The filing does not name a need for data on members' other cards' rewards programs. The link is indirect.",
+      "evidence": [
+       "K-025",
+       "Q-032",
+       "Q-031",
+       "Q-041"
+      ],
+      "first_question": "Would knowing which competing rewards cards a member holds change how you position SoFi Credit Card or Smart Card offers?"
+     }
+    ],
+    "already_in_place": "SoFi already uses its own data to streamline applications for existing members (Q-021). It underwrites with credit reports, custom models and debt capacity analysis (Q-020), and has data and monitoring tools for risk (Q-019). SoFi Relay already offers credit score monitoring and external account linking (Q-046). It runs its own end-to-end origination and servicing platform (Q-028) and bought Peach, a loan management and servicing platform (Q-022). The Rollover product already consolidates card balances to SoFi (Q-030), but the filing does not say how creditors are paid. Do not pitch against Relay, the servicing stack or existing-member automation. Position our data as an added input.",
+    "top_initiative": {
+     "capability_id": "connect",
+     "initiative": "Prefill outside card and loan balances in the Credit Card with Personal Loan Rollover and debt consolidation personal loan applications, starting with new applicants.",
+     "why_now": "SoFi added the Rollover product to its product count in Q3 2026. Personal loan originations grew 69% in the quarter. Sales and marketing costs rose 55%, driven by lead generation. Better conversion on each paid lead matters now.",
+     "what_to_test_first": "Run a read-only shadow pull on a sample of consenting Rollover and consolidation applicants, with no change to the live flow. Compare the cards and balances we find against what applicants entered and against the credit report. Measure match rate, missing debts and estimated fields saved. Only then run a small holdout comparing completion rates with and without prefill."
+    },
+    "brief": "SoFi wants existing members to adopt more products and wants to grow fee revenue. It just added a Credit Card with Personal Loan Rollover product that moves outside card balances to SoFi. Personal loan volume is growing fast, and lead generation costs rose 55% last quarter. Our strongest fit is liability connect: prefilling outside card balances in Rollover and consolidation applications, mainly for new applicants. Signals, payoff, line and wallet are partial fits. SoFi already runs Relay account linking, credit monitoring and its own servicing stack. First test: a read-only shadow pull on consenting applicants, comparing our balances to what they typed and to the credit report. Risk: SoFi's own data may already cover existing members, so the gain may only show up for new applicants."
+   },
+   "dropped": [],
+   "paragraphs": {
+    "K-055": "2025 vs. 2024. The provision for credit losses was $30.3 million for the year-ended December 31, 2025, reflecting net charge-offs of $26.0 million and an allowance increase of $4.3 million. Net charge-offs of $26.1 million decreased $13.7 million compared to the year ended December 31, 2024, driven by lower credit card charge-offs primarily due to an improved delinquency rate as a result of tighter underwriting standards and risk mitigation actions. The allowance increase of $4.3 million primarily reflected growth in the credit card portfolio balances, partially offset by continued improvement in credit quality of the portfolio.",
+    "Q-040": "Origination volume for our Lending products was $16.9 billion and $43.9 billion for the three and nine months ended September 30, 2026, respectively, increasing 71% and 69% over the respective 2025 periods. This was a result of continued strong member demand for personal loans, student loans and home loans as well as strong demand from capital markets partners. Overall, we sold or transferred through our Loan Platform Business, more than $5.3 billion and $13.1 billion primarily in personal loans and home loans during the three and nine months ended September 30, 2026, respectively. Continued strong demand from our diverse Loan Platform Business partners has allowed us to meet incremental personal and home loan demand from our members.",
+    "Q-041": "Within our Financial Services segment, contribution profit of $261.0 million and $669.3 million for the three and nine months ended September 30, 2026, respectively, increased 16% and 19% compared to the respective 2025 periods. Total net revenue of $525.1 million and $1.4 billion for the three and nine months ended September 30, 2026, respectively, increased 25% and 31% over the respective 2025 periods. For the third quarter of 2026, net interest income increased 38% year-over-year, to $281.3 million, primarily driven by growth in consumer deposits. In the third quarter of 2026, noninterest income increased to $243.8 million driven by our Loan Platform Business and increases in interchange fees and brokerage fees. We generated $151.2 million in loan platform fees, driven by $3.8 billion of Loan Platform Business originations, as well as referrals. Additionally, our Loan Platform Business generated $2.2 million in servicing cash flow which is recorded in our Lending segment. In total, our Loan Platform Business added $153.4 million to our consolidated adjusted net revenue across these two segments. We also continued to see healthy growth in interchange fee revenue in the third quarter of 2026, up 77% year-over-year, driven by increased spend across Money and Credit Card. Brokerage fee revenue also continues to see strong growth, increasing 47% year-over-year. These results reflect our successful and ongoing efforts to diversify our revenue mix and generate increased fee-based revenue.",
+    "Q-066": "(1)Inclusive of origination volume related to our Loan Platform Business and credit card with personal loan rollover loans. For the three months ended September 30, 2026 and 2025, we originated $3.6 billion and $3.4 billion, respectively, of personal loans on behalf of third parties. For the nine months ended September 30, 2026 and 2025, we originated $9.6 billion and $7.4 billion, respectively, of personal loans on behalf of third parties.",
+    "Q-030": "\u2022SoFi Credit Card: We offer credit card products designed to help eligible members spend better, with benefits and features that fit our members\u2019 everyday spending, borrowing and lifestyle needs, including flexible options to redeem cash back rewards through statement credit or other SoFi products. We also offer a Credit Card with Personal Loan Rollover product that allows eligible members to consolidate their credit card balances to SoFi at a promotional rate for an initial introductory period typically lasting 15 months, after which any remaining balance automatically converts to a personal loan.",
+    "K-048": "Our Lending segment is our largest segment, comprising 51%, 56% and 65% of total net revenue during the years ended December 31, 2025, 2024 and 2023, respectively. We are dependent upon the addition of new members and new activity from existing members to generate origination volume, which we believe is a contributor to Lending segment net revenue. We believe we have a high-quality loan portfolio, as indicated by our Lending segment weighted average origination FICO score of 749 during the year ended December 31, 2025.",
+    "Q-021": "We also leverage our data to provide existing members a streamlined application process through automation. Across our loan products, existing members generally experience a higher approval rate than new members, subject to the existing member being in good standing on their existing products.",
+    "Q-003": "We have built a personalized area within our digital native application, which we refer to as the member home experience. The member home experience is personalized and delivers content to a member about what they must do that day in their financial life, what they should consider doing that day in their financial life, and what they could do that day in their financial life. Through the member home experience, there are significant opportunities to build frequent engagement and, to date, the member home experience has been an important driver of new product adoption. The member home experience is an important part of our strategy and our ability to use data as a competitive advantage.",
+    "Q-020": "Our personal loan and student loan underwriting models are typically based on credit reports, standard industry credit scores, custom credit assessment models, and debt capacity analysis, as indicated by borrower free cash flow. Home loans originated by SoFi that are agency-conforming loans are subject to credit, debt-to-income, and collateral eligibility established by the GSEs. Government loans, such as VA and Federal Housing Administration loans, are subject to the underwriting requirements established by the appropriate government agency. In addition to these requirements, agency-conforming and government loans are subject to credit eligibility criteria established by SoFi as well as individual investor requirements. Other non-agency loans originated by us, such as jumbo loans and home equity loans, are subject to credit eligibility established by SoFi and/or investor credit criteria, which typically includes established credit history requirements, credit score requirements, income verification, as well as maximum limits on debt-to-income and caps on loan-to-value.",
+    "K-025": "\u2022SoFi Credit Card: We offer credit card products designed to help eligible members spend better, with benefits and features that fit our members\u2019 everyday spending, borrowing and lifestyle needs, including flexible options to redeem cash back rewards through statement credit or other SoFi products.",
+    "Q-031": "\u2022SoFi Travel: A service through which we partner with a provider to offer an easy travel search and booking experience that can be managed directly through the SoFi app or website, alongside expanded member benefits including member prices on certain bookings and additional cash back rewards on purchases made with SoFi Credit Card.",
+    "Q-056": "Three months. The provision for credit losses was $14.7 million for the three months ended September 30, 2026, reflecting net charge-offs of $10.1 million and an allowance increase of $4.7 million. Net charge-offs of $10.1 million increased $3.7 million compared to the three months ended September 30, 2025, driven primarily by higher average credit card balances. The allowance increase of $4.7 million primarily reflected growth in the credit card portfolio balances.",
+    "Q-063": "Three Months. Sales and marketing expenses increased by $157.1 million, or 55%, for the three months ended September 30, 2026 compared to the three months ended September 30, 2025. The increase was driven by increases in lead generation costs primarily related to our Financial Services and Lending segments as we continue to drive expansion of our products and offerings, advertising and marketing expenditures, member incentive expenses and employee compensation and benefits attributable to increases in headcount to support our growth.",
+    "K-010": "In order to deliver on our strategy, we must develop a comprehensive set of best-in-class products that build trust and reliability with our members and our platform. Members often come to us for a specific need, then later consider using additional products from our offering. Doing more business with existing members results in increased revenue per member and lower acquisition cost, resulting in higher lifetime value per member. This also reinforces the benefits of our platform, which",
+    "K-035": "Electronic Fund Transfer Act and NACHA Rules. The federal EFTA, and Regulation E that implements it, provide guidelines and restrictions on the provision of electronic fund transfer services to consumers, and on making an electronic transfer of funds from consumers\u2019 bank accounts. Among other requirements, the EFTA and Regulation E require that financial institutions and providers of electronic fund transfer services limit a consumer\u2019s liability for, and reimburse consumers for, confirmed theft and unauthorized transactions, and impose requirements on remittance transfer, P2P transfer, and overdraft features. In addition, transfers performed by electronic transfers using the ACH network are subject to detailed timing and notification rules and guidelines administered by the NACHA. Most transfers of funds in connection with the origination and repayment of loans are performed by electronic fund transfers, such as ACH transfers. We obtain necessary electronic authorization from borrowers and investors for such transfers in compliance with such rules. EFTA requires that lenders make available loan payment methods other than automatic preauthorized electronic fund transfers, and prohibits lenders from conditioning the approval of a loan transaction on the borrower\u2019s agreement to repay the loan through automatic fund transfers. The NACHA Operating Rules require ACH Originators to perform account validation as part of their commercially reasonable fraudulent transaction detection systems.",
+    "Q-032": "\u2022SoFi Smart Card: A secured charge card product, linked directly to a member\u2019s SoFi Checking and Savings account, that offers better choice and control over spending, attractive rewards, a way to build credit history, and high interest on savings balances.",
+    "Q-046": "In our Financial Services segment, total products refers to the number of SoFi Money accounts (inclusive of checking and savings accounts held at SoFi Bank and cash management accounts), SoFi Invest accounts, SoFi Credit Card accounts (including Smart Card accounts, credit card with personal loan rollover loans and accounts with a zero dollar balance at the reporting date), referred loans (which are originated by a third-party partner to which we provide pre-qualified borrower referrals), SoFi At Work accounts, SoFi Relay accounts (with either credit score monitoring enabled or external linked accounts), and SoFi Crypto accounts that have been opened through our platform through the reporting date, as well as active SoFi Plus subscriptions as of the reporting date. Checking and savings accounts are considered one account within our total products metric. Our SoFi Invest service is composed of six products: IRA self-directed accounts, taxable self-directed accounts, IRA robo-advisory accounts, taxable robo-advisory accounts, systematic taxable accounts and IRA systematic accounts. Our members can select any one or combination of the SoFi Invest products. If a member has multiple SoFi Invest accounts of the same products, such as one IRA self-directed account and one IRA robo-advisory account (or one tax-advantaged brokerage account and one taxable brokerage account), those are considered separate products. The account of a joint- or co-account holder is considered a separate financial services product. In the event a member is removed in accordance with our terms of service, as discussed under \u201cMembers\u201d above, the member\u2019s associated products are also removed.",
+    "Q-047": "(3)Beginning in the second quarter of 2026, we updated our Financial Services products to include (i) SoFi Plus, which we relaunched during the quarter with significantly enhanced benefits, while fully transitioning the product to a paid subscription model; and (ii) Smart Card, our secured card (presented above within Credit Card). Beginning in the third quarter of 2026, we updated these products to include Credit Card with Personal Loan Rollover, which is a product that allows members to consolidate their credit card balances to SoFi for a period of time, after which any remaining balance automatically converts to a personal loan. The impact to prior periods for each of these products was determined to be immaterial, and prior periods were not recast.",
+    "Q-018": "We directly service all of the personal loans that we originate through our lending business, as well as provide servicing in support of our Loan Platform Business on loans originated on behalf of third-party partners and servicing rights assumed from third parties. We act as master servicer for, and rely on sub-servicers to directly service, all of our student loans and GSE conforming home loans. We view servicing as an integral component of the Lending segment, as we believe our servicing function is an important asset because of the connection to the member it affords us throughout the life of the loan thereby enhancing the effectiveness of our Financial Services Productivity Loop by increasing member touchpoints and driving new product adoption by existing members.",
+    "Q-061": "For the three months ended September 30, 2026, the total net charge-off ratio was 1.62%, a decrease of 28 bps compared with the three months ended September 30, 2025, and total net charge-offs were $212.5 million, an increase of $49.2 million over the comparable period. The decrease in the total net charge-off ratio was primarily due to a lower personal loan charge-off ratio, reflecting higher average personal loan balances. Additionally, a lower student loan charge-off ratio was primarily driven by the repurchase of seasoned loans during 2025 that had a higher charge-off rate as well as higher average student loan balances. The decrease in the total net charge-off ratio was partially offset by an increase in the credit card charge-off ratio in line with expectation.",
+    "Q-019": "We have developed an extensive underwriting process across each lending product that is focused on willingness to pay (measured by credit attributes and risk scores), ability to pay (measured through free cash flow), and stability (measured by credit experience). A key element of our underwriting process is the ability to facilitate risk-based interest rates that we believe are appropriate for each loan using proprietary risk models. We believe the outcome of this process helps us determine a more data-driven, risk-adjusted interest rate that we can offer our members. Further, our data and monitoring tools enable us to implement risk mitigation strategies quickly and efficiently, including underwriting standard adjustments to adapt our operations to changing environments and expectations.",
+    "Q-013": "Personal Loans. We originate personal loans to help our members with a variety of financial needs, such as debt consolidation, home improvement projects, family planning, travel and weddings, to name a few. We offer fixed rate loans with flexible repayment terms. We generally offer loan sizes of $5,000 to $100,000, with terms generally ranging from 2 to 7 years. We regularly update the annual percentage rates offered on our personal loans."
+   }
+  },
+  {
+   "ticker": "UPST",
+   "name": "Upstart",
+   "filings": [
+    {
+     "form": "10-K",
+     "filed": "2026-02-10",
+     "period": "2025-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000027/upst-20251231.htm",
+     "paragraphs_in_filing": 3159,
+     "paragraphs_kept": 97,
+     "chars_kept": 59970
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-11-03",
+     "period": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000084/upst-20260930.htm",
+     "paragraphs_in_filing": 2810,
+     "paragraphs_kept": 67,
+     "chars_kept": 43939
+    }
+   ],
+   "cost_usd": 0.1336,
+   "usage": {
+    "input_tokens": 32349,
+    "output_tokens": 6875,
+    "cache_read_input_tokens": 1529,
+    "cache_creation_input_tokens": 0
+   },
+   "map": {
+    "business": "Upstart runs an AI lending marketplace. Banks, credit unions and institutional investors fund personal, small dollar, auto and HELOC loans, plus a new revolving product called Cash Line. Borrowers come through Upstart.com and auto dealers. Upstart earns platform, referral and servicing fees, and it services nearly all of these loans itself.",
+    "priorities": [
+     {
+      "priority": "Become a one-stop shop for credit with instant, automatic approvals",
+      "quote": "Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
+      "para_id": "K-001"
+     },
+     {
+      "priority": "Keep raising the share of loans that need no human review",
+      "quote": "Our operations team works closely with our engineering and machine learning teams to further increase our levels of automation.",
+      "para_id": "K-037"
+     },
+     {
+      "priority": "Grow new products, including the Cash Line revolving credit product",
+      "quote": "Unsecured loans include personal loans, small dollar loans, and our new unsecured revolving credit product, Cash Line.",
+      "para_id": "Q-002"
+     },
+     {
+      "priority": "Expand into broader borrower segments while keeping underwriting disciplined",
+      "quote": "primarily driven by our continued expansion into broader borrower segments, which increased application volumes at a faster rate than originations as we maintained disciplined underwriting",
+      "para_id": "Q-020"
+     }
+    ],
+    "figures": [
+     {
+      "label": "Originations, Dollars",
+      "value": "$4,117.8 million",
+      "period": "Three months ended September 30, 2026",
+      "quote": "a 44% increase in Originations, Dollars from $2,854.3 million in the three months ended September 30, 2025 to $4,117.8 million in the same period in 2026",
+      "para_id": "Q-040"
+     },
+     {
+      "label": "Loans fully automated",
+      "value": "91%",
+      "period": "Nine months ended September 30, 2026",
+      "quote": "For example, during the nine months ended September 30, 2026, 91% of loans on our platform were fully automated, with no human intervention by Upstart.",
+      "para_id": "Q-004"
+     },
+     {
+      "label": "Conversion Rate",
+      "value": "18.6%",
+      "period": "Three months ended September 30, 2026",
+      "quote": "Our Conversion Rate decreased to 18.6% and 18.9% in the three and nine months ended September 30, 2026, respectively, from 19.4% in both the three and nine months ended September 30, 2025",
+      "para_id": "Q-020"
+     },
+     {
+      "label": "Borrower acquisition costs",
+      "value": "$285.7 million",
+      "period": "Nine months ended September 30, 2026",
+      "quote": "and were $176.8 million and $285.7 million for the nine months ended September 30, 2025 and 2026, respectively",
+      "para_id": "Q-054"
+     },
+     {
+      "label": "Increase in information verification and systems expenses",
+      "value": "$25.2 million",
+      "period": "Nine months ended September 30, 2026 vs. same period 2025",
+      "quote": "The increase was primarily due to a $25.2 million increase in information verification expenses and systems expenses",
+      "para_id": "Q-047"
+     },
+     {
+      "label": "Upstart Macro Index (UMI)",
+      "value": "1.50",
+      "period": "As of September 30, 2026",
+      "quote": "As of September 30, 2026, UMI remained elevated, measured at approximately 1.50",
+      "para_id": "Q-012"
+     }
+    ],
+    "fits": [
+     {
+      "capability_id": "connect",
+      "fit": "some",
+      "why": "The filing pushes for more automation and names rising verification spend. Lending partners set maximum debt-to-income limits, and Upstart checks for loan stacking. Live liability balances could feed all three. The fit is lowered because Upstart already prefills applications via API and runs its own verification and stacking models.",
+      "evidence": [
+       "K-030",
+       "K-004",
+       "K-017",
+       "Q-047",
+       "Q-020"
+      ],
+      "first_question": "For applicants in the newer borrower segments, where does your debt data for DTI and stacking checks come from today, and which cases still go to manual verification?"
+     },
+     {
+      "capability_id": "signals",
+      "fit": "some",
+      "why": "Upstart services nearly all loans and watches for early trouble. It reports elevated macro risk (UMI 1.50) and wants to be an everything-store for credit while acquisition costs climb. Outside-debt alerts could support risk watch or offers to existing borrowers. The filing does not describe either use, and Upstart already runs its own servicing interventions.",
+      "evidence": [
+       "K-039",
+       "Q-012",
+       "K-001",
+       "Q-054"
+      ],
+      "first_question": "Do you track existing borrowers' outside debts after funding, and do you make offers to them for other products such as Cash Line or HELOCs?"
+     },
+     {
+      "capability_id": "payoff",
+      "fit": "some",
+      "why": "Upstart says personal loans often replace credit cards. It also offers auto refinance, which pays off another lender. Both point to paying creditors at funding. The filing does not say how proceeds are disbursed today, so the link is indirect.",
+      "evidence": [
+       "K-041",
+       "Q-002",
+       "K-062"
+      ],
+      "first_question": "How are personal loan and auto refinance proceeds disbursed today: to the borrower, or straight to existing creditors?"
+     },
+     {
+      "capability_id": "line",
+      "fit": "some",
+      "why": "Cash Line is a new revolving product, and Upstart counts each draw as an origination. Line management is where limit and rate decisions live. The filing does not mention line increases or repricing. Upstart also builds its decision models in-house.",
+      "evidence": [
+       "Q-002",
+       "Q-014",
+       "Q-015",
+       "K-008"
+      ],
+      "first_question": "How do you plan to manage Cash Line limits after approval, and what data would trigger an increase or a rate change?"
+     },
+     {
+      "capability_id": "wallet",
+      "fit": "none",
+      "why": "Upstart does not issue cards or run a rewards program in these filings. It only mentions cards as competition.",
+      "evidence": [
+       "K-041"
+      ],
+      "first_question": "Is a card or rewards product part of the everything-store roadmap?"
+     }
+    ],
+    "already_in_place": "Upstart builds about 30 machine learning models in-house. Its main personal loan model uses over 2,500 variables, including bank account transactions. Its own AI handles income and identity verification, fraud detection and loan stacking checks. It already lets lending partners pre-fill applicant information via API. It also services nearly all marketplace loans itself, with early-intervention outreach. The filings do not say whether it pays creditors directly at funding. Any pitch should add data to these systems, not replace them.",
+    "top_initiative": {
+     "capability_id": "connect",
+     "initiative": "Offer live liability balances as an extra input to Upstart's own verification and DTI checks for the broader borrower segments it is now entering.",
+     "why_now": "Conversion fell to 18.6% as Upstart moved into broader segments. Information verification and systems costs rose $25.2 million in nine months. Upstart says it wants more automation from its current 91%.",
+     "what_to_test_first": "Run a read-only shadow test on a sample of recent applications from the new segments. Pull liability data in parallel and do not use it in decisions. Measure three things: how often it matches or differs from the debts Upstart already sees, how many manual verification cases it would have resolved, and how many stacked loans it would have flagged."
+    },
+    "brief": "Upstart wants to be an everything-store for credit with instant approvals. It is pushing automation, now 91%, and expanding into broader borrower segments. Conversion slipped to 18.6%, and verification and systems costs rose $25.2 million over nine months. The best first fit is live liability data as an input to Upstart's own DTI, verification and stacking checks. Cash Line limit management, existing-borrower signals and payoff for refinance are worth asking about, but the filing gives only indirect support. Start with a read-only shadow test on recent applications to measure match rates, manual cases avoided and stacking caught. Risk: Upstart builds its models and verification in-house and already prefills via API. The extra lift over its current data may be small."
+   },
+   "dropped": [],
+   "paragraphs": {
+    "Q-014": "Beginning in the second quarter of 2026, we refer to the metrics \u201cTransaction Volume, Dollars\u201d and \u201cTransaction Volume, Number of Loans\u201d as \u201cOriginations, Dollars\u201d and \u201cOriginations, Number of Loans,\u201d respectively, to reflect management\u2019s internal terminology. We define Originations, Dollars as the aggregate of: (i) the total principal of loan originations for personal loans, small dollar loans, and auto loans, (ii) committed amounts for HELOCs, and (iii) drawn amounts for unsecured revolving credit lines (Cash Line), in each case facilitated on our marketplace during the periods presented. We define Originations, Number of Loans as the total number of such originations, commitments, and draws, as applicable, facilitated on our marketplace during the periods presented. We believe these metrics are good proxies for our overall scale and reach as a marketplace.",
+    "K-037": "This team focuses on the small minority of borrowers whose applications are not entirely automated or any applicant who has questions or issues throughout the application process, while expediting the approval process to the extent possible, and identifying and rejecting fraudulent applications. Our operations team works closely with our engineering and machine learning teams to further increase our levels of automation.",
+    "Q-040": "Revenue from fees, net increased $105.5 million, or 41%, in the three months ended September 30, 2026, compared to the same period in 2025, which included an increase of $66.3 million in revenue from platform and referral fees, net, an increase of $28.2 million in servicing and other fees, net, and an increase of $11.1 million in loan sales fees. The increase in platform and referral fees, net was primarily driven by a 44% increase in Originations, Dollars from $2,854.3 million in the three months ended September 30, 2025 to $4,117.8 million in the same period in 2026, partially offset by higher loan premium fees and loan trailing fees. The increase in servicing and other fees, net was primarily driven by an increase in the outstanding principal of serviced loans, an increase in net gain on servicing rights upon loan sales, as well as an increase in borrower fees. The increase in loan sales fees was driven by increased volumes of forward-flow sales subject to these fees, which are recognized as part of the sales proceeds received during the three months ended September 30, 2026.",
+    "Q-054": "(1)Borrower acquisition costs were $67.3 million, and $91.2 million for the three months ended September 30, 2025 and 2026, respectively, and were $176.8 million and $285.7 million for the nine months ended September 30, 2025 and 2026, respectively. Borrower acquisition costs consist of our sales and marketing expenses adjusted to exclude costs not directly attributable to attracting a new borrower, such as payroll-related expenses for our business development and marketing teams, as well as other operational, brand awareness and marketing activities. These costs do not include reorganization expenses.",
+    "K-001": "Upstart is the leading artificial intelligence (\u201cAI\u201d) lending marketplace. We aim to radically reduce the cost and complexity of borrowing for all Americans by using our proprietary AI models to remake the entire lending process. Founded in 2012, Upstart\u2019s marketplace supports unsecured and secured credit products, such as personal loans, auto loans, and home equity lines of credit (\u201cHELOCs\u201d). Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
+    "K-008": "The volume of data utilized by Upstart\u2019s AI models has grown significantly over time. Our personal loan underwriting model expanded from 23 variables at the end of 2014 to over 2,5002 at the end of 2025. Variables relate to a range of attributes, including credit experience, employment, educational history, bank account transactions, cost of living and loan application interactions. As of December 31, 2025, this model was trained on nearly 104 million repayment events, and it is only one of approximately 30 proprietary machine learning models that we developed in-house, which we use across our business.",
+    "Q-012": "To respond to macroeconomic changes and provide relevant and up-to-date information to our lending partners, we introduced a new metric, the UMI, in 2023. As of September 30, 2026, UMI remained elevated, measured at approximately 1.50, meaning that current macroeconomic conditions contributed an incremental risk of approximately 50% to the repayment performance of an Upstart-powered unsecured personal loan, compared to the baseline measurement of 1.0. Subsequent to September 30, 2026, UMI increased to approximately 1.53, indicating an incremental increase in macroeconomic risk.",
+    "K-017": "Our lending partners control their programs when originating loans through our platform and do not solely rely on our models. Each lending partner sets and approves its own underwriting policy that establishes certain \u201chard\u201d requirements or criteria, which may include minimum credit scores, minimum and maximum loan amounts, and maximum debt to income ratio. Upstart applies the lenders\u2019 hard criteria prior to engaging its underwriting models. The majority of credit denials on the platform are due to the lending partners\u2019 hard criteria from their underwriting policies. Borrower applications that meet a lender\u2019s hard credit criteria are then assessed by Upstart\u2019s underwriting model for default and prepayment probabilities, after which a pricing engine takes into account the underwriting model output in addition to pricing requirements set by lenders, such as target return objectives and maximum allowable APR limits. This process allows our lending partners to leverage our technology within the scope of their existing underwriting policies.",
+    "Q-004": "Beyond core underwriting, we apply our proprietary AI models to other areas of our business, such as income and identity verification, fraud detection, and identifying loan stacking behavior, among others. The result is an exceptional digital-first experience with significant levels of automation. For example, during the nine months ended September 30, 2026, 91% of loans on our platform were fully automated, with no human intervention by Upstart. Consumer acquisition is another area where we apply our AI, making these activities increasingly efficient. Consumers primarily access Upstart-powered loans through Upstart.com and, for automotive retail in particular, through auto dealerships that use Upstart\u2019s Auto Finance software.",
+    "Q-020": "Our Conversion Rate decreased to 18.6% and 18.9% in the three and nine months ended September 30, 2026, respectively, from 19.4% in both the three and nine months ended September 30, 2025, primarily driven by our continued expansion into broader borrower segments, which increased application volumes at a faster rate than originations as we maintained disciplined underwriting.",
+    "K-004": "Beyond core underwriting, we apply our proprietary AI models to other areas of our business, such as income and identity verification, fraud detection, and identifying loan stacking behavior, among others. The result is an exceptional digital-first experience with significant levels of automation that helps consumers throughout the loan process with minimal effort. In 2025, 91%1 of loans on our platform were fully automated, with no human intervention by Upstart. Consumer acquisition and targeting is another area where we apply our AI, making these activities increasingly efficient. Consumers primarily access Upstart-powered loans through Upstart.com and, for automotive retail in particular, through auto dealerships that use Upstart\u2019s Auto Finance software.",
+    "K-039": "Upstart-powered loans, with the exception of HELOCs, are serviced via our proprietary platform. For borrowers who miss payments, we focus on early intervention and attempt to reach them via emails, calls, texts, and mail to help bring their account current or offer hardship options in accordance with the creditor\u2019s servicing policies. We also use AI, including agentic AI, to help with customized servicing interventions and improved servicing efficiency throughout the loan lifecycle. Borrowers on our platform are supported via a combination of internal and third-party agents.",
+    "Q-015": "For Cash Line, we count each draw, rather than the establishment of the credit line, because draws represent the customer\u2019s use of the product and more closely reflect the marketplace activity from which we generate ongoing fees.",
+    "K-062": "Upstart is the leading artificial intelligence (\u201cAI\u201d) lending marketplace. We aim to radically reduce the cost and complexity of borrowing for all Americans by using our proprietary AI models to remake the entire lending process. Today, Upstart\u2019s marketplace supports personal loans, including small dollar \u201crelief\u201d loans, auto loans, including retail, refinance, and auto secured personal loans, and home loans in the form of home equity lines of credit (\u201cHELOCs\u201d). Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
+    "Q-002": "Upstart is the leading AI lending marketplace. We aim to radically reduce the cost and complexity of borrowing for all Americans by using our proprietary AI models to remake the entire lending process. Upstart\u2019s marketplace supports both unsecured and secured loans. Unsecured loans include personal loans, small dollar loans, and our new unsecured revolving credit product, Cash Line. Secured loans include auto loans \u2013 including retail, refinance1, and auto secured personal loans \u2013 and HELOCs. Long-term, our vision is to become the always-on, everything-store for credit, where we can automatically approve borrowers at the right prices \u2013 instantly and effortlessly.",
+    "Q-047": "Customer operations expenses increased by $43.2 million, or 32%, in the nine months ended September 30, 2026, compared to the same period in 2025. The increase was primarily due to a $25.2 million increase in information verification expenses and systems expenses, a $9.7 million increase in servicing expenses, and a $7.9 million increase in payroll and other personnel-related expenses. As a percentage of total revenue, customer operations expenses decreased from 18% to 17%.",
+    "K-041": "Consumer lending is a vast and competitive market, and we compete in varying degrees with all other sources of unsecured and secured consumer credit, including banks, non-bank lenders (including retail-based lenders), and other financial technology lending platforms. Because personal loans often serve as a replacement for credit cards, we also compete with the convenience and ubiquity that credit cards represent.",
+    "K-030": "Our reporting application programming interfaces (\u201cAPIs\u201d) provide institutional investors and lending partners the ability to access data through a programmatic interface. Our integration capabilities with lending partners include an ability to pre-fill applicant information via API and provide loan details in real-time to facilitate a seamless process from application to origination. Our lending partner reporting portal provides our lending partners with a centralized console to view daily performance metrics for their lending programs, review and verify their credit policy and program configuration, and access operational reports and documents on demand."
+   }
+  }
+ ],
+ "total_cost_usd": 0.9812
+}

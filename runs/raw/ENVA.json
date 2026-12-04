@@ -1,0 +1,148 @@
+{
+ "ticker": "ENVA",
+ "batch": "msgbatch_01N1PVn9MJPTLzV4rhQFn6LY",
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "usage": {
+  "input_tokens": 32533,
+  "output_tokens": 6040,
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 1529
+ },
+ "answer": {
+  "business": "Enova is an online lender to non-prime consumers (CashNetUSA, NetCredit) and small businesses (OnDeck, Headway Capital) in the US and Brazil. It offers installment loans and lines of credit, underwritten by its own machine-learning decision engine, and funds approved loans into the borrower's bank account.",
+  "priorities": [
+   {
+    "priority": "Grow originations by spending more on marketing to capture demand",
+    "quote": "Marketing expense increased to $229.7 million in the current quarter compared to $147.4 million in the prior year quarter due primarily to growth in the overall business with higher online advertising costs intended to capture increasing market demand for both our consumer and small business loan products and higher commissionable originations in our small business portfolio.",
+    "para_id": "Q-049"
+   },
+   {
+    "priority": "Win repeat business from returning customers",
+    "quote": "We have been able to consistently acquire new customers and successfully generate repeat business from returning customers when they need financing.",
+    "para_id": "K-005"
+   },
+   {
+    "priority": "Keep credit quality stable while volume grows",
+    "quote": "We believe that these models are an integral component of our operations and allow us to complete a high volume of customer transactions while actively managing risk and the related credit quality of our loan and finance receivable portfolios.",
+    "para_id": "K-006"
+   },
+   {
+    "priority": "Launch new products for underserved consumers and small businesses",
+    "quote": "We plan to attract new categories of consumers and small businesses not well served by traditional lenders through the introduction of new products and services.",
+    "para_id": "K-026"
+   }
+  ],
+  "figures": [
+   {
+    "label": "Credit or financing extended",
+    "value": "$7.2 billion",
+    "period": "Nine months ended September 30, 2026",
+    "quote": "In 2025, we extended approximately $7.8 billion in credit or financing to borrowers and for the nine months ended September 30, 2026, we extended approximately $7.2 billion in credit or financing to borrowers.",
+    "para_id": "Q-002"
+   },
+   {
+    "label": "Combined consumer loans and finance receivables",
+    "value": "$1,913.3 million",
+    "period": "As of September 30, 2026",
+    "quote": "The ending balance, including principal and accrued fees/interest outstanding, of combined consumer loans and finance receivables at September 30, 2026 increased 23.7% to $1,913.3 million compared to $1,546.7 million at September 30, 2025, due primarily to originations outpacing repayments.",
+    "para_id": "Q-042"
+   },
+   {
+    "label": "Consumer net charge-off rate",
+    "value": "15.1%",
+    "period": "Quarter ended September 30, 2026",
+    "quote": "The percentage of loans greater than 30 days delinquent of 8.6% was lower at September 30, 2026 compared to 9.2% at September 30, 2025, and charge-offs (net of recoveries) as a percentage of average combined loan and finance receivable balance decreased to 15.1% in the current quarter compared to 16.1% for the prior year quarter.",
+    "para_id": "Q-043"
+   },
+   {
+    "label": "Marketing expense",
+    "value": "$622.7 million",
+    "period": "Nine months ended September 30, 2026",
+    "quote": "Marketing expense increased to $622.7 million in the current nine-month period compared to $429.5 million in the prior year nine-month period.",
+    "para_id": "Q-059"
+   },
+   {
+    "label": "Consumer line of credit limit range",
+    "value": "$100 and $7,000",
+    "period": "As of 10-Q for September 30, 2026",
+    "quote": "Line of credit accounts allow customers to draw on their unsecured line of credit in increments of their choosing up to their credit limit, which ranges between $100 and $7,000.",
+    "para_id": "Q-012"
+   },
+   {
+    "label": "Consumer installment loan size range",
+    "value": "$300 and $10,000",
+    "period": "As of 10-Q for September 30, 2026",
+    "quote": "Loan sizes for these products range between $300 and $10,000.",
+    "para_id": "Q-010"
+   }
+  ],
+  "fits": [
+   {
+    "capability_id": "connect",
+    "fit": "some",
+    "why": "Enova lists amount and status of outstanding debt as an underwriting factor and competes on quick decisions. But it already uses credit bureau data, third-party sources and multiple vendors, and the filing does not name application friction or prefill as a problem.",
+    "evidence": [
+     "K-031",
+     "K-005",
+     "K-038",
+     "K-022",
+     "K-033"
+    ],
+    "first_question": "How do you capture an applicant's outstanding debts today, and where do applicants drop off between start and decision?"
+   },
+   {
+    "capability_id": "signals",
+    "fit": "strong",
+    "why": "The filing names repeat business from returning customers as a goal. It says new customers default more than returning ones. Marketing spend is rising fast. Timely offers to existing borrowers serve all three. Enova's own decision engine already makes marketing decisions across the relationship, so this would add outside-debt data to that engine, not replace it.",
+    "evidence": [
+     "K-005",
+     "K-055",
+     "Q-049",
+     "K-030"
+    ],
+    "first_question": "What triggers a re-offer to a past or current borrower today, and do you use any outside-debt changes in that decision?"
+   },
+   {
+    "capability_id": "payoff",
+    "fit": "none",
+    "why": "The filing describes funds deposited to the borrower's own bank account and names no debt consolidation product. There is no evidence of a need to pay creditors directly.",
+    "evidence": [
+     "K-027",
+     "K-007"
+    ],
+    "first_question": "Do any NetCredit installment loans get used for debt consolidation, and would you ever fund creditors directly?"
+   },
+   {
+    "capability_id": "line",
+    "fit": "some",
+    "why": "Enova runs consumer lines of credit with limits of $100 to $7,000. It offers risk-tiered rates and performance-based rate and fee reductions. These features already run on its own performance data and models, so outside-debt data would only add input to an existing process.",
+    "evidence": [
+     "Q-012",
+     "K-026",
+     "K-030"
+    ],
+    "first_question": "What data drives line increases and performance-based rate reductions today, and how often are limits reviewed?"
+   },
+   {
+    "capability_id": "wallet",
+    "fit": "none",
+    "why": "Enova offers no card or rewards product in the filings. Its customers have limited access to credit cards.",
+    "evidence": [
+     "K-001",
+     "K-016"
+    ],
+    "first_question": "Are card or rewards products on your roadmap at all?"
+   }
+  ],
+  "already_in_place": "Enova runs its own decision engine with more than 100 algorithms and over 1,000 variables. The engine is built on 95+ terabytes of customer behavior data and draws on third-party data sources and credit bureau scores. That engine already makes automated marketing, underwriting, fraud and collections decisions across the customer relationship. Enova works with multiple vendors to verify applicant data and bank account authority. It deposits loan funds into the borrower's bank account rather than paying creditors. It already offers risk-tiered rates and performance-based rate and fee reductions on its products. Position any capability as an extra data feed into these systems, not as a replacement.",
+  "top_initiative": {
+   "capability_id": "signals",
+   "initiative": "Feed outside-debt change signals on existing and past consumer borrowers into Enova's decision engine to time repeat-loan and line offers.",
+   "why_now": "Enova says it wins repeat business from returning customers, and that returning customers default less than new ones. Its nine-month marketing spend rose to $622.7 million from $429.5 million. Better-timed offers to known borrowers could add originations without more paid acquisition.",
+   "what_to_test_first": "Run a read-only retro study on a sample of past NetCredit and CashNetUSA borrowers, with proper consent and permissible purpose. Check whether outside-debt signals (new inquiries, utilization shifts, new accounts) predicted who came back for a repeat loan and who later charged off. Compare the lift against Enova's existing model scores. If it holds up, run a small live holdout with signal-triggered offers to one cohort and normal treatment to another."
+  },
+  "brief": "Enova is growing fast. It extended $7.2 billion in the first nine months of 2026, and consumer balances rose 23.7%. Marketing spend is up sharply to capture demand. The filings stress repeat business from returning customers, who default less than new ones. Portfolio signals fit that goal best. Line repricing and application prefill fit only partly, because Enova already runs its own decision engine and rate-reduction features. Payoff and wallet have no support in the filings. First test: a read-only retro study on past borrowers. It checks whether outside-debt changes predicted repeat loans and charge-offs better than Enova's current models. Risk: Enova serves people with limited access to traditional credit, so outside-debt data may be thin. Its 1,000-variable engine may also leave little lift."
+ },
+ "cost_usd": 0.1293
+}

@@ -1,0 +1,148 @@
+{
+ "ticker": "OMF",
+ "batch": "msgbatch_01N1PVn9MJPTLzV4rhQFn6LY",
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "usage": {
+  "input_tokens": 21183,
+  "output_tokens": 5266,
+  "cache_read_input_tokens": 1529,
+  "cache_creation_input_tokens": 0
+ },
+ "answer": {
+  "business": "OneMain is a nonprime consumer lender. It originates and services fixed-rate personal loans and dealer auto loans, and offers BrightWay credit cards through a third-party bank partner. It sells through more than 1,300 branches, a digital platform, phone, affiliates and dealers in 48 states. At September 30, 2026 it had $28.1 billion of managed receivables from about 4.3 million customer accounts. Card accounts are growing fast, and loss provisions rose on higher net charge-offs.",
+  "priorities": [
+   {
+    "priority": "Grow cards and auto to deepen existing customer relationships and win new customers",
+    "quote": "Our auto finance and credit card offerings continue to deepen our existing customer relationships, attract new customers, and further our vision to be the lender of choice for nonprime consumers.",
+    "para_id": "K-005"
+   },
+   {
+    "priority": "Responsible underwriting based on ability to repay",
+    "quote": "Our goal is to continue to improve the way we serve our customers and extend responsible credit, so customers are able to repay their loans.",
+    "para_id": "K-015"
+   },
+   {
+    "priority": "Watch credit quality closely as charge-offs rise",
+    "quote": "We monitor delinquency trends to evaluate the risk of future credit losses and employ advanced analytical tools to manage performance.",
+    "para_id": "K-070"
+   },
+   {
+    "priority": "Compete on customer experience and speed across channels",
+    "quote": "Competition in these markets is primarily driven by customer experience, price, speed and quality of service, flexibility of terms, credit availability, product offerings, and operational capability.",
+    "para_id": "K-033"
+   }
+  ],
+  "figures": [
+   {
+    "label": "Managed receivables and customer accounts",
+    "value": "$28.1 billion; 4.3 million accounts",
+    "period": "At 2026-09-30",
+    "quote": "At September 30, 2026, we had $28.1 billion of managed receivables due from approximately 4.3 million customer accounts, compared to $26.3 billion of managed receivables due from approximately 3.8 million customer accounts at December 31, 2025.",
+    "para_id": "Q-006"
+   },
+   {
+    "label": "Personal loans outstanding",
+    "value": "2.4 million loans; $22.1 billion",
+    "period": "At 2026-09-30",
+    "quote": "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025.",
+    "para_id": "Q-002"
+   },
+   {
+    "label": "Open BrightWay credit card accounts",
+    "value": "1.5 million accounts; $1.4 billion",
+    "period": "At 2026-09-30 (vs 1.1 million at 2025-12-31)",
+    "quote": "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+    "para_id": "Q-004"
+   },
+   {
+    "label": "Increase in provision for finance receivable losses",
+    "value": "$127 million or 26%",
+    "period": "Three months ended 2026-09-30 vs same period 2025",
+    "quote": "Provision for finance receivable losses increased $127 million or 26% and $235 million or 16% in the three and nine months ended September 30, 2026 when compared to the same period in 2025 due to growth in receivables and higher net charge-offs.",
+    "para_id": "Q-014"
+   },
+   {
+    "label": "Branch locations",
+    "value": "more than 1,300",
+    "period": "At 2025-12-31",
+    "quote": "Our branch network of more than 1,300 locations is staffed by experienced loan specialists.",
+    "para_id": "K-003"
+   },
+   {
+    "label": "Net income",
+    "value": "$563 million",
+    "period": "Nine months ended 2026-09-30",
+    "quote": "During the nine months ended September 30, 2026, OMH generated net income of $563 million.",
+    "para_id": "Q-030"
+   }
+  ],
+  "fits": [
+   {
+    "capability_id": "connect",
+    "fit": "some",
+    "why": "Every application gets an ability-to-pay check, monthly budgeting and an income and expense review. Live liability data could feed that step and speed digital applications. But OneMain already buys bureau and alternative data, and runs its own models. The gain is speed and accuracy on top of what exists, not a new capability.",
+    "evidence": [
+     "K-015",
+     "K-016",
+     "K-013",
+     "K-014",
+     "K-033"
+    ],
+    "first_question": "In the monthly budgeting step, where do the applicant's existing debt payments come from today, and how often do branch staff correct them by hand?"
+   },
+   {
+    "capability_id": "signals",
+    "fit": "some",
+    "why": "OneMain says cards and auto deepen existing customer relationships. The card book grew from 1.1 million to 1.5 million accounts in nine months. Provisions rose 26% on higher net charge-offs. Signals on outside debts could time cross-sell offers to existing loan customers and add context to risk. The filing does not say OneMain watches borrowers' outside debts today. Its monitoring is of its own delinquency buckets, using its own analytics.",
+    "evidence": [
+     "K-005",
+     "Q-004",
+     "Q-014",
+     "K-070",
+     "K-034"
+    ],
+    "first_question": "When you pick existing personal loan customers for a BrightWay card or a new loan offer, what data on their outside debts do you use, and how fresh is it?"
+   },
+   {
+    "capability_id": "payoff",
+    "fit": "none",
+    "why": "The filing describes personal loans for customers who need timely access to cash. It does not mention debt consolidation or paying creditors at funding. There is no stated goal or problem this serves.",
+    "evidence": [
+     "K-008",
+     "Q-002"
+    ],
+    "first_question": "What share of personal loan customers use proceeds to pay off other debts, and do you ever disburse to creditors?"
+   },
+   {
+    "capability_id": "line",
+    "fit": "some",
+    "why": "BrightWay cards are revolving and designed to reward responsible credit activity, and the book is growing fast. Outside-debt data could inform who gets a higher limit and when. But the filing does not mention line increases or repricing. Cards are fixed rate and originated through a third-party bank partner, which may own those decisions. Personal loans are fixed rate and fixed term, so repricing does not apply there.",
+    "evidence": [
+     "K-045",
+     "Q-004",
+     "K-010"
+    ],
+    "first_question": "How are BrightWay credit line increases decided today, and which decisions sit with OneMain versus the bank partner?"
+   },
+   {
+    "capability_id": "wallet",
+    "fit": "none",
+    "why": "BrightWay rewards responsible credit activity. Nothing in the filing points to linking customers' other cards or using outside rewards data.",
+    "evidence": [
+     "K-045"
+    ],
+    "first_question": "Does the BrightWay roadmap include anything that needs to see a customer's other cards?"
+   }
+  ],
+  "already_in_place": "OneMain already buys data from credit bureaus and alternative data providers and uses proprietary models to acquire customers (K-013). It builds its own credit risk scoring models from application and alternative data (K-016). It runs central automated credit decisioning with income verification and monthly budgeting (K-015). It monitors delinquency with advanced analytical tools (K-070) and cites its extensive data and advanced analytics as a strength (K-034). Any pitch should add to these in-house systems, not replace them. The filing shows no direct-to-creditor payoff.",
+  "top_initiative": {
+   "capability_id": "signals",
+   "initiative": "Use outside-debt signals on existing personal loan customers to time BrightWay card and other offers, as part of OneMain's stated aim to deepen existing customer relationships.",
+   "why_now": "Card accounts grew from about 1.1 million to 1.5 million in nine months, and the filing names cards as a way to deepen existing relationships. Provisions rose 26% in the quarter on higher net charge-offs. Better-timed, better-informed offers to the current base serve both points.",
+   "what_to_test_first": "A read-only back-test on a consented sample of existing personal loan customers. Run signal rules on their outside debts over a past window, with no customer contact. Compare flagged versus unflagged customers on later card take-up and on OneMain's own 30-89 day delinquency. Then hold out a control group in a small offer pilot."
+  },
+  "brief": "OneMain wants to grow cards and auto to deepen ties with its existing nonprime customers. Card accounts rose from 1.1 million to 1.5 million in nine months. It also stresses responsible underwriting while provisions rose 26% on higher net charge-offs. The best fit is portfolio signals. Outside-debt changes could tell OneMain which loan customers to offer a card, and when. Connect and line increases fit partly. Payoff and wallet have no support in the filing. The first test is read-only: back-test signal rules on a consented sample and compare against card take-up and OneMain's own delinquency. The honest risk is overlap. OneMain already buys bureau and alternative data and runs its own analytics, so the added value must be shown, not assumed."
+ },
+ "cost_usd": 0.0952
+}

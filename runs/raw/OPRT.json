@@ -1,0 +1,145 @@
+{
+ "ticker": "OPRT",
+ "batch": "msgbatch_01N1PVn9MJPTLzV4rhQFn6LY",
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "usage": {
+  "input_tokens": 32166,
+  "output_tokens": 6634,
+  "cache_read_input_tokens": 1529,
+  "cache_creation_input_tokens": 0
+ },
+ "answer": {
+  "business": "Oportun (OPRT) is a CDFI-certified consumer lender serving people that mainstream banks often decline. It offers unsecured personal loans ($300 to $10,000, capped at 36% APR) and auto-secured personal loans. It also runs Set & Save, an automated savings product. It reaches 2.8 million members through its app, website, telesales, about 123 stores and Lending as a Service partners. Bank partners are Pathward and, since June 2026, Column.",
+  "priorities": [
+   {
+    "priority": "Bring credit losses down into a target range",
+    "quote": "improve credit outcomes, targeting an annualized net charge-off rate between 9% and 11% over time",
+    "para_id": "K-013"
+   },
+   {
+    "priority": "Raise portfolio yield while keeping expenses tight",
+    "quote": "fortify our business economics by both increasing our loan portfolio yield and maintaining tight expense controls",
+    "para_id": "K-013"
+   },
+   {
+    "priority": "Grow only through high-quality originations",
+    "quote": "identify high-quality originations, ensuring that we continue to lay the foundation for responsible growth",
+    "para_id": "K-013"
+   },
+   {
+    "priority": "Sell more to existing members with timely offers in the app",
+    "quote": "In addition, we plan to continue developing more cross-buying opportunities between our Set & Save savings product and our credit products, primarily through timely and relevant marketing to existing members via our mobile app.",
+    "para_id": "K-014"
+   }
+  ],
+  "figures": [
+   {
+    "label": "Aggregate originations",
+    "value": "$571.8 million",
+    "period": "Three months ended 2026-09-30",
+    "quote": "Aggregate Originations increased to $571.8 million for the three months ended September 30, 2026",
+    "para_id": "Q-011"
+   },
+   {
+    "label": "Annualized net charge-off rate",
+    "value": "10.6%",
+    "period": "Three months ended 2026-09-30",
+    "quote": "Annualized Net Charge-Off Rate decreased 121 basis points to 10.6% from 11.8% for the three months ended September 30, 2026 and 2025, respectively",
+    "para_id": "Q-014"
+   },
+   {
+    "label": "Members",
+    "value": "2.8 million",
+    "period": "As of 10-K (FY2025)",
+    "quote": "in addition to our existing 2.8 million members",
+    "para_id": "K-015"
+   },
+   {
+    "label": "Customer acquisition cost (CAC)",
+    "value": "$131",
+    "period": "Three months ended 2026-09-30",
+    "quote": "CAC increased by 27.2%, from $103 for the three months ended September 30, 2025 to $131 for the three months ended September 30, 2026",
+    "para_id": "Q-033"
+   },
+   {
+    "label": "Average unsecured personal loan size",
+    "value": "$3,413",
+    "period": "Three months ended 2026-09-30",
+    "quote": "The average loan size for loans originated during the three months ended September 30, 2026 was $3,413.",
+    "para_id": "Q-005"
+   },
+   {
+    "label": "Portfolio yield",
+    "value": "34.4%",
+    "period": "Three months ended 2026-09-30",
+    "quote": "Portfolio yield increased to 34.4% for the three months ended September 30, 2026",
+    "para_id": "Q-013"
+   }
+  ],
+  "fits": [
+   {
+    "capability_id": "connect",
+    "fit": "some",
+    "why": "Oportun checks ability to pay on every applicant and is tightening underwriting for new members. Live debt balances at application could support that check. But it already runs its own application workflow and scores applicants with bureau and bank data. Many applicants are thin-file. So the link is real but indirect.",
+    "evidence": [
+     "K-020: As part of our underwriting process, we verify income for all applicants and only approve loans that meet our ability-to-pay criteria.",
+     "K-010: We ingest billions of data points into our risk model development using traditional (e.g., credit bureau data) and alternative (e.g., bank transactional information, public records) data.",
+     "Q-014: The decreases in both periods were primarily attributable to continued diligence in underwriting, particularly among new members, the development and release of improved risk models, and continuous improvement of our collections strategies and operations."
+    ],
+    "first_question": "How do you capture an applicant's existing debts today, and does that step slow down or drop applicants, especially in store and telesales?"
+   },
+   {
+    "capability_id": "signals",
+    "fit": "strong",
+    "why": "The filing ties origination growth and lower losses to returning members. It also names timely offers to existing members as a plan. Alerts on outside-debt changes for current borrowers serve that goal directly. Rising CAC makes cheaper repeat lending more valuable. This should add to their own models and Set & Save data, not replace them.",
+    "evidence": [
+     "Q-011: representing an 11.7% increase driven by an increase in both returning members and secured loans",
+     "K-014: In addition, we plan to continue developing more cross-buying opportunities between our Set & Save savings product and our credit products, primarily through timely and relevant marketing to existing members via our mobile app.",
+     "Q-014: Strong originations from returning members, and high quality in-store and telephony channels, also contributed to improved credit loss performance.",
+     "Q-033: CAC increased by 27.2%, from $103 for the three months ended September 30, 2025 to $131 for the three months ended September 30, 2026"
+    ],
+    "first_question": "How do you decide today when to make a returning-member or Good Customer Program offer, and what data does that decision use for members who are not on Set & Save?"
+   },
+   {
+    "capability_id": "payoff",
+    "fit": "none",
+    "why": "The filing describes loans for unplanned expenses like car repairs and planned purchases. It does not mention debt consolidation or paying creditors. Loan size is small, around $3,400. Oportun's own system already handles disbursement.",
+    "evidence": [
+     "K-018: Personal loans allow our members a fast and convenient way to address pressing financial needs (for example an unplanned car repair) as well as planned purchases and personal growth opportunities (such as a deposit on a home rental).",
+     "K-030: our proprietary workflow management system that handles loan applications, document verification, loan disbursement and servicing"
+    ],
+    "first_question": "What share of borrowers use the loan to pay down other debts, if you track it at all?"
+   },
+   {
+    "capability_id": "line",
+    "fit": "some",
+    "why": "Oportun has no credit lines since it sold its card portfolio. It does run a Good Customer Program that refinances good borrowers. It also wants higher yield. Outside-debt data could help decide who gets a refinance or new loan and at what price. That link is indirect.",
+    "evidence": [
+     "K-066: The timing of principal payments is based upon the contractual amortization of loans, adjusted for the impact of prepayments, Good Customer Program refinances, and charge-offs.",
+     "K-013: fortify our business economics by both increasing our loan portfolio yield and maintaining tight expense controls",
+     "K-040: We charge fixed interest rates on our loans, which vary based on the amount disbursed, applicable state law, and other factors"
+    ],
+    "first_question": "How do you pick who qualifies for a Good Customer Program refinance, and at what rate and amount?"
+   },
+   {
+    "capability_id": "wallet",
+    "fit": "none",
+    "why": "Oportun sold its credit card portfolio in 2024. The filings describe no card, rewards or payments product.",
+    "evidence": [
+     "K-045: On November 12, 2024, the Company completed the sale of its credit cards receivable portfolio to a third-party credit card marketer and servicer."
+    ],
+    "first_question": "Is any card or rewards product back on the roadmap after the 2024 card portfolio sale?"
+   }
+  ],
+  "already_in_place": "Oportun builds much of this itself. Its own workflow system handles applications, document verification, disbursement and servicing (K-030). It scores 100% of applicants with proprietary models using bureau and bank transaction data (K-007, K-010). Set & Save links members' checking accounts and classifies their credit obligations and bills (K-011, K-012). It uses machine learning across the member lifecycle, including marketing and pricing (K-017). It also runs a Good Customer Program for refinances (K-066). Our data should feed these systems as an extra input, not compete with them. Card products were sold in 2024 (K-045), so wallet does not apply.",
+  "top_initiative": {
+   "capability_id": "signals",
+   "initiative": "Add outside-debt change alerts on current and recent borrowers to time returning-member and Good Customer Program offers in the app, and to flag rising risk early.",
+   "why_now": "Returning members drove the 11.7% Q3 2026 origination increase and helped lower charge-offs to 10.6%. Meanwhile, CAC rose to $131 on more direct mail. Better-timed offers to people Oportun already knows fit all three stated priorities: credit, economics and quality growth.",
+   "what_to_test_first": "A read-only back-test. Take a sample of borrowers from the past 12 months and pull their outside-debt changes. Check whether those changes would have flagged who later took a returning loan or refinance, and who went delinquent. Compare against Oportun's current model. If the lift is real, run a small holdout. Half of flagged members get an app offer and half do not."
+  },
+  "brief": "Oportun wants lower losses (a 9% to 11% charge-off target), higher yield with tight costs, and growth only from high-quality loans. Returning members are its best lever. They drove Q3 2026 origination growth and better credit, while CAC rose to $131. The clearest fit is portfolio signals: alerts on outside-debt changes to time offers to existing members and catch risk early. Prefill and refinance pricing are secondary. Payoff and wallet do not fit. Oportun already runs its own underwriting, workflow and Set & Save data. Pitch our data as an added input. Start with a read-only back-test on past borrowers, then a small holdout. Risk: many members are thin-file, so outside-debt coverage may be sparse, and lift may be small over Oportun's existing models."
+ },
+ "cost_usd": 0.1308
+}
